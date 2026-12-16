@@ -1,0 +1,21 @@
+{
+  "_comment": "Explicit :free ids only. Selected from scores/model_smoke.json PASSes + relaxed-routing retest (require_parameters:false in per-model cfg): Flint and Nano-Omni 404 with require_parameters:true, pass without. Gemma-4-31B was 429 rate-limited at smoke time (2026-12-10) — provisional 5th contestant; if still 429 at its first cell, substitute nvidia/nemotron-3.5-lightning:free (passed smoke). Muse Ember is judge only (only free audio-capable jsonMode=yes in Auralis catalog), not a contestant. temperature/seed pinned; providers may ignore seed — transcripts are the record.",
+  "temperature": 0.7,
+  "seed": 42,
+  "max_tokens": 16384,
+  "timeout_s": 600,
+  "models": [
+    {"id": "nvidia/nemotron-3-ultra-550b-a55b:free"},
+    {"id": "nvidia/nemotron-3.5-super-vl:free"},
+    {"id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free", "require_parameters": false},
+    {"id": "recursive/flint-v1.1:free", "require_parameters": false},
+    {"id": "nvidia/nemotron-3.5-lightning:free",
+     "_comment": "promoted from reserve 2026-12-10: Gemma-4-31B failed all 3 cells HTTP 429 upstream rate-limit (see scores/run_all.log); its attempt transcripts are kept under runs/google-gemma-4-31b-it/"}
+  ],
+  "reserves": [
+    {"id": "google/gemma-4-31b-it:free"},
+    {"id": "google/gemma-4-26b-a4b-it:free"}
+  ],
+  "judge": {"id": "meta/muse-ember-1.1:free",
+            "_comment": "Oyente blind judge; not a contestant."}
+}

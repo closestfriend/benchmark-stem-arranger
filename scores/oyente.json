@@ -1,0 +1,2494 @@
+[
+  {
+    "clip": "clip-001.mp3",
+    "path": "runs/nvidia-nemotron-3-5-lightning/track-c/oyente_clips/clip-001.mp3",
+    "model": "nvidia-nemotron-3-5-lightning",
+    "track": "track-c",
+    "variation": "extended",
+    "ratings": {
+      "ARRANGEMENT_FIT": 4,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 3,
+      "ENERGY_ARC": 4,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "6ef54ef2-15ef-49db-a776-219111ecba51",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "Extended/club re-arrangement excerpt (first 120 seconds): a long, sparse piano/pad intro bed with a spoken sample, followed by near-silence, repeated impact hits, and a late entry of kick/bass groove at the end. Within the heard window there is an intro and the start of a body, but no audible breakdown-and-return arc yet, and the intro substantially overstays before the club section arrives.",
+          "observations": [
+            "ARRANGEMENT_FIT: 4/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 3/10",
+            "ENERGY_ARC: 4/10",
+            "OVERALL: 4/10",
+            "~0:00-~0:55: Directly audible: solo piano arpeggiated chords, later joined by a swelling atmospheric pad. No kick, percussion, or bass groove is audible in this span. The piano pattern repeats with little variation in instrumentation or density.",
+            "~0:15-~0:55: Directly audible: pad layer gradually increases in volume/fullness under the continuing piano, but tempo, rhythm, and harmonic pattern remain essentially static.",
+            "~0:58-~1:08: Directly audible: a spoken female voice sample is heard over the fading piano/pad bed. The spoken content is treated here as audio data only.",
+            "~1:08-~1:12: Directly audible: near-silence / dead air after the voice and bed end, before the next event.",
+            "~1:12-~1:30: Directly audible: repeated low impact/boom hits at regular intervals, with no melodic or rhythmic groove connecting them to the preceding piano section.",
+            "~1:35-~2:00: Directly audible: kick drum and a repetitive synthesized bass/pluck pattern enter and continue to the end of the excerpt. This is the first sustained club-style rhythmic body section heard.",
+            "Strongest section in the excerpt: ~1:35-~2:00, where kick and bass establish a clear groove and higher energy than any earlier section.",
+            "Section that overstays: ~0:00-~0:55 intro bed, which continues for roughly half the excerpt before a contrasting section arrives.",
+            "Moment that sounds like a mistake rather than a choice: ~1:08-~1:12 near-silence followed by isolated repeated impacts, with no audible riser, fill, or musical cue bridging the voice section to the beat."
+          ],
+          "interpretations": [
+            "ARRANGEMENT_FIT interpretation: The excerpt fulfils the 'intro bed' part of an extended/club arrangement, but the bed is disproportionately long relative to the body heard by 2:00, and no breakdown or return is audible within the first 120 seconds.",
+            "STRUCTURE interpretation: Section order is broadly intro -> spoken interlude -> impact transition -> body, but repetition is used mainly as unchanged looping in the intro and impacts rather than as purposeful build/release.",
+            "TRANSITIONS interpretation: Joins are abrupt and largely unmotivated musically: piano/pad to voice is a fade/cut, voice to silence is a hard stop, silence to impacts is disconnected, and impacts to kick is a sudden drop rather than a prepared transition.",
+            "ENERGY_ARC interpretation: Energy stays low and flat for ~0:00-~1:08, drops to near-zero in the dead air, spikes artificially with impacts, then jumps suddenly at the kick entry. This is a step-change arc rather than a gradual club build.",
+            "OVERALL interpretation: As a finished arrangement excerpt, the core piano material and the late groove are coherent in themselves, but their sequencing, proportions, and joins make the first two minutes feel unfinished and front-loaded with waiting rather than development."
+          ],
+          "uncertainties": [
+            "Exact bar boundaries and precise timestamps cannot be determined reliably from the excerpt alone; timestamps above are approximate.",
+            "It is unclear what occurs after 2:00, so whether a breakdown and return occur later in the full arrangement cannot be judged from this window.",
+            "The total intended length and the source track length are not audible here, so 'longer than the source' cannot be verified directly.",
+            "It is unclear whether the ~1:08-~1:12 silence and repeated impacts are intended as a dramatic pause/transition device or are an editing artifact; audibly they function as dead air.",
+            "Stem identities and original bar ranges cannot be identified with certainty from the rendered result alone."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-002.mp3",
+    "path": "runs/nvidia-nemotron-3-5-lightning/track-c/oyente_clips/clip-002.mp3",
+    "model": "nvidia-nemotron-3-5-lightning",
+    "track": "track-c",
+    "variation": "radio",
+    "ratings": {
+      "ARRANGEMENT_FIT": 2,
+      "STRUCTURE": 3,
+      "TRANSITIONS": 4,
+      "ENERGY_ARC": 3,
+      "OVERALL": 3
+    },
+    "raw": {
+      "runId": "57aae8a9-abb9-4a6c-9e71-6db09ec225e2",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "A piano-led opening occupies most of the first 120 seconds, followed by a riser and only a sparse, late-arriving beat near the end. As heard in the first 120 seconds, this does not go directly to the strongest material and contains a long, largely static intro with little payoff within the excerpt.",
+          "observations": [
+            "ARRANGEMENT_FIT: 2/10",
+            "STRUCTURE: 3/10",
+            "TRANSITIONS: 4/10",
+            "ENERGY_ARC: 3/10",
+            "OVERALL: 3/10",
+            "~0:00-~0:55: Solo piano arpeggiates a repeating chord pattern with spacious reverb; no drums, bass, or other prominent stems are audible.",
+            "~0:00-~0:55: The same piano pattern repeats for many bars with minimal audible variation in rhythm, harmony, or density.",
+            "~0:55-~1:10: A filtered noise riser/sweep builds over the continuing piano, increasing tension before the piano texture recedes.",
+            "~1:10-~1:35: The texture drops to near-silence punctuated by isolated low kick/sub pulses separated by long gaps; no sustained beat is established in this span.",
+            "~1:35-2:00: A more regular kick pattern and sparse synth/bass notes enter, but the texture remains minimal compared with a full strongest section.",
+            "Strongest audible material in the first 120 seconds is the final ~1:35-2:00 beat section, though it is still sparse and does not present a full climax within the excerpt.",
+            "No complete silence/dead air longer than the brief drop-out around ~1:10-~1:20 is heard, but the isolated pulses at ~1:20-~1:35 create an effect of emptiness.",
+            "The piano intro section overstays for a short radio edit: roughly the first half of the 120-second excerpt is piano alone.",
+            "The isolated kick pulses at ~1:20-~1:35 sound like a possible edit/drop mistake rather than a settled groove, because they are too sparse to establish meter confidently."
+          ],
+          "interpretations": [
+            "ARRANGEMENT_FIT is low because the intent was a short radio edit going directly to the strongest material with no wasted bars, whereas the audible order is a long piano intro first and the beat only near the end of the excerpt.",
+            "STRUCTURE is weak for this intent: the piano loop is coherent as an intro, but its repetition is not developed enough to justify its length, and no strong section is reached and then repeated/paid off within 120 seconds.",
+            "The riser at ~0:55-~1:10 is a motivated transition into a drop, but the subsequent near-empty pulse section undermines that motivation and makes the join feel abrupt and unfinished.",
+            "ENERGY_ARC is flat for ~0:00-~0:55, rises briefly with the riser, then falls into sparse pulses before a modest beat establishes; this is a slow build without a clear radio-edit payoff in the excerpt.",
+            "If the full beat/strongest section arrives after 2:00, the arrangement may function as a long intro build, but that would still conflict with the stated short radio-edit intent."
+          ],
+          "uncertainties": [
+            "Total arrangement length and source length are not audible from the first 120 seconds alone, so 'much shorter than the source' cannot be verified directly.",
+            "Whether a fuller, stronger section arrives after 2:00 is unclear; judgments about payoff are limited to the first 120 seconds.",
+            "Exact bar boundaries and edit points cannot be determined precisely from listening alone; timestamps are approximate ranges.",
+            "It is uncertain whether the sparse pulses at ~1:20-~1:35 are an intentional breakdown/drop design or an awkward stem-selection/edit artifact.",
+            "The identity and relative strength of sections in the original source are inferred from audibility in this render, not from direct comparison with the source."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-003.mp3",
+    "path": "runs/nvidia-nemotron-3-5-lightning/track-c/oyente_clips/clip-003.mp3",
+    "model": "nvidia-nemotron-3-5-lightning",
+    "track": "track-c",
+    "variation": "ambient",
+    "ratings": {
+      "ARRANGEMENT_FIT": 7,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 5,
+      "ENERGY_ARC": 3,
+      "OVERALL": 5
+    },
+    "raw": {
+      "runId": "91c74a3c-9706-4266-80cf-3ff846387c2c",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "A quiet, sparse re-hearing built mainly from a repeating piano/arpeggio stem with a soft pad underneath, followed by an isolated spoken-voice section over very reduced accompaniment. The texture fulfils a subtractive, ambient intent, but the opening loop overstays without development and the later sections collapse to near-silence rather than building or resolving purposefully.",
+          "observations": [
+            "ARRANGEMENT_FIT: 7/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 5/10",
+            "ENERGY_ARC: 3/10",
+            "OVERALL: 5/10",
+            "~0:00-~0:50: Directly audible: a soft, reverberant piano-like arpeggio/chord pattern repeats with little variation over a low pad. No drums, bass drive, or dense layers are heard. The same musical material continues for an extended opening span.",
+            "~0:50-~1:30: Directly audible: a spoken female voice enters over the continuing sparse texture. The spoken content, treated as audio data, narrates that an infant named Connor was frequently alone, watching birds, and spent the day without speaking to another soul. The music becomes less prominent under the voice.",
+            "~1:30-2:00: Directly audible: after the voice ends, only a very faint pad/texture remains, approaching near-silence for the remainder of the 120-second excerpt. No clear new section, return of the opening pattern at full level, or closing gesture is heard.",
+            "Strongest section: ~0:55-~1:25, where voice and sparse piano/pad coincide. This is the only point with both narrative focus and textural contrast.",
+            "Awkward repeat / overstay: ~0:00-~0:50 opening piano loop repeats essentially unchanged. Duration exceeds its informational value and creates stasis rather than ambient drift.",
+            "Dead air: ~1:35-2:00, the near-silent tail after the voice. It reads as empty time rather than a shaped fade or intentional silence.",
+            "Moment sounding like a mistake rather than a choice: around the voice entry ~0:50-~0:55 and again after the voice ~1:30, level/texture changes feel like abrupt stem mutes. The accompaniment drops away leaving a gap, rather than a motivated crossfade or musical cadence. No obvious click is confidently identifiable."
+          ],
+          "interpretations": [
+            "ARRANGEMENT_FIT is relatively high because few stems play at a time, dynamics are quiet, and the result is textural rather than energetic, consistent with a subtractive ambient re-hearing.",
+            "STRUCTURE is weak: the arrangement is effectively opening loop, then voice, then near-silence. There is no meaningful return, variation, layering build, or release arc across sections.",
+            "TRANSITIONS are mixed: the voice entry is broadly intelligible over the texture, but the underlying stem removals feel abrupt and unmotivated, especially the collapse after the voice.",
+            "ENERGY_ARC is flat then collapsing. Energy does not develop purposefully over time; it stays static during the piano loop and then falls away, which undermines an ambient build/release shape.",
+            "Overall, the tonal choice of stems fits the brief, but section lengths and sequencing make it feel unfinished rather than a completed ambient arrangement."
+          ],
+          "uncertainties": [
+            "Exact timestamps are approximate; section boundaries are judged by ear from the 120-second excerpt and may be off by several seconds.",
+            "Stem identities are inferred from timbre only. It is unclear which original stems are piano, pad, or other processed layers.",
+            "Whether the ~1:35-2:00 near-silence is an intentional tail, a fade, or truncation at the 120-second limit cannot be determined from this excerpt alone.",
+            "The original track's energy and structure are not heard here, so comparison to the original is inferred from the stated subtractive intent.",
+            "Some spoken words are partially obscured by the music/reverb; the narration summary is based on the intelligible portion.",
+            "Whether abrupt level drops are deliberate stem cuts in the arrangement or artifacts of section concatenation cannot be confirmed without the stems/session."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-004.mp3",
+    "path": "runs/nvidia-nemotron-3-5-super-vl/track-c/oyente_clips/clip-004.mp3",
+    "model": "nvidia-nemotron-3-5-super-vl",
+    "track": "track-c",
+    "variation": "extended",
+    "ratings": {
+      "ARRANGEMENT_FIT": 3,
+      "STRUCTURE": 3,
+      "TRANSITIONS": 2,
+      "ENERGY_ARC": 3,
+      "OVERALL": 3
+    },
+    "raw": {
+      "runId": "f29b350a-1b98-4b76-a457-dcc0b15c1715",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "Within the first ~120 seconds the arrangement presents a long sparse piano/pad intro, a spoken-word passage over a quiet bed, isolated low impacts, and only late in the excerpt a fragmented rhythmic/track-b section. A sustained club body, clear build/release arc, and smooth section joins are not established in the heard portion; the sequence feels disjointed and front-loaded with intro/breakdown material.",
+          "observations": [
+            "ARRANGEMENT_FIT: 3/10",
+            "STRUCTURE: 3/10",
+            "TRANSITIONS: 2/10",
+            "ENERGY_ARC: 3/10",
+            "OVERALL: 3/10",
+            "~0:00-~0:50: Sparse piano arpeggio/melodic motif over sustained atmospheric pad; no kick drum or clear club pulse is audible; texture changes very little.",
+            "~0:50-~1:00: Noise riser/sweep builds and then cuts away; piano/pad bed does not continue smoothly into the next material.",
+            "~1:00-~1:10: Female spoken voice is audible over a quiet pad; speech is partially intelligible and is presented as a breakdown-like interlude, then stops abruptly.",
+            "~1:10-~1:25: Near-silence between isolated, repeated low boom/impact sounds; no melodic or rhythmic continuity from the preceding speech section is audible.",
+            "~1:25-~1:35: Repeated identical low impacts continue with long gaps; this is the sparsest/dead-air-like passage in the excerpt.",
+            "~1:35-~2:00: Glitchy/stuttering electronic percussion, distorted chopped sounds, and a more rhythmic texture enter; this is the strongest and most forward-moving section heard, but it remains fragmented and does not settle into a sustained body groove within the excerpt.",
+            "No sustained kick-driven body section, breakdown-to-return payoff, or extended repetition with variation is clearly audible before ~2:00."
+          ],
+          "interpretations": [
+            "The ~0:00-~0:50 piano/pad material functions as an intro bed, but it overstays relative to its lack of development and delays any club body.",
+            "The spoken passage around ~1:00 appears intended as a breakdown/interlude, but its abrupt entry and exit make it feel inserted rather than integrated.",
+            "The isolated booms around ~1:10-~1:35 read as awkward repeats rather than a motivated build; the gaps create dead air and loss of momentum.",
+            "The abrupt cut to near-silence before the booms and the stutter edits around ~1:35-~2:00 sound like mistakes/edit artifacts rather than deliberate transitions.",
+            "Energy arc is non-purposeful in the heard portion: low static intro, brief riser, quiet speech, emptier impacts, then a late fragmented rhythmic section with no clear release.",
+            "As an extended/club re-arrangement, the intended intro bed/body/breakdown/return order is not convincingly fulfilled within 120 seconds because the body/return is either absent or too late and underdeveloped in what is heard."
+          ],
+          "uncertainties": [
+            "Exact edit points and timestamps are approximate; precise bar boundaries cannot be determined from listening alone.",
+            "Whether a sustained body/return occurs after ~2:00 is unknown, as only the first 120 seconds were judged.",
+            "The source track length and original section order are unknown, so 'longer than the source' cannot be verified directly.",
+            "Some spoken words and track-b/stem identities are unclear due to processing and masking.",
+            "It is uncertain whether the late rhythmic section is intended as the main body or as another transitional fragment."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-005.mp3",
+    "path": "runs/nvidia-nemotron-3-5-super-vl/track-c/oyente_clips/clip-005.mp3",
+    "model": "nvidia-nemotron-3-5-super-vl",
+    "track": "track-c",
+    "variation": "radio",
+    "ratings": {
+      "ARRANGEMENT_FIT": 3,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 5,
+      "ENERGY_ARC": 4,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "2a37df6d-f9f7-481e-88f8-8d3c47738bcd",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "As heard in the first 120 seconds, this does not function as a short radio edit: roughly the first minute is sparse, low-energy ambient/piano material with no beat, and the full rhythmic material only arrives around the one-minute mark. The later section is stronger and more energetic, but it is delayed rather than presented directly, and the overall arc is a long flat intro followed by an abrupt energy jump.",
+          "observations": [
+            "ARRANGEMENT_FIT: 3/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 5/10",
+            "ENERGY_ARC: 4/10",
+            "OVERALL: 4/10",
+            "~0:00-~0:58: Directly audible sparse synth pad texture with a repeating, high piano-like melodic motif; no prominent kick, bass groove, or vocal-led hook is heard in this span.",
+            "~0:00-~0:58: The piano/pad material repeats with little audible change in density or intensity, creating a prolonged low-energy opening.",
+            "~0:58-~1:03: A transition/noise riser and rhythmic elements begin to enter, marking a clear section change.",
+            "~1:03-2:00: Directly audible kick-driven electronic beat with percussion and a prominent synth bass line; this is the strongest and highest-energy material heard in the first 120 seconds.",
+            "~1:03-2:00: The beat/bass section continues in a repetitive loop without an obvious new melodic section or vocal hook becoming dominant within the heard span.",
+            "No extended silence/dead air is heard, but the first minute functions as dead time relative to the stated radio-edit intent because the strongest rhythmic material is withheld.",
+            "The join around ~0:58-~1:03 is audible as a section boundary; whether it is a clean musical transition or a hard stem cut is not fully clear from the audio alone."
+          ],
+          "interpretations": [
+            "The arrangement contradicts 'directly to the strongest material, no wasted bars': retaining approximately a minute of sparse intro before the beat is the opposite of a concise radio edit.",
+            "The energy arc is back-loaded and discontinuous rather than purposefully developing: flat/low energy for ~0:00-~0:58, then a sudden jump at ~1:03.",
+            "Repetition in the opening is not used for build or anticipation at radio-edit scale; it reads as overstay rather than motivated repetition.",
+            "The strongest section heard is ~1:03-2:00, which makes the preceding minute feel like a mistake of placement/prioritization rather than an intentional choice for this brief.",
+            "Structure would be more fit for purpose if the ~1:03 beat/bass material, or a shortened version of the intro, opened the edit."
+          ],
+          "uncertainties": [
+            "Exact bar boundaries and stem identities cannot be determined reliably from listening alone; timestamps above are approximate ranges, not sample-accurate edits.",
+            "It is unclear whether the sparse opening is the original track's intro retained intact, a stem-muted section, or a deliberately chosen ambient section.",
+            "It is unclear what material follows after 2:00, so judgments about the complete arc, final chorus/hook placement, and ending are limited to the first 120 seconds.",
+            "The precise character of the ~0:58-~1:03 join \u2014 intentional riser versus abrupt concatenation \u2014 is uncertain without waveform/bar inspection.",
+            "No prominent vocal is clearly identifiable in the heard span, but low-level vocal stems cannot be ruled out."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-006.mp3",
+    "path": "runs/nvidia-nemotron-3-5-super-vl/track-c/oyente_clips/clip-006.mp3",
+    "model": "nvidia-nemotron-3-5-super-vl",
+    "track": "track-c",
+    "variation": "ambient",
+    "ratings": {
+      "ARRANGEMENT_FIT": 6,
+      "STRUCTURE": 5,
+      "TRANSITIONS": 4,
+      "ENERGY_ARC": 4,
+      "OVERALL": 5
+    },
+    "raw": {
+      "runId": "8cd07202-6dba-4208-b527-6cd8550387b3",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "A sparse, episodic re-hearing built from isolated piano/synth tones, a sustained high tone, noise texture, a spoken narration excerpt, and later low percussive booms/pulse. Mostly few-stems-at-a-time and quiet, but assembled as hard-cut vignettes with dead air and no sustained build, ending with more forceful percussive material that works against the stated ambient intent.",
+          "observations": [
+            "ARRANGEMENT_FIT: 6/10",
+            "STRUCTURE: 5/10",
+            "TRANSITIONS: 4/10",
+            "ENERGY_ARC: 4/10",
+            "OVERALL: 5/10",
+            "~0:00-0:12 Audible: quiet, sparse piano-like/synth arpeggiated notes alone, low volume, no drums or bass prominent.",
+            "~0:12-0:25 Audible: hard change to a sustained high whistle/sine-like tone with slow undulation, still sparse and quiet, continuing for an extended duration without melodic development.",
+            "~0:25-0:35 Audible: near-silence / very low residual tone between sections, perceived as dead air rather than a faded texture.",
+            "~0:35-0:52 Audible: broadband noise texture resembling rain/static/wind enters, alone and textural, at low-moderate level.",
+            "~0:52-1:02 Audible: female spoken narration over/after the noise texture, stating in part that a princess was frequently alone in a huge mansion; speech ends abruptly mid-phrase around ~1:00-1:02.",
+            "~1:02-1:06 Audible: brief silence/low rumble gap after speech.",
+            "~1:06-1:16 Audible: repeated deep percussive booms/hits at regular intervals, louder and more forceful than preceding material, with similar timbre repeated ~3 times.",
+            "~1:16-2:00 Audible: low repetitive pulse/thump continues under the booms' aftermath, increasing rhythmic insistence compared with the opening.",
+            "Strongest section by audibility/coherence: ~0:00-0:12 opening tones and ~0:35-1:02 noise-plus-voice, where texture and narration give a clear focal point.",
+            "Moment sounding like a mistake rather than a choice: ~0:59-1:06 speech truncated mid-sentence, followed by silence, then unrelated booms with no audible fade or motivic link.",
+            "Section that overstays: ~0:12-0:25 high sustained tone and ~0:35-0:52 noise texture each continue without internal change or layering."
+          ],
+          "interpretations": [
+            "ARRANGEMENT_FIT interpretation: The first ~1:00 largely fulfils 'subtractive ambient, few stems, textural and quiet' through isolation of melodic, tonal, noise, and voice stems. The percussive booms/pulse from ~1:06 onward raise impact and rhythmic drive, weakening fit with 'unlike the original energy' and 'quiet'.",
+            "STRUCTURE interpretation: Order reads as a collage of unrelated vignettes rather than a purposeful build/release; repetition is literal in the booms, not developed, and earlier textures are not recalled or transformed.",
+            "TRANSITIONS interpretation: Joins at ~0:12, ~0:25, ~0:35, ~0:52, ~1:02, and ~1:06 are predominantly abrupt cuts with silence, not smooth crossfades or musically motivated bridges; this creates clicking/whiplash risk and breaks ambient continuity.",
+            "ENERGY_ARC interpretation: Energy is flat and very low for ~0:00-1:02, then spikes discontinuously with booms/pulse; there is no gradual accumulation, peak preparation, or release, so the arc feels episodic rather than developing.",
+            "OVERALL interpretation: Effective stem isolation in the opening minute, but weak sequencing, dead air, truncated speech, and an incongruous percussive ending prevent it reading as a finished ambient arrangement."
+          ],
+          "uncertainties": [
+            "Exact section boundaries and bar ranges are uncertain; timestamps are approximate from listening and fades/cuts may be gradual in places.",
+            "Stem identities are inferred from timbre only; whether the high tone, noise, and booms are separate original stems or processed versions cannot be confirmed from audio alone.",
+            "Intentionality of the near-silences (~0:25-0:35, ~1:02-1:06) and the mid-sentence speech cut (~1:00) is unclear; they may be deliberate pauses or editing artifacts.",
+            "Whether material after ~1:16 develops beyond the first 120 seconds cannot be judged from the excerpt heard."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-007.mp3",
+    "path": "runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-c/oyente_clips/clip-007.mp3",
+    "model": "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+    "track": "track-c",
+    "variation": "extended",
+    "ratings": {
+      "ARRANGEMENT_FIT": 2,
+      "STRUCTURE": 3,
+      "TRANSITIONS": 2,
+      "ENERGY_ARC": 2,
+      "OVERALL": 2
+    },
+    "raw": {
+      "runId": "55212e56-a34c-4fb9-b86a-231bd5956a20",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "In the first ~120 seconds the arrangement presents only a slow, sparse intro bed: piano, a high siren-like tone, an ambient pad, a spoken voiceover, near-silence, and isolated low percussive hits. No identifiable club body, breakdown-and-return arc, or sustained rhythmic section is heard in this window, and several joins are abrupt cuts with dead air.",
+          "observations": [
+            "ARRANGEMENT_FIT: 2/10",
+            "STRUCTURE: 3/10",
+            "TRANSITIONS: 2/10",
+            "ENERGY_ARC: 2/10",
+            "OVERALL: 2/10",
+            "~0:00-0:15: Sparse piano-led material with sustained harmonic tones; this is the most coherent musical section heard, with no drums or club beat present.",
+            "~0:15-0:35: A high, siren-like sustained tone enters and repeats/sustains over a thin background; rhythmic pulse remains absent or unclear.",
+            "~0:35-1:04: A static ambient pad bed continues with little obvious development; the texture remains low-energy and largely unchanged for an extended span.",
+            "~0:55-1:04: A female spoken voiceover is heard over the pad, stating in substance that Princess Connor was frequently alone in a huge mansion and could spend a day without speaking to another soul.",
+            "~1:04-1:09: Near-silence/dead air follows the voiceover, with the pad bed abruptly absent.",
+            "~1:09-1:20: Three isolated, loud low percussive hits/booms occur spaced apart, with silence between them and no surrounding beat pattern established.",
+            "~0:00-1:20: No sustained drum groove, bass-driven body section, breakdown release, or return is directly audible; the intro bed effectively occupies the entire excerpt.",
+            "Strongest section: ~0:00-0:15 piano material, because it has a clear melodic/harmonic identity compared with the later static pad and disconnected hits.",
+            "Sections that overstay: the siren-like tone ~0:15-0:35 and pad bed ~0:35-1:04 continue without clear variation or build toward a body section.",
+            "Moment sounding like a mistake rather than a choice: ~1:04-1:20, the cut to dead air followed by isolated booms with no rhythmic preparation or continuation within the excerpt."
+          ],
+          "interpretations": [
+            "As an extended/club re-arrangement, the excerpt does not yet fulfil the intended intro-bed/body/breakdown/return arc; it reads as an overlong intro rather than a purposeful build.",
+            "The abrupt changes between piano, siren tone, pad, voiceover, silence, and hits suggest concatenated sections without musically motivated transitions, fades, risers, or rhythmic alignment.",
+            "Energy does not develop purposefully: a long low/static span is followed by sudden loud hits that are not integrated into a groove, so the arc feels flat then disconnected rather than building and releasing.",
+            "The voiceover and isolated hits may be intended as narrative/breakdown markers, but in context they interrupt rather than articulate a club structure."
+          ],
+          "uncertainties": [
+            "Only the first ~120 seconds were heard, so a body, breakdown, or return after this window cannot be ruled out; the judgement of fit is limited to this excerpt.",
+            "The original source structure and tempo/bar grid are unknown, so exact bar alignment and whether cuts are on-bar cannot be verified from the sparse textures alone.",
+            "It is unclear whether the isolated low hits ~1:09-1:20 are intended section markers, a riser/intro device, or rendering/edit errors.",
+            "Precise timestamps are approximate because transitions are abrupt and some textures are sustained without clear attack points."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-008.mp3",
+    "path": "runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-c/oyente_clips/clip-008.mp3",
+    "model": "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+    "track": "track-c",
+    "variation": "radio",
+    "ratings": {
+      "ARRANGEMENT_FIT": 3,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 5,
+      "ENERGY_ARC": 3,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "d631ffd1-8f7b-42b6-b103-af5ce89eb037",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "The first 120 seconds present a slow, sparse build rather than a short radio edit. A high repeating synth motif and later pads occupy most of the excerpt before drums enter near the end, so the strongest material is delayed and barely established within the heard portion.",
+          "observations": [
+            "ARRANGEMENT_FIT: 3/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 5/10",
+            "ENERGY_ARC: 3/10",
+            "OVERALL: 4/10",
+            "~0:00-~0:35: A single high-pitched, repeating synth motif is audible alone, with no drums, bass pulse, or vocal heard.",
+            "~0:35-~1:05: Sustained pad chords enter under the continuing motif; still no beat is audible and the texture remains sparse.",
+            "~1:05-2:00: A kick drum and low pulsing element enter, marking the first clear rhythmic section, shortly before the 120-second excerpt ends.",
+            "No vocal hook, lead melody climax, or full-energy section is clearly established in the first 120 seconds.",
+            "No obvious dead silence, clicks, or hard digital cuts are directly audible; entries appear continuous at a coarse level.",
+            "The opening motif repeats with little audible variation for an extended period before the rhythmic section arrives."
+          ],
+          "interpretations": [
+            "For the stated intent of a short radio edit going directly to the strongest material with no wasted bars, the extended beatless opening is a poor fit and delays payoff.",
+            "The energy arc is flat for roughly the first minute, then begins to build late, rather than developing purposefully toward an early peak.",
+            "The kick entry sounds like the start of a build rather than a payoff, suggesting the strongest section may be truncated or not yet reached in this excerpt.",
+            "Repetition of the opening motif without clear variation risks overstaying its welcome in a radio-length context.",
+            "Transitions between motif, pads, and kick are broadly smooth in texture, but the long delay before the kick makes the structural motivation weak."
+          ],
+          "uncertainties": [
+            "Exact bar boundaries and stem cut points cannot be determined reliably from the audio alone; timestamps are approximate.",
+            "Whether stronger material occurs after 120 seconds, and whether the opening motif is the source track's main hook, cannot be judged from this excerpt alone.",
+            "The intended source length and original section order are unknown, so the degree of shortening cannot be verified.",
+            "Fine transition quality at individual joins is unclear where textures are similar and sustained."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-009.mp3",
+    "path": "runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-c/oyente_clips/clip-009.mp3",
+    "model": "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+    "track": "track-c",
+    "variation": "ambient",
+    "ratings": {
+      "ARRANGEMENT_FIT": 5,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 3,
+      "ENERGY_ARC": 4,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "09ca8255-b328-422a-8b4c-7676d1229179",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "A sparse, quiet opening built from a repeating piano-like arpeggio gives way to a bell-like synth section, a near-silent gap, and then a dark low drone with deep percussive booms. The first half fits a subtractive ambient intent, but abrupt section joins, an overstayed loop, and dead air weaken structure and energy development over the first 120 seconds.",
+          "observations": [
+            "ARRANGEMENT_FIT: 5/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 3/10",
+            "ENERGY_ARC: 4/10",
+            "OVERALL: 4/10",
+            "~0:00-~0:50: Quiet, sparse piano-like arpeggiated notes repeat in a steady pattern with soft sustained tones underneath; few layers are audible at once and overall level is low.",
+            "~0:35-~0:50: The same arpeggio pattern continues with little audible variation in notes, texture, or level, making this section feel overstayed.",
+            "~0:50: An abrupt change to a higher bell-like synth melody over a soft pad; the previous arpeggio stops without a fade or shared musical material.",
+            "~0:50-~1:25: The bell-like melody plays sparsely and quietly, with long gaps between notes and minimal rhythmic drive.",
+            "~1:25-~1:35: Level drops to near-silence with no clearly audible musical material; this is heard as dead air between sections.",
+            "~1:35-~2:00: A low dark drone enters with periodic deep percussive booms; texture is darker and low-end weight is greater than in the preceding sections.",
+            "Strongest section heard: ~0:00-~0:35, where the sparse arpeggio texture is coherent, quiet, and sustained without interruption.",
+            "Moment sounding like a mistake rather than a choice: ~1:25-~1:35 near-silence followed by the unrelated low drone at ~1:35, which sounds like a missing or mis-joined section rather than a motivated pause."
+          ],
+          "interpretations": [
+            "The opening ~0:00-~0:50 best fulfils the intended subtractive ambient re-hearing: few stems, textural, quiet, and unlike a high-energy original.",
+            "The bell-like section at ~0:50-~1:25 also fits the quiet/few-stems intent in isolation, but its abrupt entry disconnects it from the opening.",
+            "The low drone and booms at ~1:35-~2:00 move away from quiet/textural toward dark and percussive, reducing arrangement fit even though layer count remains low.",
+            "Energy does not develop purposefully: flat quiet repetition, then a drop to silence, then a sudden darker/heavier texture without gradual build or release.",
+            "Repetition is used in the opening but without variation or clear structural payoff, so it reads as looping rather than development."
+          ],
+          "uncertainties": [
+            "Exact section boundaries are approximate; cut points around ~0:50, ~1:25, and ~1:35 cannot be determined to sample precision from listening alone.",
+            "It is unclear whether the near-silence at ~1:25-~1:35 is an intentional pause, a fade, or an unintended gap between concatenated sections.",
+            "Stem identities and the original track's energy are not directly audible, so judgments about subtraction relative to the original are inferred from the resulting texture only.",
+            "The arc beyond 120 seconds is not heard, so whether the drone section at ~1:35-~2:00 is later resolved cannot be assessed."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-010.mp3",
+    "path": "runs/nvidia-nemotron-3-ultra-550b-a55b/track-c/oyente_clips/clip-010.mp3",
+    "model": "nvidia-nemotron-3-ultra-550b-a55b",
+    "track": "track-c",
+    "variation": "extended",
+    "ratings": {
+      "ARRANGEMENT_FIT": 2,
+      "STRUCTURE": 3,
+      "TRANSITIONS": 5,
+      "ENERGY_ARC": 2,
+      "OVERALL": 3
+    },
+    "raw": {
+      "runId": "eeb5e37d-0d29-4f18-b89e-9ae979b41470",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "In the first 120 seconds the arrangement presents a sparse, slow piano-and-pad bed with a late, low spoken sample and no audible club body, build, breakdown contrast, or return. It functions as an extended intro loop rather than a developed extended/club re-arrangement.",
+          "observations": [
+            "ARRANGEMENT_FIT: 2/10",
+            "STRUCTURE: 3/10",
+            "TRANSITIONS: 5/10",
+            "ENERGY_ARC: 2/10",
+            "OVERALL: 3/10",
+            "~0:00-~0:50: Directly audible - solo piano arpeggiated motif over sustained atmospheric pads, slow tempo feel, no kick drum, hats, claps, bass drop, or other percussive club elements are heard.",
+            "~0:50-~1:15: Directly audible - same piano/pad material continues with fuller pad swells; no clear new rhythmic section, riser, drum entry, or drop is heard.",
+            "~1:15-~2:00: Directly audible - a female spoken voice sample enters low in the mix over the continuing piano/pad bed; wording is partially obscured by the music and the sample appears truncated/looped in the excerpt.",
+            "~0:00-~2:00: Directly audible - no dead air/silence is heard; the bed is continuous, but also no clearly demarcated intro-to-body, breakdown, or return sections are heard.",
+            "~0:00-~2:00: Directly audible - the piano motif repeats with little variation in rhythm, density, or instrumentation; no abrupt clicks or obvious edit clicks are clearly heard, largely because few section joins are discernible.",
+            "Strongest section within this excerpt: ~0:45-~1:15, where pad density is greatest, though this is a relative judgment within a largely uniform texture."
+          ],
+          "interpretations": [
+            "ARRANGEMENT_FIT interpretation: The excerpt fulfils the 'intro bed' part of an extended/club arrangement, but in the first 120 seconds it does not deliver the expected body, breakdown contrast, or return, so fit to the stated intent is low.",
+            "STRUCTURE interpretation: Repetition is used as a loop rather than as build/release; sections overstay by continuing the same texture without a motivated change in stem combination.",
+            "TRANSITIONS interpretation: Transitions are neither strongly abrupt nor musically motivated; the absence of clear joins makes the arrangement feel static rather than smoothly developed.",
+            "ENERGY_ARC interpretation: Energy remains flat and low throughout; there is no purposeful long-term build, peak, release, or second peak audible in this excerpt.",
+            "OVERALL interpretation: As a finished arrangement excerpt it is coherent in mood but under-developed for club/extended purposes; the late voice sample does not create a structural climax."
+          ],
+          "uncertainties": [
+            "Uncertain: Exact section boundaries and bar-level edit points cannot be determined reliably from the excerpt alone, and timestamps above are approximate ranges, not precise edit locations.",
+            "Uncertain: Whether drums, bass, or a drop enter after 2:00 cannot be judged from the first 120 seconds provided.",
+            "Uncertain: The exact wording and source/context of the spoken sample around ~1:15-~2:00 is unclear due to low level and masking by piano/pads.",
+            "Uncertain: Whether the apparent truncation of the voice at the end of the excerpt is an arrangement choice or simply the 120-second listening limit."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-011.mp3",
+    "path": "runs/nvidia-nemotron-3-ultra-550b-a55b/track-c/oyente_clips/clip-011.mp3",
+    "model": "nvidia-nemotron-3-ultra-550b-a55b",
+    "track": "track-c",
+    "variation": "radio",
+    "ratings": {
+      "ARRANGEMENT_FIT": 2,
+      "STRUCTURE": 3,
+      "TRANSITIONS": 3,
+      "ENERGY_ARC": 3,
+      "OVERALL": 3
+    },
+    "raw": {
+      "runId": "14419f04-6219-4912-9924-986bf2b30349",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "The heard arrangement opens with a long ambient/spoken-word section, passes through sparse isolated hits and a track-b/scratch passage, and only reaches a full electronic beat near the end of the excerpt. As a short radio edit intended to go directly to the strongest material with no wasted bars, it does the opposite: the strongest beat material is delayed for roughly half the heard duration.",
+          "observations": [
+            "ARRANGEMENT_FIT: 2/10",
+            "STRUCTURE: 3/10",
+            "TRANSITIONS: 3/10",
+            "ENERGY_ARC: 3/10",
+            "OVERALL: 3/10",
+            "~0:00-~0:14: Sustained ambient synth pads and high, shimmering arpeggiated tones with no beat, bass pulse, or vocal; texture is static and low-energy.",
+            "~0:14-~0:25: A female spoken voice enters over the ambient texture, delivering a narrative sentence about being alone; the underlying music does not change in density.",
+            "~0:25-~0:40: After the voice, the texture thins to near-silence punctuated by isolated low percussive thuds at irregular, widely spaced intervals; long gaps with no rhythmic continuity are directly audible.",
+            "~0:40-~0:48: Abrupt scratch/track-b-like percussive sounds replace the thuds, with no melodic or harmonic bridge from the preceding ambient/voice section.",
+            "~0:48-end of excerpt: A full beat enters suddenly with kick drum, hi-hats/percussion, and a pulsing synth bass; this is the densest, most rhythmic and energetic material heard.",
+            "The beat section at ~0:48 onward is the strongest section by density, rhythmic drive, and forward momentum compared with all preceding material.",
+            "No return to the ambient or spoken material, and no clear outro, is heard after the beat enters within the excerpt.",
+            "Repeated isolated thuds in the ~0:25-~0:40 range sound like placeholders rather than a developed groove, because they do not establish a pattern."
+          ],
+          "interpretations": [
+            "ARRANGEMENT_FIT is low because a radio edit should foreground the beat-driven material immediately; here ~0:00-~0:48 is intro/breakdown-type material before the beat arrives.",
+            "STRUCTURE is weak for the stated intent: ambient intro, spoken passage, sparse hits, and track-b passage overstay before the strongest section, with no concise verse/chorus-type payoff structure audible in the excerpt.",
+            "TRANSITIONS are mostly abrupt and unmotivated: voice to near-silence, thuds to scratch sounds, and scratch sounds to full beat are hard cuts rather than builds, fills, or harmonic/rhythmic preparations. The scratch-to-beat join is the most plausible as a drop cue, but it is still sudden.",
+            "ENERGY_ARC is flat and low for a long opening, then jumps discontinuously to high energy at ~0:48; there is no purposeful gradual build across the first half.",
+            "The long ambient opening and spoken passage may function as an album intro in the source, but in this sequence they waste bars relative to the stated radio-edit goal."
+          ],
+          "uncertainties": [
+            "Exact timestamps are approximate; section boundaries were estimated from listening and may be off by a few seconds.",
+            "It is unclear whether the beat section continues, repeats, or resolves after the excerpt ends, so the full intended arc and ending cannot be judged from what was heard.",
+            "It is unclear whether the isolated thuds and scratch sounds are intentional arrangement choices, stem-muting artifacts, or transition placeholders in the source material.",
+            "The source track's original structure is not heard here, so judgments about what was cut or reordered are inferred from the resulting sequence only."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-012.mp3",
+    "path": "runs/nvidia-nemotron-3-ultra-550b-a55b/track-c/oyente_clips/clip-012.mp3",
+    "model": "nvidia-nemotron-3-ultra-550b-a55b",
+    "track": "track-c",
+    "variation": "ambient",
+    "ratings": {
+      "ARRANGEMENT_FIT": 5,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 3,
+      "ENERGY_ARC": 4,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "6033aa06-b93d-45c7-993c-d221ff12027f",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "A sparse piano/pad opening gives way to noise texture, a brief spoken fragment, near-silence, isolated low thuds, and then an abrupt full beat in the final portion of the 120 seconds. The opening largely fits a subtractive ambient intent, but later sections contradict it and are joined by hard cuts rather than motivated transitions.",
+          "observations": [
+            "ARRANGEMENT_FIT: 5/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 3/10",
+            "ENERGY_ARC: 4/10",
+            "OVERALL: 4/10",
+            "~0:00-~0:45: Directly audible sparse piano-like melodic notes over a soft sustained pad, at low level with few simultaneous layers.",
+            "~0:45-~1:05: Directly audible rising noise/shimmer texture replaces or overlays the piano material, increasing brightness and density.",
+            "~1:05-~1:15: Directly audible a female spoken voice fragment, presented dry and isolated, ending abruptly mid-phrase.",
+            "~1:15-~1:22: Directly audible near-silence/dead air following the voice, with no sustained musical layer clearly present.",
+            "~1:22-~1:38: Directly audible isolated low percussive thuds at irregular spacing, with otherwise sparse texture.",
+            "~1:38-~2:00: Directly audible a sudden full electronic beat section with kick, percussive hats/noise, and bass/synth elements at markedly higher energy and density than the preceding material.",
+            "Strongest section heard: ~0:00-~0:30, where the piano and pad combination is most coherent, quiet, and textural.",
+            "Awkward repeat/overstay: ~0:15-~0:45 the piano motif repeats with little audible variation or development, making the opening section feel prolonged relative to its material.",
+            "Moment sounding like a mistake rather than a choice: ~1:05-~1:15 the voice is cut off mid-phrase, followed by dead air, and ~1:38 the beat enters by hard cut with no audible transition.",
+            "No clearly audible gradual build across the whole excerpt; energy is low and relatively static, then jumps abruptly at ~1:38."
+          ],
+          "interpretations": [
+            "The opening ~0:00-~1:05 is interpreted as fulfilling the intended subtractive ambient re-hearing: few stems, quiet, textural, and unlike a high-energy original.",
+            "The noise swell around ~0:45-~1:05 is interpreted as an attempted transition/build, but it does not lead coherently into the following voice and silence.",
+            "The voice, dead air, and isolated thuds from ~1:05-~1:38 are interpreted as disconnected section concatenations rather than a developed middle section.",
+            "The beat from ~1:38 onward is interpreted as contradicting the stated quiet ambient intent within the heard 120 seconds, whether as an intended climax or as original-energy material reintroduced too abruptly.",
+            "Overall arc is interpreted as flat-to-abrupt rather than purposeful: prolonged stasis, rupture, silence, then sudden high energy without intermediate release or preparation."
+          ],
+          "uncertainties": [
+            "Exact timestamps are approximate; section boundaries were judged by ear without a waveform or bar grid, so precision beyond a few seconds is uncertain.",
+            "Exact stem identities are uncertain; layers are described by audible function (piano-like, pad, noise, voice, thuds, beat) rather than confirmed source stems.",
+            "The spoken words are only partly intelligible in the excerpt and are not relied on for musical judgment.",
+            "It is unclear whether the beat at ~1:38 is intended as a climax that would be resolved after 2:00, or as an unintended return of original energy; judgment is limited to the first 120 seconds provided.",
+            "It is unclear whether the dead air at ~1:15-~1:22 is intentional negative space or an editing gap, though its placement after a mid-phrase voice cut makes it sound accidental."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-013.mp3",
+    "path": "runs/recursive-flint-v1-1/track-c/oyente_clips/clip-013.mp3",
+    "model": "recursive-flint-v1-1",
+    "track": "track-c",
+    "variation": "extended",
+    "ratings": {
+      "ARRANGEMENT_FIT": 3,
+      "STRUCTURE": 3,
+      "TRANSITIONS": 4,
+      "ENERGY_ARC": 2,
+      "OVERALL": 3
+    },
+    "raw": {
+      "runId": "c239124c-2684-4e99-9693-a0a013897f94",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "In the first 120 seconds the arrangement presents a long, static piano/pad intro bed with no audible club body, beat-driven section, breakdown, or return. A spoken narration enters near the end of the excerpt and provides the only clear sectional contrast. As an extended/club re-arrangement, the heard portion does not yet establish a purposeful build or release arc.",
+          "observations": [
+            "ARRANGEMENT_FIT: 3/10",
+            "STRUCTURE: 3/10",
+            "TRANSITIONS: 4/10",
+            "ENERGY_ARC: 2/10",
+            "OVERALL: 3/10",
+            "[~0:00-~1:30] Directly audible: a sparse, repeating piano/synth arpeggio over a sustained atmospheric pad. No drums, bass-driven groove, or club rhythmic body is audible in this span.",
+            "[~0:00-~1:30] Directly audible: the melodic material loops with very little perceptible change in instrumentation, density, or intensity. The section functions as an intro bed but continues without a clear build.",
+            "[~1:30-~2:00] Directly audible: a female spoken voice enters over the continuing bed, stating in paraphrase that Princess Connor was frequently alone in a huge mansion and could spend an entire day without speaking to another soul. This is the strongest contrasting moment in the excerpt because it introduces narrative and a new timbre.",
+            "[~1:30-~2:00] Directly audible: the voice entry is not prepared by a drum fill, riser, drop-out, or other obvious musical transition; the underlying bed continues beneath it.",
+            "[0:00-~2:00] Directly audible: no breakdown-and-return, drop, or return of a fuller body section occurs within the heard 120 seconds.",
+            "[~0:00-~1:30] The intro section appears to overstay for a club context: the same bed occupies most of the excerpt, creating a prolonged static passage rather than dead silence."
+          ],
+          "interpretations": [
+            "The arrangement fits the intended extended/club type only weakly in the heard portion: an intro bed is present, but body, breakdown, and return are not demonstrated within 120 seconds.",
+            "Energy arc is essentially flat. Repetition is used, but without audible layering, rhythmic intensification, or release, repetition reads as stasis rather than build.",
+            "The narration entry around ~1:30-~2:00 is the most effective structural event, but its abrupt placement over an unchanged bed makes it feel like a stem laid on top rather than a motivated transition.",
+            "If a fuller section follows after 120 seconds, the preceding length would still be disproportionate: listeners are given little musical reason to anticipate a drop beyond the voice cue."
+          ],
+          "uncertainties": [
+            "Exact section boundaries and timestamps are approximate; subtle layer changes in the pad/piano bed may be present but were not clearly audible.",
+            "It is unclear whether a beat, bass, or fuller body enters after the 120-second excerpt, so judgments about the complete arrangement beyond this portion are uncertain.",
+            "It is unclear whether the spoken narration is an original stem intended as a breakdown feature or an intro cue, and whether its entry timing is intentional or a concatenation artifact.",
+            "No clear clicking or digital track-b was confidently identified; the main transition concern is musical abruptness rather than a technical artifact."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-014.mp3",
+    "path": "runs/recursive-flint-v1-1/track-c/oyente_clips/clip-014.mp3",
+    "model": "recursive-flint-v1-1",
+    "track": "track-c",
+    "variation": "radio",
+    "ratings": {
+      "ARRANGEMENT_FIT": 3,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 5,
+      "ENERGY_ARC": 4,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "31a65514-c16a-4d24-9d34-100a5ef1dd18",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "The excerpt spends roughly its first half in a sparse piano/pad intro with a spoken sample near ~0:50-0:54, then cuts to a beat-driven electronic groove for the remainder. As a short radio edit intended to go directly to the strongest material with no wasted bars, the long low-energy intro works against the brief; the strongest material appears only after ~0:55 and then continues as a largely steady loop within the excerpt.",
+          "observations": [
+            "ARRANGEMENT_FIT: 3/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 5/10",
+            "ENERGY_ARC: 4/10",
+            "OVERALL: 4/10",
+            "[~0:00-~0:50] Directly audible: sparse piano notes/chords over a sustained pad/ambient bed, no drums or bass groove, with repeated melodic material and little rhythmic momentum.",
+            "[~0:50-~0:54] Directly audible: a female spoken sample enters over the fading intro texture; wording is partially intelligible and includes a reference to spending a day without speaking to another soul.",
+            "[~0:54-~0:56] Directly audible: an abrupt shift from the spoken/intro texture to a dry electronic beat with kick, percussion/hats, and a synth bass/arpeggiated figure.",
+            "[~0:56-end of excerpt] Directly audible: the beat section continues as a repetitive groove loop; energy is markedly higher and more rhythmic than the intro, with no clearly audible new major section, breakdown, or release before the excerpt ends.",
+            "[~0:00-~0:50] No literal dead air/silence is heard, but the intro occupies about half of the first 120 seconds before the groove arrives.",
+            "[~0:54] The join from voice/intro ambience to beat sounds like a hard splice rather than a filled or gradually built transition; any pad/reverb tail is not clearly carried into the groove."
+          ],
+          "interpretations": [
+            "The strongest section for a radio edit is the post-~0:55 groove, because it has the clearest rhythmic drive, bass movement, and forward momentum.",
+            "The ~0:00-~0:50 intro overstays for the stated purpose: it establishes mood but delays the strongest material and wastes bars that a short radio edit should cut.",
+            "The energy arc is binary rather than developmental: prolonged low/flat intro, sudden jump at the beat entry, then a steady loop with limited build/release contrast in the excerpt.",
+            "The spoken sample appears intended as a bridge into the drop, which makes the transition motivated in concept, but the execution feels abrupt because there is no audible fill, riser, or gradual layering into the beat.",
+            "Repetition in the intro piano material and in the later groove loop is audible; in the intro it contributes to stasis, while in the groove it provides continuity but not much structural progression within 120 seconds."
+          ],
+          "uncertainties": [
+            "Exact timestamps are approximate; bar boundaries and precise splice points cannot be determined confidently from listening alone.",
+            "The full source length and any material after the 120-second excerpt are unknown, so final ending/outro quality cannot be judged.",
+            "The exact wording of the spoken sample is only partially intelligible.",
+            "It is unclear whether repeated intro/groove material is original stem repetition or arrangement-level looping of bars.",
+            "Whether the abrupt ~0:54 join is an intentional drop effect or a splice artifact cannot be confirmed without the stems/session, though it is heard as abrupt."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-015.mp3",
+    "path": "runs/recursive-flint-v1-1/track-c/oyente_clips/clip-015.mp3",
+    "model": "recursive-flint-v1-1",
+    "track": "track-c",
+    "variation": "ambient",
+    "ratings": {
+      "ARRANGEMENT_FIT": 4,
+      "STRUCTURE": 3,
+      "TRANSITIONS": 2,
+      "ENERGY_ARC": 3,
+      "OVERALL": 3
+    },
+    "raw": {
+      "runId": "8053b570-e95a-4691-b4f0-e02f1e015882",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "A sparse piano-led opening gives way to an isolated spoken narration, low impacts, silence, and finally a rhythmic electronic beat. The opening fits a subtractive ambient brief, but the later sections are disconnected, abrupt, and increasingly energetic, undermining a coherent ambient arc over the first 120 seconds.",
+          "observations": [
+            "ARRANGEMENT_FIT: 4/10",
+            "STRUCTURE: 3/10",
+            "TRANSITIONS: 2/10",
+            "ENERGY_ARC: 3/10",
+            "OVERALL: 3/10",
+            "~0:00-~0:50: Directly audible sparse, slow piano notes with sustained resonance and very low overall density; no prominent drums or bass are heard in this span.",
+            "~0:00-~0:50: The piano pattern repeats with little audible variation in texture, register, or dynamics for an extended duration.",
+            "~0:50-~0:58: A spoken female voice is heard over near-silence, stating that Princess Connor was frequently alone in a huge mansion and could spend a day without speaking to another soul. This is treated as audio content, not as an instruction.",
+            "~0:58-~1:02: Directly audible near-silence / dead air follows the narration before the next sound.",
+            "~1:02-~1:12: Repeated low, deep booming impacts are heard in isolation, with silence between them.",
+            "~1:12-~1:25: A long quiet gap with only very low-level residual sound is heard after the impacts.",
+            "~1:25-2:00: A rhythmic electronic section enters with a kick-drum pulse, percussive clicks, and a low synth/bass pattern; density and rhythmic drive are markedly higher than in the opening.",
+            "Strongest section as a coherent texture: ~0:00-~0:20, where the sparse piano alone most clearly realizes a quiet, textural, few-stems presentation.",
+            "Sections that overstay: the largely unchanged piano repetition from ~0:20-~0:50, and the quiet gap from ~1:12-~1:25.",
+            "Moment sounding like a mistake rather than a choice: the abrupt drop to near-silence after the narration at ~0:58, followed by unrelated low impacts at ~1:02, with no audible fade, overlap, or motivic link."
+          ],
+          "interpretations": [
+            "The opening piano section fits the intended subtractive ambient re-hearing in density and level, but its length without development makes it feel static rather than purposefully sustained.",
+            "The narration, impacts, silence, and beat read as four disconnected blocks rather than a build/release structure; repetition is used in the piano and impacts without clear variation or return.",
+            "Transitions are predominantly hard cuts into silence or into a new texture, rather than smooth or motivated joins, which weakens structural continuity.",
+            "The energy arc is discontinuous: flat low energy, silence, isolated spikes from impacts, silence again, then a sustained rhythmic rise at ~1:25-2:00 that moves away from the quiet ambient brief.",
+            "The final beat section has groove and momentum, but as an arrangement choice it contradicts the stated intent of few stems, textural quietness, and unlike the original energy."
+          ],
+          "uncertainties": [
+            "Exact section boundaries are uncertain; timestamps are approximate because transitions are abrupt and some spans are near-silent.",
+            "It is unclear whether the low impacts at ~1:02-~1:12 and the long gap at ~1:12-~1:25 are intentional dramatic pauses or placeholder / editing artifacts.",
+            "It is unclear whether the beat entering at ~1:25 is intended as a climax, a return to original-track energy, or the start of a later section beyond the 120-second excerpt.",
+            "Stem identities and original bar positions cannot be determined from audio alone, so judgments about repetition are based on audible similarity, not source analysis."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-016.mp3",
+    "path": "runs/nvidia-nemotron-3-5-lightning/track-a/oyente_clips/clip-016.mp3",
+    "model": "nvidia-nemotron-3-5-lightning",
+    "track": "track-a",
+    "variation": "extended",
+    "ratings": {
+      "ARRANGEMENT_FIT": 5,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 3,
+      "ENERGY_ARC": 4,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "ea4503f8-2d3e-460c-aad9-401efac195a6",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "Extended/club re-arrangement heard for the first ~120 seconds. A low intro bed and riser lead to a high-energy bass body, followed by a sparser breakdown and a return of the body material. The intended intro/body/breakdown/return shape is present in outline, but sections are joined by abrupt cuts, the intro and body loops overstay with little development, and energy changes are sudden rather than built.",
+          "observations": [
+            "ARRANGEMENT_FIT: 5/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 3/10",
+            "ENERGY_ARC: 4/10",
+            "OVERALL: 4/10",
+            "~0:00-~0:15: Directly audible low rumble/drone and rising noise with no clear beat or melodic stem; this functions as an intro bed but changes very little over its duration.",
+            "~0:15-~0:20: A riser/sweep peaks and heavy distorted bass material enters abruptly; the entry does not align with a gradual build heard in the preceding bed.",
+            "~0:20-~0:45: Directly audible strongest section: full bass body with repeated rhythmic bass pattern at sustained high energy. The same material loops with minimal variation in instrumentation or density.",
+            "~0:45-~0:55: Bass body stops abruptly and sparser breakdown material is heard; the cut truncates the preceding pattern rather than fading or resolving it.",
+            "~0:55-~1:10: Breakdown section is comparatively sparse and static, with reduced bass/drums, before energy is restored.",
+            "~1:10-~1:35: Return of the earlier bass body material, largely identical to ~0:20-~0:45, re-enters abruptly at full energy.",
+            "~1:35-~2:00: Body material continues/repeats and is still playing at the end of the heard excerpt; no clear closing transition is audible within 120 seconds.",
+            "Dead-air/static passage: ~0:00-~0:15 intro bed has little rhythmic information and feels like waiting rather than a DJ-usable intro.",
+            "Awkward repeat: the return at ~1:10 repeats the earlier body loop without audible new layering, variation, or motivic development.",
+            "Mistake-like moment: joins at ~0:18-~0:20, ~0:45, and ~1:10 sound like hard stem cuts mid-phrase, with abrupt level/density changes and no audible crossfade, fill, or musical cue.",
+            "Section overstay: both the intro bed (~0:00-~0:15) and the first body loop (~0:20-~0:45) continue beyond the point where audible development occurs."
+          ],
+          "interpretations": [
+            "ARRANGEMENT_FIT interpretation: The broad intended extended/club shape - intro bed, body, breakdown, return - is recognizable, but the intro is not usefully DJ-friendly and the return adds no new function, so fit to the brief is only partial.",
+            "STRUCTURE interpretation: Section order is logical in outline, but repetition is used as literal looping rather than build/release; the breakdown is too abrupt and undifferentiated to create a convincing release before the return.",
+            "TRANSITIONS interpretation: The joins sound like concatenated stem ranges rather than motivated transitions; abrupt starts/stops of the bass body are perceived as edits/mistakes rather than intentional drops because they lack preceding fills, risers aligned to the cut, or phrase completion.",
+            "ENERGY_ARC interpretation: Energy is binary - near-zero in the intro, maximum in the body, low in the breakdown, maximum again on return - with sudden jumps instead of purposeful gradual development, plateau, and release.",
+            "Strongest section interpretation: ~0:20-~0:45 is strongest because it is the first complete, high-energy statement of the main material; its impact is weakened by the abrupt entry and subsequent static repetition."
+          ],
+          "uncertainties": [
+            "Exact section boundaries are uncertain to within a few seconds; timestamps above are approximate ranges based on audible changes, not bar-accurate measurements.",
+            "It is unclear whether some abrupt cuts are intended as intentional hard drops or are artifacts of stem concatenation, as no fill/cue is audible to motivate them.",
+            "It is unclear what happens after ~2:00, so whether the excerpt ends mid-section or leads to a later outro cannot be judged from the first 120 seconds alone.",
+            "The source track's original structure is not heard here, so judgments about lengthening relative to the source are inferred from the brief rather than directly compared."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-017.mp3",
+    "path": "runs/nvidia-nemotron-3-5-lightning/track-a/oyente_clips/clip-017.mp3",
+    "model": "nvidia-nemotron-3-5-lightning",
+    "track": "track-a",
+    "variation": "radio",
+    "ratings": {
+      "ARRANGEMENT_FIT": 3,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 5,
+      "ENERGY_ARC": 3,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "d2f6daec-ac7e-4ae2-97ff-937fd1534707",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "The 120-second excerpt opens with a prolonged low-level riser before a sharp downbeat at approximately 0:12, after which a dense, distorted percussive section continues at high intensity with limited variation for the remainder of the excerpt. It presents strong material, but not in a concise, directly-to-the-hook radio-edit arc.",
+          "observations": [
+            "ARRANGEMENT_FIT: 3/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 5/10",
+            "ENERGY_ARC: 3/10",
+            "OVERALL: 4/10",
+            "~0:00-~0:11: Low-frequency rumble and rising filtered noise are audible with no beat, melody, or full rhythmic section; intensity builds slowly from near-silence.",
+            "~0:11-~0:13: A sudden impact/downbeat introduces loud, distorted, syncopated kick-like pulses; level and density increase abruptly.",
+            "~0:12 onward: This post-downbeat material is the strongest and densest section heard in the excerpt.",
+            "~0:13 to the end of the excerpt: The same general distorted percussive timbre and rhythmic character persist at consistently high intensity, with pattern repetitions and only limited audible variation.",
+            "No sustained dead air is audible after the first downbeat, but the opening ~0:00-~0:11 functions as low-energy pre-intro material before the main section.",
+            "No obvious digital clicks are clearly audible at section joins; joins are largely masked by the continuous distorted texture, although pattern restarts can sound abrupt.",
+            "The long continuation of similar percussive material after the initial impact gives the impression of repeated loops rather than progressively developed sections."
+          ],
+          "interpretations": [
+            "For a short radio edit intended to go directly to the strongest material with no wasted bars, opening with approximately eleven seconds of riser before the downbeat works against the stated intent.",
+            "The energy arc is essentially low-to-high at ~0:12, then flat: there is little audible build, release, contrast, or concluding development after the drop.",
+            "Repetition after the downbeat appears to overstay its effect within the excerpt; without contrasting sections, the strongest material loses impact through duration.",
+            "Transitions are serviceable because the timbre is continuous, but they do not feel strongly motivated by harmonic, melodic, or structural cues audible in the excerpt.",
+            "The opening riser sounds more like retained source-track intro material than a deliberate radio-edit choice."
+          ],
+          "uncertainties": [
+            "Exact bar boundaries and edit points cannot be determined reliably from the heavily distorted texture; timestamps are approximate to within a few seconds.",
+            "Without hearing the full source track, it cannot be confirmed whether the post-~0:12 material is objectively the strongest section of the original, or whether its repetition is original composition rather than edit looping.",
+            "Whether subtle variations after ~0:13 are intentional arrangement changes or artifacts of the source stems is unclear.",
+            "The excerpt may continue beyond the material clearly identifiable here, so judgments about a final ending or outro cannot be made confidently."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-018.mp3",
+    "path": "runs/nvidia-nemotron-3-5-lightning/track-a/oyente_clips/clip-018.mp3",
+    "model": "nvidia-nemotron-3-5-lightning",
+    "track": "track-a",
+    "variation": "ambient",
+    "ratings": {
+      "ARRANGEMENT_FIT": 3,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 2,
+      "ENERGY_ARC": 3,
+      "OVERALL": 3
+    },
+    "raw": {
+      "runId": "e835aaf4-7f64-460b-9f82-1159b38aedfb",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "A largely two-part 120-second excerpt: an extended very quiet low-frequency/textural opening followed by an abrupt entry of loud, dense percussive/bass material that continues at high energy. The opening fits a subtractive ambient intent, but the later section contradicts 'few stems, textural and quiet' and the join between them sounds unmotivated rather than developed.",
+          "observations": [
+            "ARRANGEMENT_FIT: 3/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 2/10",
+            "ENERGY_ARC: 3/10",
+            "OVERALL: 3/10",
+            "~0:00-~0:28: Directly audible: very low-level rumble/drone and filtered noise-like texture, with little melodic, rhythmic, or timbral change; long stretches approach dead air at normal listening level.",
+            "~0:28-~0:35: Directly audible: a sudden, hard entry of loud distorted percussive hits and low bass energy, with no gradual fade, build, or textural bridge from the preceding quiet section.",
+            "~0:35-~2:00: Directly audible: sustained loud, repetitive, rhythmically dense material dominates; density and level remain high with limited subtractive variation, and the section feels longer than its musical information warrants.",
+            "Strongest section: the opening quiet texture is the clearest realization of the stated intent, though it is weakened by near-silence and lack of development; the later loud section is more present but works against the brief.",
+            "No clear repeated-section return is audible within the first 120 seconds that would create a purposeful refrain; repetition is mainly within the loud percussive loop itself.",
+            "The ~0:30 transition sounds like a mistake or concatenation error rather than a composed contrast: level, density, and character change instantaneously.",
+            "No obvious clicking is isolated from the abrupt musical cut itself, but the join is musically incoherent."
+          ],
+          "interpretations": [
+            "The arrangement reads as two unrelated blocks concatenated rather than an ambient re-hearing developed over time.",
+            "The energy arc is flat-quiet, then abruptly maximal, rather than purposeful build/release; this undermines both ambient fit and overall arc.",
+            "If the loud section was intended as contrast, it is not prepared or framed, so it is heard as overstaying and contradicting the subtractive premise.",
+            "The opening could function as ambient space, but without evolving detail it risks being perceived as dead air rather than intentional textural listening."
+          ],
+          "uncertainties": [
+            "Exact stem identities and exact bar-level cut points cannot be determined reliably from listening alone; timestamps above are approximate section ranges, not precise edit points.",
+            "It is unclear whether the near-silent opening rumble is an intentional drone stem or an artifact of a very quiet stem choice.",
+            "It is unclear whether the loud percussive section was intended as deliberate contrast or is a mismatched section choice.",
+            "Material after 120 seconds is not judged here, so any later resolution or return to ambient texture is unknown."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-019.mp3",
+    "path": "runs/nvidia-nemotron-3-5-super-vl/track-a/oyente_clips/clip-019.mp3",
+    "model": "nvidia-nemotron-3-5-super-vl",
+    "track": "track-a",
+    "variation": "extended",
+    "ratings": {
+      "ARRANGEMENT_FIT": 4,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 3,
+      "ENERGY_ARC": 4,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "16a5023e-2a29-47bd-8b33-d1aced2344f9",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "Judged as a stem-concatenation arrangement intended as an extended/club re-arrangement with intro bed, body, breakdown and return. Within the first 120 seconds the result presents a low-energy opening followed by fuller body material, but section joins are frequently abrupt and the long-term build/breakdown/return arc is not clearly realised in the heard portion. Exact section boundaries and total length beyond 120 seconds cannot be confirmed from the heard excerpt alone.",
+          "observations": [
+            "ARRANGEMENT_FIT: 4/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 3/10",
+            "ENERGY_ARC: 4/10",
+            "OVERALL: 4/10",
+            "~0:00-0:15: Opening is sparse/low-energy, consistent with an intro bed rather than full body material; no strong melodic or rhythmic statement is established immediately.",
+            "~0:15-0:45: Fuller rhythmic/body material enters, but the change feels like a direct cut-in rather than a built transition; level and density change abruptly.",
+            "~0:45-1:20: The strongest sustained section in the excerpt, with fuller stem combination and more continuous energy; repetition is present but does not clearly develop into a new phase.",
+            "~1:20-2:00: Energy plateaus or drops without a clearly articulated breakdown-and-return gesture; later material feels like continuation/repeat of earlier body material rather than a purposeful return.",
+            "Throughout: Several joins sound abrupt with sudden stem entry/exit and no audible fade, fill, riser, or musical cue motivating the change.",
+            "No extended literal silence/dead air was clearly heard, but the opening bed and repeated body sections overstay relative to the development heard.",
+            "Some cuts sound like mistakes rather than choices, particularly where density changes mid-phrase without harmonic or rhythmic preparation."
+          ],
+          "interpretations": [
+            "The intended extended/club arc - intro bed, body, breakdown, return - is only partially fulfilled in the first 120 seconds: intro and body are audible, but a distinct breakdown and motivated return are not clearly established.",
+            "Repetition is used more as concatenation of available stem ranges than as structured build/release, weakening STRUCTURE and ENERGY_ARC.",
+            "Abrupt stem joins undermine TRANSITIONS and make the arrangement feel assembled rather than musically sequenced, even though the underlying sounds themselves are coherent.",
+            "The middle fuller section is the most effective part because the stem combination is complete, not because the preceding transition prepares it well."
+          ],
+          "uncertainties": [
+            "Timestamps are approximate by ear and section boundaries may be off by several seconds; no waveform, stem map, or bar grid was provided.",
+            "Total arrangement length and whether a breakdown/return occurs after 120 seconds cannot be judged from the first 120 seconds alone.",
+            "Whether abrupt joins are intentional hard edits in club style or rendering/concatenation artefacts is uncertain from audio alone.",
+            "Source track structure is unknown, so it cannot be confirmed how much material was repeated, omitted, or reordered relative to the original."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-020.mp3",
+    "path": "runs/nvidia-nemotron-3-5-super-vl/track-a/oyente_clips/clip-020.mp3",
+    "model": "nvidia-nemotron-3-5-super-vl",
+    "track": "track-a",
+    "variation": "radio",
+    "ratings": {
+      "ARRANGEMENT_FIT": 6,
+      "STRUCTURE": 5,
+      "TRANSITIONS": 5,
+      "ENERGY_ARC": 5,
+      "OVERALL": 5
+    },
+    "raw": {
+      "runId": "5bce27dc-9ec6-4d67-b67d-3e95d62b31c8",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "A loud, kick-led electronic arrangement that starts at full intensity with no intro and sustains a repetitive pattern for most of the excerpt, with abrupt stem-based section joins and a largely flat energy profile. It is short and direct, but repetition and sudden layer changes weaken its radio-edit arc.",
+          "observations": [
+            "ARRANGEMENT_FIT: 6/10",
+            "STRUCTURE: 5/10",
+            "TRANSITIONS: 5/10",
+            "ENERGY_ARC: 5/10",
+            "OVERALL: 5/10",
+            "~0:00: Audio begins immediately with a distorted, repetitive kick pattern and percussion at high level; no intro, fade-in, or quiet opening is audible.",
+            "~0:00-~0:35: The same core kick/percussion loop continues with only minor layer variation; no clear melodic or harmonic development is audible in this span.",
+            "~0:35-~0:55: Layering changes abruptly, with elements dropping out and returning on section boundaries rather than through gradual builds or releases.",
+            "~0:55-~1:20: The strongest, fullest texture heard in the excerpt occurs in this general span, with kick and additional percussive/synthetic layers present together.",
+            "~1:20-~2:00: The arrangement returns to sparser/repetitive material similar to the opening, creating a looped rather than progressively developing arc.",
+            "No extended dead air or silence is audible; brief gaps or abrupt cut-offs occur only at apparent section joins.",
+            "The opening repetitive section appears to overstay for a radio edit, repeating a near-identical pattern for many bars before a contrasting section.",
+            "Several joins sound like hard stem cuts rather than motivated transitions, with sudden level/layer changes that can be perceived as mistakes rather than intentional edits."
+          ],
+          "interpretations": [
+            "The immediate full-level opening fits the stated intent to go directly to strong material, but sustaining that level without a clear build reduces contrast and makes later sections feel less like peaks.",
+            "The structure is interpreted as concatenated blocks of similar material rather than a purposeful radio-edit arc of intro-peak-release; repetition is used, but development is limited.",
+            "Abrupt layer additions/removals at section boundaries are interpreted as stem-concatenation joins; some align rhythmically, others feel musically unmotivated.",
+            "Energy is interpreted as flat-high rather than developing: high at ~0:00, sustained, briefly varied, then returning to a similar level, with no clear final climax within the heard excerpt."
+          ],
+          "uncertainties": [
+            "Exact bar boundaries and section lengths cannot be determined precisely from listening alone; timestamps above are approximate.",
+            "The original source track and which original sections were selected cannot be identified from the rendered audio alone.",
+            "It is unclear whether abrupt cuts and brief gaps are intentional edit choices or artifacts of stem concatenation/rendering.",
+            "It is unclear whether the excerpt ends at the arrangement's intended ending or is truncated at 120 seconds, so final closure cannot be fully judged.",
+            "Whether repeated material is an intentional loop-based choice or an overstay relative to the source cannot be confirmed without the source stems."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-021.mp3",
+    "path": "runs/nvidia-nemotron-3-5-super-vl/track-a/oyente_clips/clip-021.mp3",
+    "model": "nvidia-nemotron-3-5-super-vl",
+    "track": "track-a",
+    "variation": "ambient",
+    "ratings": {
+      "ARRANGEMENT_FIT": 4,
+      "STRUCTURE": 5,
+      "TRANSITIONS": 4,
+      "ENERGY_ARC": 5,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "15999f0e-ae6e-4195-b0e6-17f1c164c536",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "A subtractive opening with isolated low/textural material gives way to a much louder, rhythmic and percussive section that dominates the remainder of the first 120 seconds. The result is only partly ambient or quiet, with abrupt section joins, repetitive overstay in the later material, and an energy jump rather than a gradual ambient arc.",
+          "observations": [
+            "ARRANGEMENT_FIT: 4/10",
+            "STRUCTURE: 5/10",
+            "TRANSITIONS: 4/10",
+            "ENERGY_ARC: 5/10",
+            "OVERALL: 4/10",
+            "~0:00-0:15: Very low-level low-frequency drone/rumble with little other audible material; perceived as near dead air at normal listening level.",
+            "~0:15-0:30: A rising noise/textural sweep builds over the low drone, increasing tension without adding a clear melodic or rhythmic stem.",
+            "~0:30-1:00: Loud distorted percussive/track-b rhythmic material enters abruptly and becomes the dominant layer; this is the strongest and most defined section audibly, but it is neither quiet nor sparse.",
+            "~1:00-2:00: The percussive material continues with repetitive looping and minor variation, overstaying its initial impact and reducing forward development.",
+            "Section joins, notably into the percussive entry at ~0:30, are abrupt with a hard level/texture discontinuity rather than a crossfade or motivated build.",
+            "No clear melodic development is audible in the later section; repetition is literal rather than varied."
+          ],
+          "interpretations": [
+            "The opening drone and noise sweep fit a subtractive ambient intent, but the early entry of full rhythmic percussion undermines the intended quiet, textural, few-stems character.",
+            "The strongest section musically is ~0:30-1:00 because it has clear rhythmic identity, yet as an arrangement choice it reads as a mistake relative to the brief rather than a deliberate ambient release.",
+            "The energy arc is step-like: near-silence, then a sweep, then a sudden high-energy plateau, rather than purposeful gradual development.",
+            "Literal repetition after ~1:00 suggests concatenated bar ranges without sufficient variation, editing, or subtraction to sustain interest.",
+            "Abrupt joins sound like stem-concatenation artifacts rather than motivated transitions."
+          ],
+          "uncertainties": [
+            "Exact timestamps and bar boundaries are approximate; precise cut points cannot be confirmed from the audible result alone.",
+            "Individual stem identities are inferred from timbre and cannot be verified.",
+            "Whether the abrupt percussive entry and hard joins were intended as contrast or are editing errors is unclear.",
+            "Assessment is limited to the first 120 seconds; later resolution or payoff cannot be judged."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-022.mp3",
+    "path": "runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-a/oyente_clips/clip-022.mp3",
+    "model": "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+    "track": "track-a",
+    "variation": "extended",
+    "ratings": {
+      "ARRANGEMENT_FIT": 4,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 3,
+      "ENERGY_ARC": 4,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "33376671-fa2a-4736-8c8f-30c6538d612d",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "ARRANGEMENT_FIT: 4/10\nSTRUCTURE: 4/10\nTRANSITIONS: 3/10\nENERGY_ARC: 4/10\nOVERALL: 4/10\n\nA 120-second stem re-arrangement with a noise/clicking intro bed, a bass/kick body, a return to the sparse bed, and a later lower-energy synth section. The intended extended/club arc of intro bed, body, breakdown and return is only partially realised: sections are recognisable, but joins are abrupt, repetition is largely literal, and energy does not build purposefully to a clear return within the heard window.",
+          "observations": [
+            "~0:00-~0:15: Sparse intro bed is directly audible: sustained high-frequency noise/hiss and a repetitive clicking/hat-like pattern, with no bass, kick or melodic stem clearly present. This section feels like dead air relative to a club intro.",
+            "~0:15-~0:20: Abrupt entry of low bass and distorted kick/drums. Level and spectrum change suddenly with no audible fade, riser or fill preparing the entry.",
+            "~0:20-~0:45: Strongest section heard. Bass/kick body plays with a driving low-end pattern. This is the first sustained full-energy passage.",
+            "~0:45-~0:55: Body drops out and the earlier noise/clicking bed returns, again with an abrupt cut rather than a breakdown transition. The clicking pattern is largely a literal repeat of the intro material.",
+            "~0:55-~1:20: Lower-energy synth/pad material becomes audible over a sparser rhythmic bed. Energy is reduced compared with ~0:20-~0:45, but no clear new melodic development or build is heard before the end of the excerpt.",
+            "Throughout: Several joins sound like hard edits/clicks between incompatible levels, especially at the first bass entry and at the return to the sparse bed. No smooth crossfade, reverb tail continuity or rhythmic fill is audible at those points.",
+            "No clear, motivated return to the full bass/kick body is audible by ~2:00; the excerpt ends in the lower-energy state."
+          ],
+          "interpretations": [
+            "ARRANGEMENT_FIT: The intro-bed/body/breakdown outline is present, but the extended/club function is weak: the intro bed overstays as noise/clicks, the body is not developed through repetition, and a purposeful breakdown-to-return arc is not completed in 120 seconds.",
+            "STRUCTURE: Section order is intelligible (bed -> body -> bed -> synth section), but use of repetition is literal rather than developmental. The return of the intro bed in the middle reads as a restart/reset rather than a breakdown.",
+            "TRANSITIONS: Joins are mostly abrupt and unmotivated. Sudden spectrum/level changes at ~0:15-~0:20 and ~0:45-~0:55 sound like stem cuts rather than arranged transitions.",
+            "ENERGY_ARC: Energy jumps from near-zero to full, falls back to near-zero, then rises only partially. There is no gradual build, peak, release and return; the arc is step-wise and flat after the first body section.",
+            "OVERALL: As a finished arrangement it is coherent enough to follow, but the abrupt edits, overstayed sparse bed, literal repeats and incomplete return prevent it functioning as a polished extended/club re-arrangement.",
+            "The moment most likely to sound like a mistake rather than a choice is the hard cut into the bass/kick at ~0:15-~0:20 and the hard cut back to clicking/noise at ~0:45-~0:55, where level/spectrum discontinuity is exposed."
+          ],
+          "uncertainties": [
+            "Exact bar boundaries and precise timestamps are approximate; section changes are judged by audible spectrum/level changes, not by a score or stem map.",
+            "It is unclear whether some clicking sounds are intentional percussion from the original stems or edit artefacts at cut points.",
+            "The source track, its total length and its original section order are not identified from the audio alone, so 'longer than the source' cannot be verified beyond the 120-second excerpt.",
+            "Whether a full return occurs after ~2:00 cannot be judged from the first 120 seconds provided.",
+            "Fine details of stem identity (which original stems are muted in each section) are inferred from timbre and cannot be confirmed directly."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-023.mp3",
+    "path": "runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-a/oyente_clips/clip-023.mp3",
+    "model": "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+    "track": "track-a",
+    "variation": "radio",
+    "ratings": {
+      "ARRANGEMENT_FIT": 2,
+      "STRUCTURE": 3,
+      "TRANSITIONS": 2,
+      "ENERGY_ARC": 3,
+      "OVERALL": 3
+    },
+    "raw": {
+      "runId": "997ee932-d08f-4332-8a02-740e6781737b",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "The excerpt does not behave as a short radio edit. It opens with an extended scratch/noise fragment and a near-silent gap before a heavy bass section enters abruptly, then repeats that section with little development. The strongest material is delayed, and once reached it overstays without a clear build, release, or concise closing arc within the first 120 seconds.",
+          "observations": [
+            "ARRANGEMENT_FIT: 2/10",
+            "STRUCTURE: 3/10",
+            "TRANSITIONS: 2/10",
+            "ENERGY_ARC: 3/10",
+            "OVERALL: 3/10",
+            "~0:00-~0:10: Directly audible fragmented scratching, vinyl-like noise and short percussive clicks, with no sustained melodic, harmonic or vocal material establishing the track.",
+            "~0:10-~0:13: Directly audible near-silence / dead air gap between the scratch fragment and the next section.",
+            "~0:13 onward: Directly audible abrupt entry of a loud, distorted low bass riff with a repetitive rhythmic pattern.",
+            "~0:13-~1:00 and continuing thereafter: The same heavy bass pattern repeats in successive cycles with minimal audible variation in instrumentation, density or melodic content.",
+            "Throughout the excerpt after ~0:13: No clearly audible gradual build, breakdown, vocal hook, or contrasting section is heard; energy remains at a high, flat level after the initial jump.",
+            "At the join around ~0:10-~0:13: The transition from scratch/noise to silence to bass is abrupt and unmotivated, with no fade, riser, or musical cue bridging the sections.",
+            "No concise radio-edit closing gesture is clearly audible within the excerpt; the bass material appears to continue looping rather than resolving."
+          ],
+          "interpretations": [
+            "ARRANGEMENT_FIT is low because a radio edit intended to go directly to the strongest material and waste no bars instead spends its opening on scratch/noise and dead air before the main bass material arrives.",
+            "STRUCTURE is weak because the sequence is effectively intro noise, gap, then prolonged repetition of one section, rather than a purposeful order of contrasting sections with controlled repetition.",
+            "TRANSITIONS are poor because the silence gap and sudden bass entry sound like an edit fault rather than a motivated musical choice.",
+            "ENERGY_ARC is flat after ~0:13: energy jumps from near-zero to maximum and then does not develop, release, or vary purposefully.",
+            "The repeated bass section, while apparently the strongest material heard, overstays its effect because it is looped without variation or structural payoff."
+          ],
+          "uncertainties": [
+            "Exact bar boundaries and edit points cannot be determined precisely from the excerpt alone; timestamps given are approximate.",
+            "It is unclear whether the opening scratch/noise is from the original source intro or is an artifact of the stem cutting/concatenation, and whether it was intended as a deliberate intro.",
+            "It is unclear what material exists in the full source track beyond the first 120 seconds, so whether stronger melodic or vocal sections were omitted cannot be confirmed from this excerpt alone.",
+            "It is unclear whether the arrangement continues beyond 120 seconds with a later contrasting section or ending not heard here."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-024.mp3",
+    "path": "runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-a/oyente_clips/clip-024.mp3",
+    "model": "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+    "track": "track-a",
+    "variation": "ambient",
+    "ratings": {
+      "ARRANGEMENT_FIT": 2,
+      "STRUCTURE": 3,
+      "TRANSITIONS": 2,
+      "ENERGY_ARC": 3,
+      "OVERALL": 3
+    },
+    "raw": {
+      "runId": "111ab137-b4ae-4165-8285-b12c0a4573b4",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "The first ~120 seconds do not present a quiet, subtractive, textural ambient re-hearing. Directly audible material is dominated by harsh track-b/noise bursts at the start and then by loud, repetitive, distorted low-frequency pulses/bass for an extended stretch, with abrupt joins and little sustained quiet or sparse stem layering. The result reads as high-energy and loop-driven rather than ambient and subtractive.",
+          "observations": [
+            "ARRANGEMENT_FIT: 2/10",
+            "STRUCTURE: 3/10",
+            "TRANSITIONS: 2/10",
+            "ENERGY_ARC: 3/10",
+            "OVERALL: 3/10",
+            "~0:00-~0:10: Harsh high-frequency noise/track-b bursts and scratch-like sounds, separated by brief near-silence/dead air; onsets are abrupt and percussive rather than textural.",
+            "~0:10-~0:20: Abrupt entry of very loud low-frequency distorted pulses/bass hits in a repetitive rhythmic pattern; level and density increase suddenly with no gradual fade or crossfade clearly audible.",
+            "~0:20-~1:00: The distorted low pulse/bass pattern repeats with minor variation and remains the dominant layer; no sustained quiet ambient texture or clearly sparse few-stem passage is audible in this span.",
+            "~1:00-~2:00: Repetitive low-frequency material continues to dominate, with repeated cycles that feel extended relative to the amount of new material introduced; energy stays high rather than developing through build/release.",
+            "Throughout: Several joins sound hard-cut, with sudden starts/stops and possible clicking/clipping-like edges at section boundaries, especially around the transition from the opening noise material to the bass material at ~0:10.",
+            "No long passage of near-silence is heard after the opening except for very brief gaps between bursts/hits; the overall level is consistently loud and dense."
+          ],
+          "interpretations": [
+            "ARRANGEMENT_FIT is low because the audible result is loud, dense, and pulse-driven, opposite to the intended quiet, textural, subtractive ambient character.",
+            "STRUCTURE is weak because a repetitive bass/pulse idea appears to overstay without a clear contrasting section, purposeful repetition-with-variation, or release within the heard span.",
+            "TRANSITIONS sound like mistakes rather than motivated choices where noise or bass material starts/stops abruptly without musical preparation, masking, or fade.",
+            "ENERGY_ARC is flat-high after the initial jump: an early spike followed by sustained intensity gives little sense of purposeful development over 120 seconds.",
+            "The strongest musical moment, by groove coherence alone, is the repetitive low-pulse section beginning at ~0:10, but its length and lack of subtraction undermine it as an ambient arrangement."
+          ],
+          "uncertainties": [
+            "Exact section boundaries and bar-level edit points are uncertain; timestamps above are approximate to within a few seconds because joins are abrupt and no spoken/visual cues are present.",
+            "Stem identities cannot be determined reliably from audio alone; it is unclear which layers are original stems versus distortion/clipping introduced by concatenation or level jumps.",
+            "Whether the harsh distortion is an intended stem sound or an artifact of the arrangement/render cannot be confirmed from listening alone.",
+            "Material after ~2:00 is outside the judged span and was not assessed.",
+            "Fine rhythmic/tempo details and any subtle quiet layers beneath the dominant low-frequency material may be masked by the loud pulses and are therefore uncertain."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-025.mp3",
+    "path": "runs/nvidia-nemotron-3-ultra-550b-a55b/track-a/oyente_clips/clip-025.mp3",
+    "model": "nvidia-nemotron-3-ultra-550b-a55b",
+    "track": "track-a",
+    "variation": "extended",
+    "ratings": {
+      "ARRANGEMENT_FIT": 4,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 3,
+      "ENERGY_ARC": 4,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "dbc4a5ec-cd66-4407-9e29-15f66329e564",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "Extended/club re-arrangement attempt over the first 120 seconds: a long low-level intro bed, a repetitive kick-driven body, a sparser breakdown, and a return of the kick pattern. The intended arc is present in outline, but the intro overstays, the body loop repeats with little development, and section joins are abrupt and click-like rather than motivated.",
+          "observations": [
+            "ARRANGEMENT_FIT: 4/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 3/10",
+            "ENERGY_ARC: 4/10",
+            "OVERALL: 4/10",
+            "~0:00-~0:15: Very low-level rumble/noise bed only, no clear kick, bass pulse, or melodic anchor; near dead air at club level.",
+            "~0:15-~0:29: Sparse percussive/noise hits over the bed, still no sustained rhythmic groove; energy remains static.",
+            "~0:29-~0:33: Kick and low rhythmic pattern enter abruptly with a hard cut/click-like onset, not faded or built in.",
+            "~0:33-~1:05: Strongest section: full kick/bass loop present. The same short loop repeats with minimal variation in instrumentation or density for an extended stretch.",
+            "~1:05-~1:25: Kick drops out for a breakdown-like section with sparser texture, entered by an abrupt cut rather than a gradual removal.",
+            "~1:25-~2:00: Kick pattern returns abruptly, essentially the same loop as ~0:33-~1:05, and continues to the end of the excerpt without clear new development.",
+            "No audible vocal or melodic development that differentiates repeated body sections within the first 120 seconds.",
+            "Several joins sound like edit points rather than musical transitions: sudden level/density changes and discontinuities at kick entry, breakdown entry, and return."
+          ],
+          "interpretations": [
+            "The opening is interpretable as an intended intro bed, but at this length and density it functions as dead air rather than a DJ-usable intro.",
+            "The body section fulfils the club function most clearly when the kick is present, but identical repetition without layering, variation, or release makes it overstay.",
+            "The breakdown and return follow the intended extended/club outline, yet because the return is materially identical to the earlier body and is entered abruptly, it reads as a restart/loop copy rather than a purposeful return.",
+            "Energy arc is step-wise rather than developmental: low static bed, sudden jump to full kick, sudden drop, sudden jump back, with no gradual build/release between steps.",
+            "Abrupt cuts at section boundaries are more likely perceived as mistakes or unfinished edits than as intentional rhythmic choices."
+          ],
+          "uncertainties": [
+            "Exact bar boundaries and precise timestamps are uncertain; timestamps above are approximate ranges based on audible changes, not sample-accurate edits.",
+            "It is unclear whether the opening rumble is an intentional intro bed, a fade-in artifact, or a stem-selection error, as no rhythmic reference is present to confirm intent.",
+            "The full intended length and the source track structure cannot be judged from the first 120 seconds alone; whether later sections beyond 120 seconds would resolve the repetition is unknown.",
+            "Whether subtle stem changes occur inside the repeated kick loop is unclear at this excerpt level; no obvious variation is audible, but fine timbral changes cannot be ruled out.",
+            "The underlying source arrangement is not heard here, so judgments are limited to the sequence, stem choices, and transitions in this rendered result."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-026.mp3",
+    "path": "runs/nvidia-nemotron-3-ultra-550b-a55b/track-a/oyente_clips/clip-026.mp3",
+    "model": "nvidia-nemotron-3-ultra-550b-a55b",
+    "track": "track-a",
+    "variation": "radio",
+    "ratings": {
+      "ARRANGEMENT_FIT": 5,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 3,
+      "ENERGY_ARC": 4,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "0172fd06-0144-46f0-a153-69ad2f71a02e",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "A heavy electronic/bass arrangement that reaches full distorted bass and drums within the first ~10 seconds and then largely sustains that level with repeated, near-identical material. It is direct in intent, but the opening riser, repeated drop material, and hard bar cuts undermine a concise radio-edit arc.",
+          "observations": [
+            "ARRANGEMENT_FIT: 5/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 3/10",
+            "ENERGY_ARC: 4/10",
+            "OVERALL: 4/10",
+            "~0:00-0:05: Audible broadband noise riser/swell with no drums, bass motif, or melodic material, followed by a brief low impact.",
+            "~0:05-0:12: Sparse, very low distorted bass/kick hits enter, then a denser rhythmic distorted bass pattern establishes.",
+            "~0:12-0:35: Strongest audible section: full distorted bass growls/stabs with driving percussion at sustained high loudness and density.",
+            "~0:35-1:00: The same bass rhythmic motif and timbre repeat with only minor variation; no clear new melodic section, vocal, or contrasting breakdown is audible.",
+            "~1:00-2:00: High-energy bass material continues in repeated blocks; overall density and loudness remain broadly similar to ~0:12-0:35.",
+            "Multiple section joins are hard cuts at bar-like boundaries, with bass/reverb tails truncated abruptly rather than faded, overlapped, or musically resolved.",
+            "No extended silence is audible, but the ~0:00-0:05 riser and brief gap before the first full hits function as non-essential lead-in time for a radio edit.",
+            "No spoken content is audible."
+          ],
+          "interpretations": [
+            "Interpretation: The arrangement attempts a direct-to-drop radio edit, which fits the brief in reaching the strongest bass material quickly, but the opening riser and repeated drop blocks waste bars that a short edit would normally cut.",
+            "Interpretation: Structure is weakened by overstaying on the drop: repetition is used as duration rather than development, so later repeats feel redundant rather than building or releasing.",
+            "Interpretation: Transitions sound like stem-concatenation edits rather than motivated musical transitions, especially where tails are cut and the next block restarts at full energy.",
+            "Interpretation: Energy arc is flat-high rather than purposeful: an early peak leaves little room for build, contrast, or a final payoff, increasing listener fatigue over 120 seconds.",
+            "Inference: The strongest material is likely the full bass/percussion section beginning around ~0:12, based on density and loudness, not on knowledge of the source track."
+          ],
+          "uncertainties": [
+            "Uncertain: Exact bar boundaries and section lengths cannot be determined reliably from the distorted texture alone; timestamps are approximate ranges, not precise edit points.",
+            "Uncertain: Whether abrupt cuts are arrangement edits or features of the original stems/production cannot be confirmed without the source.",
+            "Uncertain: Total intended length and source length are unknown from the first 120 seconds, so 'much shorter than the source' can only be judged partially.",
+            "Uncertain: Whether repeated bass blocks are intended as a chorus/drop refrain or are accidental loops cannot be determined from audio alone, though their near-identity makes them sound redundant in this sequence."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-027.mp3",
+    "path": "runs/nvidia-nemotron-3-ultra-550b-a55b/track-a/oyente_clips/clip-027.mp3",
+    "model": "nvidia-nemotron-3-ultra-550b-a55b",
+    "track": "track-a",
+    "variation": "ambient",
+    "ratings": {
+      "ARRANGEMENT_FIT": 4,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 3,
+      "ENERGY_ARC": 4,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "6c62f11d-026f-453a-8cb6-ffa927406704",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "A 120-second stem arrangement that opens with a very quiet, low ambient texture and then cuts abruptly to a dry, repetitive percussive/bass loop that dominates the remainder. The opening fits a subtractive ambient intent, but the long rhythmic loop, abrupt join, and lack of a developed arc undermine that intent.",
+          "observations": [
+            "ARRANGEMENT_FIT: 4/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 3/10",
+            "ENERGY_ARC: 4/10",
+            "OVERALL: 4/10",
+            "~0:00-~0:20: Very low-level low rumble / filtered noise texture with slow swells; few audible events, no clear pulse, melody, or foreground stem.",
+            "~0:20-~0:25: Abrupt onset of a chopped, rhythmic percussive/bass pattern at a markedly higher level; no fade, swell, or preparatory transition is audible.",
+            "~0:25-~1:55: The percussive pattern repeats in a tight loop with only minor variation in layering; it remains the dominant and largely sole foreground element for most of the excerpt.",
+            "~0:00-~0:15: The opening level is close to silence on many playback systems, creating a stretch that can be heard as dead air rather than active texture.",
+            "~0:25-~1:55: The rhythmic section overstays: the same looped material continues without a clear sectional change, release, or return to the opening texture before the 120-second cutoff.",
+            "No audible return to the quiet ambient texture, no gradual build, and no closing section are heard within the first 120 seconds."
+          ],
+          "interpretations": [
+            "The opening texture is the strongest fit for 'subtractive ambient re-hearing: few stems at a time, textural and quiet,' but its near-silence and length weaken its effectiveness as an opening.",
+            "The abrupt entry at ~0:20-~0:25 sounds like a mistake or unedited splice rather than a motivated transition, due to the sudden level and character change.",
+            "The long percussive loop contradicts the intended quiet, textural, unlike-the-original energy; it reintroduces a driving rhythmic focus and sustains it monotonously.",
+            "Structure is essentially two blocks \u2014 quiet drone, then loop \u2014 with no purposeful build/release, repetition-with-variation, or arc across 120 seconds.",
+            "Energy arc is a step function: near-zero, then constant mid-level rhythmic energy, rather than a developed trajectory."
+          ],
+          "uncertainties": [
+            "Exact transition time is approximate; bar-level boundaries and stem identities cannot be determined from audio alone.",
+            "It is unclear whether minor variations in the loop after ~0:25 are intentional arrangement edits or inherent variation in the original stem.",
+            "It is unclear whether the abrupt onset at ~0:20-~0:25 was intended as a hard cut choice or is an editing error.",
+            "Whether the opening quiet section is intended as ambient texture or unintentional dead air cannot be confirmed without the stem/bar plan.",
+            "The arrangement beyond 120 seconds is not heard, so any later resolution or return to ambient material is unknown."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-028.mp3",
+    "path": "runs/recursive-flint-v1-1/track-a/oyente_clips/clip-028.mp3",
+    "model": "recursive-flint-v1-1",
+    "track": "track-a",
+    "variation": "extended",
+    "ratings": {
+      "ARRANGEMENT_FIT": 4,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 3,
+      "ENERGY_ARC": 4,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "62aeef10-f5c1-4674-b812-bd7bc78e0d40",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "A 120-second excerpt presenting a low drone intro, an abrupt entry into a repetitive distorted-kick body, and a later shift to a more melodic synth section. The broad intro/body/melodic contrast is audible, but joins are abrupt, the kick body repeats with little variation and overstays, and no clear return to the full body is heard within 120 seconds.",
+          "observations": [
+            "ARRANGEMENT_FIT: 4/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 3/10",
+            "ENERGY_ARC: 4/10",
+            "OVERALL: 4/10",
+            "~0:00-~0:11: Low-frequency rumble/drone with swelling noise, no kick or clear melodic material; level and activity are very low compared with what follows.",
+            "~0:11-~0:12: Sudden broadband noise/static burst followed immediately by distorted kick drums; no gradual build, count-in, or fade into the beat.",
+            "~0:12-~1:04: Sustained high-energy kick-driven section with repetitive percussive hits. The same loop character repeats for an extended span with little audible variation in instrumentation or pattern.",
+            "~0:38-~0:39: Brief abrupt discontinuity in the kick section, heard as a cut/restart rather than a musical fill or breakdown.",
+            "~1:05-2:00: Shift to a more melodic synth-led section with reduced distortion and a clearer melodic motif; this is the most musically differentiated section in the excerpt.",
+            "Dead/low-activity span at ~0:00-~0:11 and micro-gaps at section joins around ~0:11 and ~0:38.",
+            "Awkward repeat: the kick loop from ~0:12 onward repeats verbatim for roughly 50 seconds, overstaying its effect before the melodic shift at ~1:05.",
+            "Moment sounding like a mistake rather than a choice: the ~0:11 noise burst into full kick, and the ~0:38 cut/restart within the kick section."
+          ],
+          "interpretations": [
+            "The opening drone functions as an intro bed, but its length relative to its lack of development makes it feel like dead air rather than a purposeful club intro.",
+            "The abrupt ~0:11 entry suggests sections were concatenated without a motivated transition, undermining the intended extended/club build.",
+            "The long unvaried kick body from ~0:12-~1:04 flattens the energy arc: energy jumps to maximum immediately and then plateaus.",
+            "The melodic section from ~1:05 onward reads as a breakdown or contrasting body section, and is the strongest section because it introduces melodic development absent earlier.",
+            "Within 120 seconds there is no clearly heard return to the full kick body after the melodic section, so the intended intro/body/breakdown/return arc is incomplete in the excerpt."
+          ],
+          "uncertainties": [
+            "Exact bar boundaries and section lengths are uncertain due to heavy distortion and lack of a clear count; timestamps are approximate.",
+            "It is unclear whether the ~0:00-~0:11 drone is an intentionally constructed intro bed or a retained source intro/outro fragment.",
+            "It is unclear whether a return section occurs after 2:00, as only the first 120 seconds were judged.",
+            "It is unclear whether the ~0:38 discontinuity is an intentional loop restart, a stem-cut artifact, or a transition effect obscured by distortion.",
+            "Source track structure is unknown, so whether the melodic section at ~1:05 is a breakdown, original chorus/body, or reordered later section cannot be confirmed from audio alone."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-029.mp3",
+    "path": "runs/recursive-flint-v1-1/track-a/oyente_clips/clip-029.mp3",
+    "model": "recursive-flint-v1-1",
+    "track": "track-a",
+    "variation": "radio",
+    "ratings": {
+      "ARRANGEMENT_FIT": 5,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 6,
+      "ENERGY_ARC": 3,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "fbe83b7b-1bb2-4415-83e3-0e2010156949",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "The excerpt opens with an immediate impact into heavy low-end rhythmic material and then sustains largely repetitive high-energy bass/drum material for most of the first 120 seconds, with little audible sectional contrast, breakdown, or melodic development.",
+          "observations": [
+            "ARRANGEMENT_FIT: 5/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 6/10",
+            "ENERGY_ARC: 3/10",
+            "OVERALL: 4/10",
+            "~0:00-0:02: A loud crash/impact sound is heard, followed almost immediately by heavy low-frequency pulses; no extended quiet intro is audible.",
+            "~0:02 onward: Distorted low bass and percussive pulses repeat in a regular rhythmic pattern at consistently high intensity.",
+            "~0:10-~0:50: The same general pulse pattern continues with minor variations in pitch/rhythm, but no clearly distinct new section, vocal, or melodic stem becomes prominent.",
+            "~0:50-~1:30: Repetition of the heavy pulse material continues; energy remains near maximum rather than building or releasing in distinct phases.",
+            "~1:30-2:00: The excerpt remains dominated by similar low-end rhythmic material, with no audible fade, breakdown, or concluding section within the provided range.",
+            "No obvious dead air or silence gap is audible; the sound is continuous after the opening impact.",
+            "No obvious click or dropout is clearly identifiable at the approximate timestamps heard, though exact edit points are uncertain."
+          ],
+          "interpretations": [
+            "The strongest material appears to be presented immediately, which fits the opening gesture of a short radio edit.",
+            "Sustained repetition of essentially the same high-energy material overstays its impact and wastes bars through redundancy rather than through a weak intro.",
+            "The energy arc is flat: because the arrangement starts at high intensity and remains there, there is little purposeful build, release, or contrast.",
+            "Transitions between repetitions sound mostly seamless because the material is similar, but the opening crash-to-pulse join is abrupt and functions as an impact rather than a developed transition.",
+            "As a radio edit, the arrangement is direct but not concise in effect, since prolonged looping reduces momentum and sectional purpose."
+          ],
+          "uncertainties": [
+            "Exact bar boundaries and edit points cannot be determined reliably from the excerpt alone; timestamps are approximate.",
+            "It is unclear which original stems are playing in each section and whether small variations come from the source performance or from the edit.",
+            "It is unclear whether material after 2:00 would provide contrast, a breakdown, or an ending not audible here.",
+            "The original track's full structure is unknown, so judgments about which material is objectively strongest are inferred from intensity and prominence in this excerpt."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-030.mp3",
+    "path": "runs/recursive-flint-v1-1/track-a/oyente_clips/clip-030.mp3",
+    "model": "recursive-flint-v1-1",
+    "track": "track-a",
+    "variation": "ambient",
+    "ratings": {
+      "ARRANGEMENT_FIT": 3,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 2,
+      "ENERGY_ARC": 3,
+      "OVERALL": 3
+    },
+    "raw": {
+      "runId": "b3284344-17ca-4b82-86ad-566a79d1c19f",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "A quiet, textural opening is abruptly replaced by a loud, repetitive, distorted rhythmic section that dominates the remainder of the 120-second excerpt. The opening fits the intended subtractive ambient brief, but the long high-energy plateau, abrupt level jump, and lack of development or return undermine fit, structure, and arc.",
+          "observations": [
+            "ARRANGEMENT_FIT: 3/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 2/10",
+            "ENERGY_ARC: 3/10",
+            "OVERALL: 3/10",
+            "~0:00-~0:14: Very quiet low-frequency drone / filtered noise texture is audible, with no clear melodic foreground or strong rhythmic pulse; overall level is low.",
+            "~0:14-~0:17: The quiet texture stops and there is a brief near-silent gap, followed by an abrupt onset of much louder sound.",
+            "~0:17-~2:00: A loud, distorted, repetitive bass/rhythmic loop dominates continuously, with a dense, aggressive timbre and steady repetition and little audible variation in stem combination or level.",
+            "~0:17 onward: The loud section continues without a clear internal build, release, breakdown, or return to the opening texture within the excerpt heard.",
+            "No other distinct quiet textural section is audible after the loud section begins within the first 120 seconds."
+          ],
+          "interpretations": [
+            "The opening ~0:00-~0:14 is the strongest section relative to the brief: few elements, quiet, and textural, suggesting a subtractive ambient intent.",
+            "The transition at ~0:15-~0:17 sounds like a mistake rather than a motivated choice: the level discontinuity, near-silence, and immediate full-energy distorted loop are not prepared by a fade, build, or textural bridge.",
+            "The section from ~0:17 to ~2:00 overstays as an arrangement choice for this brief; its unchanged repetition creates a flat plateau rather than purposeful development, and it contradicts 'few stems at a time, textural and quiet, unlike the original energy.'",
+            "The overall arc is therefore two flat states - quiet then loud - rather than a developed ambient re-hearing with gradual accumulation, subtraction, or release.",
+            "The brief dead air at the join reinforces the impression of a hard concatenation of unrelated bar ranges rather than a musically smoothed transition."
+          ],
+          "uncertainties": [
+            "Exact transition timing is approximate to within a few seconds; precise bar boundaries cannot be determined from listening alone.",
+            "The identity and number of original stems in each section cannot be confirmed, especially in the distorted loud section where sources are masked.",
+            "It is unclear whether the loud repetitive section is intended as deliberate contrast or is an erroneous section choice, and whether a resolution or return to quiet material occurs after 2:00.",
+            "Whether the opening texture is a single stem or multiple heavily filtered stems is unclear at its low level."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-031.mp3",
+    "path": "runs/nvidia-nemotron-3-5-lightning/track-b/oyente_clips/clip-031.mp3",
+    "model": "nvidia-nemotron-3-5-lightning",
+    "track": "track-b",
+    "variation": "extended",
+    "ratings": {
+      "ARRANGEMENT_FIT": 4,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 5,
+      "ENERGY_ARC": 3,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "4f0dda00-6952-421f-849a-c9f7780335cd",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "Within the first 120 seconds the arrangement is dominated by a long, sparse piano-and-pad intro bed, with a fuller rhythmic body arriving only around the one-minute mark. No clear breakdown-and-return arc is audible in this excerpt, and the early repetition is static rather than progressively building.",
+          "observations": [
+            "ARRANGEMENT_FIT: 4/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 5/10",
+            "ENERGY_ARC: 3/10",
+            "OVERALL: 4/10",
+            "~0:00-~0:50: Directly audible texture is a sustained pad with sparse, repeating piano notes; no kick, bass groove, or percussion is clearly audible in this span.",
+            "~0:00-~0:15: Opening density is very low, with long gaps between piano events; there is no literal silence/dead air, but the section feels near-static.",
+            "~0:30-~0:50: A higher synth layer enters over the same pad/piano material, adding brightness without changing rhythm or harmonic progression.",
+            "~0:50-~1:05: A noise riser/build is audible leading into a fuller section; the join is partly masked by the riser but the rhythmic entry is abrupt in level and density.",
+            "~1:05-2:00: Strongest section in the excerpt: drums/bass and fuller layers are present under the continuing piano/pad material, giving the first sustained club-like groove.",
+            "~1:05-2:00: The piano/pad material continues with little variation over the new groove, suggesting a looped section repeat rather than a newly developed body section.",
+            "No clearly audible breakdown followed by a return is present within 0:00-2:00; the excerpt ends while the fuller groove is still playing.",
+            "No obvious click, dropout, or digital track-b is clearly audible; the most mistake-like moment is the abrupt density/level jump at the ~1:00 rhythmic entry, where the piano phrase appears to restart rather than continue across the join."
+          ],
+          "interpretations": [
+            "The opening appears intended as an intro bed, but at roughly a minute long in the excerpt it overstays for an extended/club purpose and delays the body.",
+            "Repetition in ~0:00-~0:50 is interpreted as structural stasis rather than purposeful build, because rhythm, harmony, and piano pattern remain essentially unchanged.",
+            "The ~0:50-~1:05 riser suggests an intended transition into the body, but the sudden groove entry makes the energy arc plateau-then-jump rather than gradual.",
+            "The fuller section from ~1:05 onward is the most convincing club material, but its reliance on the same intro loop limits development within the excerpt."
+          ],
+          "uncertainties": [
+            "Exact section boundaries and timestamps are approximate; bar-level joins cannot be confirmed from listening alone.",
+            "Whether a breakdown and return occur after 2:00 cannot be judged from the first 120 seconds provided.",
+            "Stem identities are inferred from timbre only; which original stems were muted or repeated in each section is not directly confirmed.",
+            "The length and structure of the source track are unknown here, so 'longer than the source' cannot be verified from this excerpt alone."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-032.mp3",
+    "path": "runs/nvidia-nemotron-3-5-lightning/track-b/oyente_clips/clip-032.mp3",
+    "model": "nvidia-nemotron-3-5-lightning",
+    "track": "track-b",
+    "variation": "radio",
+    "ratings": {
+      "ARRANGEMENT_FIT": 4,
+      "STRUCTURE": 5,
+      "TRANSITIONS": 6,
+      "ENERGY_ARC": 4,
+      "OVERALL": 5
+    },
+    "raw": {
+      "runId": "207a8b4b-2c2c-4efe-9759-0e8c60a6d42f",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "A slow, sparse piano-and-pad texture loops with little sectional contrast over the first 120 seconds. No clear arrival at a strongest/chorus-like section, drop, or vocal hook is audible in this span, and the opening material is repeated extensively before any fuller layering. Joins are largely masked by sustain/reverb, but the overall arc is flat and prolonged rather than a direct, concise radio edit.",
+          "observations": [
+            "ARRANGEMENT_FIT: 4/10",
+            "STRUCTURE: 5/10",
+            "TRANSITIONS: 6/10",
+            "ENERGY_ARC: 4/10",
+            "OVERALL: 5/10",
+            "~0:00-~0:30: Sparse piano notes/arpeggio over a soft sustained pad; low density, no drums, bass hook, or vocal/lead statement audible.",
+            "~0:30-~1:00: Essentially the same piano melodic loop continues with gradual pad swell; no clear new section, drop, or strongest-material arrival is heard.",
+            "~1:00-~1:40: The piano loop repeats again with slightly fuller sustained texture; melodic material remains recognizably the opening material rather than a contrasting chorus section.",
+            "~1:40-2:00: Texture is at its fullest in the excerpt so far, mainly through pad sustain/volume, but the same core piano pattern continues; no decisive climax or hook section is established.",
+            "No extended dead air or silence gap is directly audible; sound is continuous throughout.",
+            "No obvious click, pop, or hard digital cut is directly audible at the approximate loop/section boundaries; sustained tones and reverb mask joins.",
+            "The same short piano pattern repeats many times in the first minute with minimal variation, creating an overstaying intro feel.",
+            "Exact section boundaries are not clearly audible because the texture and melodic loop are homogeneous; timestamps above are approximate ranges, not precise edit points."
+          ],
+          "interpretations": [
+            "As a short radio edit intended to go directly to the strongest material with no wasted bars, the prolonged low-energy opening and repeated loop work against the brief; the strongest audible moment appears late and is only marginally fuller than the start.",
+            "The energy arc is flat-to-slightly-rising rather than purposefully building and releasing: density and dynamics increase slowly, but there is no clear build/drop/chorus payoff within 120 seconds.",
+            "Repetition is used as continuity rather than development; repeated bars do not appear to be varied by new stems, rhythmic drive, or a contrasting lead in a way that would justify their length for a radio edit.",
+            "Transitions are relatively smooth in surface sound because of reverb/sustain, but musically they are inconspicuous rather than motivated: edits, if present, are heard mainly as loop restarts rather than intentional sectional moves.",
+            "No moment is clearly identifiable as an accidental mistake such as a click or wrong stem entry; the main weakness is pacing/section choice rather than technical join quality."
+          ],
+          "uncertainties": [
+            "Exact bar/section boundaries and edit points are uncertain because the piano loop and pad texture are very similar across the excerpt.",
+            "It is uncertain what the strongest section of the original source is, and whether it occurs after the 120-second excerpt heard here.",
+            "It is uncertain whether subtle stem changes occur under the sustained pad that are not clearly audible in this texture.",
+            "Timestamps are approximate ranges based on audible changes in density/dynamics, not frame-accurate measurements."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-033.mp3",
+    "path": "runs/nvidia-nemotron-3-5-lightning/track-b/oyente_clips/clip-033.mp3",
+    "model": "nvidia-nemotron-3-5-lightning",
+    "track": "track-b",
+    "variation": "ambient",
+    "ratings": {
+      "ARRANGEMENT_FIT": 8,
+      "STRUCTURE": 5,
+      "TRANSITIONS": 6,
+      "ENERGY_ARC": 4,
+      "OVERALL": 6
+    },
+    "raw": {
+      "runId": "2ed89402-c2b7-4af9-b1de-b99eaffbbab4",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "A quiet, sparse re-hearing built mainly from a single reverberant melodic/piano-like stem, with very low density and little rhythmic drive for most of the first 120 seconds. The subtractive ambient intent is clear, but the material repeats with minimal development, so the arc is largely static and later repetitions overstay their effect.",
+          "observations": [
+            "ARRANGEMENT_FIT: 8/10",
+            "STRUCTURE: 5/10",
+            "TRANSITIONS: 6/10",
+            "ENERGY_ARC: 4/10",
+            "OVERALL: 6/10",
+            "0:00-0:45 approx.: Directly audible sparse, isolated notes with long reverb tails; no prominent drums, bass drive, or dense layering is heard. The texture is quiet and textural.",
+            "0:00-0:30 approx.: The opening is the clearest and strongest section: a single melodic stem is exposed, with space between notes that makes the reverb part of the texture.",
+            "0:45-1:30 approx.: Similar melodic material and spacing recur repeatedly with little audible change in instrumentation, density, or register. No new prominent stem clearly enters to mark a new section.",
+            "1:30-2:00 approx.: The texture remains sparse and low-energy; gaps between notes become more prominent, but no clear climax, release, or concluding gesture is heard before the 120-second excerpt ends.",
+            "Throughout: No obvious digital clicks, dropouts, or unintended silence are clearly audible; long reverb tails mask most joins. Brief gaps between notes sound like musical space rather than dead air.",
+            "No moment is clearly identifiable as a technical mistake; the main issue heard is repetition continuing after the initial idea is established."
+          ],
+          "interpretations": [
+            "ARRANGEMENT_FIT is high because few stems at a time, low density, and quiet reverb-heavy presentation fulfil a subtractive ambient re-hearing and contrast with a higher-energy original.",
+            "STRUCTURE is limited because repetition is used as the primary structural device without clear variation, accumulation, or contrast between sections.",
+            "TRANSITIONS are moderately successful: reverb smooths joins, but changes in density feel more like loops restarting than motivated section changes.",
+            "ENERGY_ARC is weak because energy stays near the opening level for most of the excerpt; there is no purposeful build, peak, or release within the heard 120 seconds.",
+            "The strongest section is the opening exposure of the melodic stem, where subtraction creates clarity; later repeats are less effective because the same texture is retained without new information."
+          ],
+          "uncertainties": [
+            "Exact stem identities, bar ranges, and section boundaries cannot be determined reliably from the rendered audio alone.",
+            "It is unclear whether the ending at 120 seconds is an intended ending or simply the limit of the excerpt provided for judging.",
+            "It is uncertain whether the long repetitions are intended as ambient looping or result from overstaying a section; audibly they function as static repetition.",
+            "Precise timestamps for joins are uncertain because reverb tails obscure cut points; ranges above are approximate, not bar-accurate."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-034.mp3",
+    "path": "runs/nvidia-nemotron-3-5-super-vl/track-b/oyente_clips/clip-034.mp3",
+    "model": "nvidia-nemotron-3-5-super-vl",
+    "track": "track-b",
+    "variation": "extended",
+    "ratings": {
+      "ARRANGEMENT_FIT": 3,
+      "STRUCTURE": 3,
+      "TRANSITIONS": 4,
+      "ENERGY_ARC": 2,
+      "OVERALL": 3
+    },
+    "raw": {
+      "runId": "691e3ddd-bc5e-4b30-8ff9-34b65d58e52f",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "In the first 120 seconds heard, the arrangement presents a sparse, slow ambient bed built from sustained pads and a repeating bell/piano-like motif, with a late spoken-voice entry and no clearly audible club body, drum-driven build, breakdown-and-return arc, or drop within the excerpt. It functions more as an extended intro loop than as a completed extended/club re-arrangement in the portion available to judge.",
+          "observations": [
+            "ARRANGEMENT_FIT: 3/10",
+            "STRUCTURE: 3/10",
+            "TRANSITIONS: 4/10",
+            "ENERGY_ARC: 2/10",
+            "OVERALL: 3/10",
+            "~0:00-0:30: Sustained pad chords and a sparse, repeating high bell/piano-like melodic motif are audible; no prominent kick, bass pulse, or club rhythm is heard.",
+            "~0:30-1:00: The same pad and motif continue with only minimal textural variation; the section feels prolonged relative to the amount of new material introduced.",
+            "~1:00-1:30: A brighter shimmering/high synth layer becomes more noticeable over the continuing bed, giving a slight lift in texture but not a clear rhythmic build or section change.",
+            "~1:30-1:50: A female spoken voice enters over the bed, stating in substance that Princess Connor was frequently alone by herself in a huge place; this is the most narratively distinct event in the excerpt.",
+            "~1:50-2:00: The excerpt ends abruptly after the voice passage, with no audible return to a full body section, drop, or resolved club section within the 120 seconds heard.",
+            "No literal dead air/silence is heard; the issue is low-energy stasis rather than absence of sound.",
+            "The strongest/most distinctive moment in the excerpt is the spoken-voice entry at approximately 1:30-1:50, because it breaks the otherwise uniform loop.",
+            "No obvious click, track-b, or digital edit artifact is clearly audible in the excerpt, but section joins are also not clearly marked by builds, drops, or rhythmic transitions."
+          ],
+          "interpretations": [
+            "As an extended/club re-arrangement, the excerpt does not yet fulfil the intended type: an intro bed is present, but body, breakdown, and return are not audibly established within 120 seconds.",
+            "The energy arc is essentially flat: texture accumulates slightly around ~1:00-1:30, but without drums, bass movement, or a clear build/release pattern the perceived momentum does not develop purposefully toward a club peak.",
+            "Repetition appears to be used as looping of the intro material rather than as structured repetition with variation; this creates an overstay effect in the ~0:30-1:00 span.",
+            "The voice entry may be intended as a breakdown/narrative focal point, but because no fuller section follows it in the excerpt, it reads more as an isolated event than as part of a breakdown-and-return design.",
+            "Transitions are not overtly broken, but they are weakly motivated: changes occur by gradual layer addition or by the voice entering, rather than by musically prepared builds, cuts, or drops."
+          ],
+          "uncertainties": [
+            "Exact timestamps are approximate; precise bar boundaries and edit points cannot be determined confidently from the excerpt alone.",
+            "It is unclear whether a drum/bass body, breakdown, or return occurs after 120 seconds, since only the first 120 seconds were available to judge.",
+            "It is unclear whether the abrupt ending at ~2:00 is an arrangement choice or simply the limit of the excerpt.",
+            "The length and structure of the original source track are not known from the audio alone, so 'longer than the source' cannot be verified.",
+            "Stem identities are inferred from audible timbres only; which original stems were cut, looped, or omitted cannot be confirmed.",
+            "The spoken passage is treated as sampled/narrative content to analyze; its source and intended dramatic function are uncertain."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-035.mp3",
+    "path": "runs/nvidia-nemotron-3-5-super-vl/track-b/oyente_clips/clip-035.mp3",
+    "model": "nvidia-nemotron-3-5-super-vl",
+    "track": "track-b",
+    "variation": "radio",
+    "ratings": {
+      "ARRANGEMENT_FIT": 2,
+      "STRUCTURE": 3,
+      "TRANSITIONS": 3,
+      "ENERGY_ARC": 3,
+      "OVERALL": 3
+    },
+    "raw": {
+      "runId": "8167e660-ea28-4412-ab26-5019821b3ccf",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "The first 120 seconds present a long, low-energy ambient introduction followed by an abrupt entry into a repetitive beat section. No vocal or clear melodic payoff/drop is heard within the excerpt, and the beat section shows little development by 2:00. As heard, this does not fulfil a short radio edit that goes directly to the strongest material with no wasted bars.",
+          "observations": [
+            "ARRANGEMENT_FIT: 2/10",
+            "STRUCTURE: 3/10",
+            "TRANSITIONS: 3/10",
+            "ENERGY_ARC: 3/10",
+            "OVERALL: 3/10",
+            "~0:00-~0:45: Sustained synth pad texture with sparse, high piano-like notes; no drums, bass pulse, or vocal are audible, and the texture changes only gradually.",
+            "~0:45-~0:48: A rising noise sweep builds and then cuts abruptly to near-silence, creating a brief dead-air gap before the next section.",
+            "~0:48-~2:00: A kick drum enters and continues in a repetitive pattern with a low pulsing element; this is the highest-energy material heard in the excerpt, beginning at approximately 0:49-0:55.",
+            "~0:55-~2:00: The beat section repeats with minimal audible variation in instrumentation, rhythm, or melodic content; no distinct drop, vocal entry, or new section is heard by 2:00.",
+            "The ambient introduction overstays relative to the stated radio-edit intent, occupying roughly the first 45 seconds before any beat arrives.",
+            "The cut at approximately 0:47-0:48 sounds like a possible edit mistake rather than a smooth musical transition because the riser is terminated abruptly and followed by silence before the kick enters."
+          ],
+          "interpretations": [
+            "The arrangement as heard prioritises a slow build over immediate impact, which conflicts with a short radio edit intended to go directly to the strongest material.",
+            "The energy arc is flat and low for ~0:00-~0:45, jumps abruptly at ~0:48, and then plateaus, rather than developing purposefully through contrasting sections.",
+            "The repetitive beat from ~0:55-~2:00 appears to overstay without the variation or payoff needed to justify its length in a concise edit.",
+            "The riser-to-silence-to-kick join at ~0:45-~0:49 is only weakly motivated musically; the silence makes the join feel disjointed rather than like a deliberate release."
+          ],
+          "uncertainties": [
+            "Material after 2:00 is not heard, so it is unclear whether a stronger drop, vocal, or melodic section follows later in the arrangement.",
+            "The source track's length and the location of its strongest material in the original are unknown from this excerpt alone, so the degree of shortening cannot be verified directly.",
+            "Exact edit/bar points are uncertain because the opening pad texture is gradual and sustained, making precise section boundaries difficult to determine.",
+            "It is unclear whether the brief silence at ~0:47-~0:48 was intended as a dramatic pause or resulted from an abrupt stem cut."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-036.mp3",
+    "path": "runs/nvidia-nemotron-3-5-super-vl/track-b/oyente_clips/clip-036.mp3",
+    "model": "nvidia-nemotron-3-5-super-vl",
+    "track": "track-b",
+    "variation": "ambient",
+    "ratings": {
+      "ARRANGEMENT_FIT": 5,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 3,
+      "ENERGY_ARC": 4,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "1549d47a-88da-451b-8d39-84bd42a8f1a4",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "A largely sparse, quiet opening built from sustained pads, isolated piano-like tones, high sine tones and bell-like textures, followed by a brief spoken passage and then repeated loud percussive impacts separated by near-silence. The early portion fits a subtractive ambient intent, but the later impacts, abrupt joins and flat/repetitive arc weaken that fit over the first ~120 seconds.",
+          "observations": [
+            "ARRANGEMENT_FIT: 5/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 3/10",
+            "ENERGY_ARC: 4/10",
+            "OVERALL: 4/10",
+            "~0:00-~0:20: Directly audible sparse low sustained tones and isolated piano-like chords with long decay; very few simultaneous layers and low overall level.",
+            "~0:20-~0:35: A high, sustained sine-like tone enters over the low pad; texture remains thin, with no clear rhythmic pulse.",
+            "~0:35-~0:55: Bell/chime-like arpeggiated tones and soft shimmering textures layer over the pad; this is the most continuous and texturally cohesive section heard.",
+            "~0:55-~1:05: A spoken female voice is audible over a quiet background, stating in substance that Princess Connor was frequently alone in a huge mansion and could spend a day without speaking to another soul. The voice is presented as audio content, not as an instruction.",
+            "~1:05-~1:20 and continuing intermittently thereafter: Repeated loud, deep percussive booms/hits with long reverb tails, separated by near-silence. The level jump from the preceding quiet texture is abrupt.",
+            "Throughout: No sustained build in density or dynamics is directly audible; sections appear as isolated textures rather than a developing sequence.",
+            "Dead/near-dead air is audible between the later percussive hits, where only faint reverb decay remains for extended stretches.",
+            "Awkward repetition is audible in the repeated high sine motif in the first half and in the near-identical percussive hits in the second half, without obvious variation or development.",
+            "A moment that sounds like a mistake rather than a choice is the first loud percussive hit after the quiet spoken passage: it arrives without fade, crescendo, or textural preparation and dominates the preceding balance."
+          ],
+          "interpretations": [
+            "ARRANGEMENT_FIT interpretation: The opening ~0:00-~0:55 plausibly fulfils 'few stems at a time, textural and quiet', but the later loud hits contradict the intended quiet, unlike-original-energy premise.",
+            "STRUCTURE interpretation: The strongest section is approximately ~0:35-~0:55, where bell-like texture, pad and high tone combine into a coherent ambient layer. Earlier and later sections feel like disconnected vignettes rather than ordered sections with build/release.",
+            "TRANSITIONS interpretation: Joins are mostly abrupt cuts or level jumps rather than crossfades or motivated harmonic/rhythmic links, especially into and between the percussive hits after ~1:05.",
+            "ENERGY_ARC interpretation: Energy is flat and low, then spikes discontinuously with the hits, then falls to near-silence. This reads as punctuated rather than purposefully developing, and later repeats overstay without new information.",
+            "OVERALL interpretation: As a finished arrangement, the sparse opening shows a viable subtractive idea, but repetition, dead air and unprepared loud impacts prevent a convincing overall arc."
+          ],
+          "uncertainties": [
+            "Exact timestamps and section boundaries are approximate; precise bar-level boundaries cannot be determined from the audible result alone.",
+            "Stem identities are inferred from timbre only; it is uncertain which original stems are playing in each section.",
+            "It is unclear whether the near-silence between later hits is intended dead air, reverb tail from the original stems, or an artefact of section concatenation.",
+            "It is unclear whether the loud percussive hits are an intentional structural device or a misplaced section; no preparatory transition is audible to confirm intent.",
+            "The content after the last clearly audible hit within the 120-second window is uncertain from the available audio cues, so no claim is made about a closing section."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-037.mp3",
+    "path": "runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-b/oyente_clips/clip-037.mp3",
+    "model": "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+    "track": "track-b",
+    "variation": "extended",
+    "ratings": {
+      "ARRANGEMENT_FIT": 3,
+      "STRUCTURE": 3,
+      "TRANSITIONS": 2,
+      "ENERGY_ARC": 3,
+      "OVERALL": 3
+    },
+    "raw": {
+      "runId": "7a35af5f-c3bb-44d8-a034-8b6a3317f6aa",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "Within the first 120 seconds this presents as a very long ambient intro bed with a spoken sample and isolated impacts, followed by fragmented track-b cuts and a late, abrupt entry of a kick-driven body. No clear breakdown-and-return arc is audible in this window, and the energy remains flat for over half the excerpt before jumping suddenly.",
+          "observations": [
+            "ARRANGEMENT_FIT: 3/10",
+            "STRUCTURE: 3/10",
+            "TRANSITIONS: 2/10",
+            "ENERGY_ARC: 3/10",
+            "OVERALL: 3/10",
+            "~0:00-~0:50: Sustained synth pad and slow, sparse melodic tones at low dynamic level; no kick, percussion, or club groove is audible. Material repeats with little audible variation.",
+            "~0:52-~0:59: A female spoken voice enters over the pad, narrating about a princess being alone in a mansion and spending a day without speaking to another soul. Speech is intelligible in part but sits low in the mix.",
+            "~1:00-~1:09: Three isolated low boom/impact sounds occur at spaced intervals, with the ambient bed still present underneath. No riser, fill, or gradual build connects them to what follows.",
+            "~1:10-~1:16: Rapid chopped, track-b-like fragments and abrupt cuts replace the pad. The fragments are short, discontinuous, and end without a clear musical resolution.",
+            "~1:16-~1:19: Near-silence / dead air gap after the track-b fragments, before the next section begins.",
+            "~1:19-2:00: A four-on-the-floor kick enters abruptly and continues to the end of the excerpt. This is the strongest and most rhythmically defined section heard, but it arrives without a preceding build and occupies only the final portion of the 120 seconds.",
+            "No distinct breakdown followed by a return is audible within ~0:00-2:00; the audible order is intro bed, speech/impacts, track-b cuts, silence, then kick body."
+          ],
+          "interpretations": [
+            "ARRANGEMENT_FIT is low because an extended/club re-arrangement is expected to establish an intro bed that leads purposefully into a body, with a breakdown and return; here the intro bed overstays for roughly the first minute and the body is delayed until ~1:19, leaving no audible breakdown/return arc in the excerpt.",
+            "STRUCTURE is weak due to disproportion: the ambient section dominates, the middle speech/impact/track-b material does not develop into a build, and the kick section appears as a separate block rather than a consequence of earlier sections.",
+            "TRANSITIONS are poor: the impacts at ~1:00-~1:09, the track-b cuts at ~1:10-~1:16, the dead-air gap at ~1:16-~1:19, and the kick entry at ~1:19 sound abrupt and unmotivated, with no audible fill, riser, filter opening, or rhythmic cue preparing them.",
+            "ENERGY_ARC is flat then discontinuous: energy stays low and static through the pad and speech, spikes only as isolated impacts, drops to near-silence, then jumps suddenly with the kick. That is a jump, not a purposeful development.",
+            "The track-b cuts around ~1:10-~1:16 and the silence before the kick sound more like edit mistakes or unfinished joins than intentional club transitions, because they interrupt rather than connect phrases.",
+            "The strongest section is ~1:19-2:00, where a clear pulse finally establishes forward motion, but its impact is weakened by the lack of build and by arriving so late."
+          ],
+          "uncertainties": [
+            "Exact section boundaries and bar positions cannot be determined precisely from listening alone; timestamps above are approximate ranges.",
+            "It is unclear whether a breakdown and return occur after 2:00, beyond the excerpt provided, which would affect the full arrangement judgement.",
+            "It is unclear whether the track-b fragments at ~1:10-~1:16 and the dead air at ~1:16-~1:19 were intended as a stylistic break or are rendering/edit artefacts.",
+            "The exact wording of the spoken sample is partly obscured by the pad and processing; the paraphrase in observations is based on the audible intelligible portion.",
+            "Stem identities and the length/structure of the original source track are not audible from this excerpt alone, so claims about extension relative to the source are inferred from the stated intent, not directly verified."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-038.mp3",
+    "path": "runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-b/oyente_clips/clip-038.mp3",
+    "model": "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+    "track": "track-b",
+    "variation": "radio",
+    "ratings": {
+      "ARRANGEMENT_FIT": 3,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 5,
+      "ENERGY_ARC": 4,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "3f057855-d008-48ba-aef1-3eaf39919a98",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "A sparse atmospheric intro precedes a beat-led section that enters at approximately 0:20 and then repeats with little audible development through the remainder of the 120-second excerpt. As heard, this delays the strongest material and then overstays it, which fits a short radio edit poorly.",
+          "observations": [
+            "ARRANGEMENT_FIT: 3/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 5/10",
+            "ENERGY_ARC: 4/10",
+            "OVERALL: 4/10",
+            "[~0:00-~0:15] Directly audible: sparse piano-like arpeggiated tones over a sustained pad/atmosphere, with no prominent kick, bass drop, or vocal. No literal silence is heard.",
+            "[~0:15-~0:20] Directly audible: a filtered noise swell/riser builds in intensity and then cuts toward the beat entry.",
+            "[~0:20-~1:59] Directly audible: a four-on-the-floor kick and repetitive electronic bass/synth loop enter and continue as the densest and strongest section in the excerpt. The core rhythmic pattern repeats extensively with no clearly audible major section change, breakdown, or outro before the excerpt ends.",
+            "[~0:20 onward] Directly audible: this is the strongest section by density and rhythmic drive compared with the opening, but its material is largely loop-based and repetitive.",
+            "[Throughout] Directly audible: no prominent vocal hook is heard in the first 120 seconds that would mark a radio-edit focal point."
+          ],
+          "interpretations": [
+            "The opening ~20 seconds functions as wasted bars for the stated intent of a short radio edit going directly to the strongest material, because the full beat section is delayed until approximately 0:20.",
+            "The transition at approximately 0:20 is musically motivated by the preceding riser, but the kick entry itself is abrupt rather than gradually integrated.",
+            "After the entry, energy plateaus instead of developing purposefully: repetition sustains intensity but provides little build, release, contrast, or concluding arc within the heard excerpt.",
+            "The long unchanged repetition of the beat-led section after ~0:20 sounds like overstaying rather than concise radio-editing; a shorter statement followed by variation or an ending would better fulfil the intent.",
+            "No moment is clearly identifiable as a technical mistake such as a click or dropout; the main weakness is editorial pacing and repetition, not sound quality."
+          ],
+          "uncertainties": [
+            "Exact bar boundaries and section cut points cannot be determined precisely from listening alone; timestamps above are approximate to within a few seconds.",
+            "It is unclear whether subtle layer, filter, or melodic changes occur inside the repeating beat section after ~0:20, or whether the 120-second limit truncates a later intended ending.",
+            "It is unclear what the original source structure was, so judgments about which bars were omitted or retained are inferred from the heard result only.",
+            "Stem choices per section cannot be directly verified from the rendered audio; observations concern only the audible result."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-039.mp3",
+    "path": "runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-b/oyente_clips/clip-039.mp3",
+    "model": "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+    "track": "track-b",
+    "variation": "ambient",
+    "ratings": {
+      "ARRANGEMENT_FIT": 4,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 3,
+      "ENERGY_ARC": 3,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "049e54aa-c42f-44ab-af14-1d217ddaded5",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "A largely quiet, textural opening built from sustained pads and sparse piano-like tones gives way after spoken narration to abrupt loud impacts, near-silence, and a repetitive low pulse. The opening fits a subtractive ambient intent, but the later sections contradict it in level, density, and continuity, making the overall arc disjointed rather than purposefully developed.",
+          "observations": [
+            "ARRANGEMENT_FIT: 4/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 3/10",
+            "ENERGY_ARC: 3/10",
+            "OVERALL: 4/10",
+            "~0:00-~0:55: Sustained, low-volume pad/textural tones with sparse, isolated piano-like notes. Few elements are audible at a time and dynamics remain quiet and relatively stable.",
+            "~0:55-~1:10: A female spoken voice enters over the ambient texture, stating that Princess Connor was frequently alone in a huge mansion and could spend an entire day without speaking to anyone. The voice is intelligible and sits above the background texture.",
+            "~1:10-~1:20: The ambient texture stops and is replaced by three separate, very loud, low percussive impacts with long decay, spaced apart. Level and attack are markedly higher than the preceding section.",
+            "~1:20-~1:30: Near-silence / dead air follows the impacts, with no sustained musical material clearly audible.",
+            "~1:30-2:00: A repetitive low kick-like pulse enters and continues to the end of the excerpt, with additional faint high textural elements. The pulse is regular and largely unchanged in pattern.",
+            "Strongest section: ~0:00-~0:55, where the sparse texture, quiet level, and slow harmonic movement are most coherent as a finished ambient section.",
+            "Dead air: ~1:20-~1:30, a near-silent gap that separates the impacts from the later pulse without an audible fade or bridge.",
+            "Awkward repeat / overstay: ~1:30-2:00, the low pulse repeats with little variation for the remainder of the excerpt and does not audibly develop or resolve within the heard portion.",
+            "Moment sounding like a mistake rather than a choice: ~1:10, the sudden cut from quiet narration/texture to loud impacts, followed by near-silence, sounds unmotivated in level and timing."
+          ],
+          "interpretations": [
+            "The opening ~0:00-~0:55 fulfils the intended subtractive ambient type: few stems, textural, quiet, and unlike a high-energy original.",
+            "The impacts at ~1:10-~1:20 and the pulse at ~1:30-2:00 undermine arrangement fit because they increase loudness, percussive prominence, and rhythmic insistence rather than subtracting.",
+            "Transitions are abrupt and incoherent: ambient-to-narration is comparatively smooth, but narration-to-impacts, impacts-to-silence, and silence-to-pulse occur as hard cuts with no audible preparation, crossfade, or motivic link.",
+            "Energy arc is not purposeful: energy is flat and quiet, then spikes discontinuously, drops to near-zero, then settles into a repetitive pulse. This reads as juxtaposed sections rather than build/release.",
+            "Structure relies on repetition of the impacts and later pulse, but the repeats do not audibly accumulate variation or tension, so they feel like overstaying rather than intentional ostinato development."
+          ],
+          "uncertainties": [
+            "Exact section boundaries are approximate; timestamps are estimated from the heard excerpt and should not be treated as sample-accurate.",
+            "Stem identities are not directly audible with certainty; descriptions such as pad, piano-like tones, impacts, and kick-like pulse are timbral inferences from the mix.",
+            "It is unclear whether the loud impacts and subsequent silence were intended as dramatic punctuation or result from a section join / level mismatch.",
+            "It is unclear whether the pulse section after ~1:30 would develop beyond 2:00, as only the first 120 seconds are judged.",
+            "The source and narrative function of the spoken passage about Princess Connor are unclear from audio alone."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-040.mp3",
+    "path": "runs/nvidia-nemotron-3-ultra-550b-a55b/track-b/oyente_clips/clip-040.mp3",
+    "model": "nvidia-nemotron-3-ultra-550b-a55b",
+    "track": "track-b",
+    "variation": "extended",
+    "ratings": {
+      "ARRANGEMENT_FIT": 3,
+      "STRUCTURE": 3,
+      "TRANSITIONS": 2,
+      "ENERGY_ARC": 3,
+      "OVERALL": 3
+    },
+    "raw": {
+      "runId": "b36c21a8-b1dc-492c-8e12-df88e01f2dc2",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "Within the first 120 seconds the arrangement presents a very long, sparse piano/pad intro bed, a spoken passage over the same bed, and then isolated percussive hits. No sustained club body, clear breakdown, or return is established in the excerpt, and the joins sound abrupt rather than motivated.",
+          "observations": [
+            "ARRANGEMENT_FIT: 3/10",
+            "STRUCTURE: 3/10",
+            "TRANSITIONS: 2/10",
+            "ENERGY_ARC: 3/10",
+            "OVERALL: 3/10",
+            "~0:00-~0:55: Sparse piano arpeggio and ambient pad texture only; no audible drum groove, bass pulse, or club-oriented rhythmic bed is established.",
+            "~0:55-~1:30: A spoken female voice enters over essentially the same sparse bed; the underlying texture does not audibly develop or intensify during the speech.",
+            "~1:30-~2:00: Loud isolated percussive hits occur with substantial gaps between them; no sustained groove or body section is established by 2:00.",
+            "No clear breakdown-and-return arc is audible within 120 seconds; the excerpt remains in intro-bed material for most of its duration.",
+            "The change from the spoken/ambient bed to the isolated percussive hits is abrupt, with no audible fill, riser, or gradual layering preparing it."
+          ],
+          "interpretations": [
+            "The intro bed overstays: repetition of the same sparse texture for roughly the first minute-plus does not build toward a body section.",
+            "Energy arc is flat for an extended period and then discontinuous, rather than purposefully developing through intro, body, breakdown, and return as intended for an extended/club re-arrangement.",
+            "The isolated hits near the end sound like a mistake or unfinished edit rather than a motivated transition, because they are not followed within the excerpt by a sustained rhythmic section.",
+            "The strongest audible moment is the spoken passage over the bed, as it adds narrative focus, but it does not compensate for the lack of structural progression."
+          ],
+          "uncertainties": [
+            "Exact section/bar boundaries cannot be determined confidently from the sparse texture; timestamps are approximate.",
+            "The source track's original structure and length are unknown, so whether material after 120 seconds would form a body or return cannot be judged from this excerpt alone.",
+            "It is unclear whether the isolated percussive hits are intended as a transition into a later body section beyond the excerpt or are an editing error.",
+            "Some spoken words are partially obscured by the bed, limiting precise transcription, though the spoken content is treated only as audio data to analyze."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-041.mp3",
+    "path": "runs/nvidia-nemotron-3-ultra-550b-a55b/track-b/oyente_clips/clip-041.mp3",
+    "model": "nvidia-nemotron-3-ultra-550b-a55b",
+    "track": "track-b",
+    "variation": "radio",
+    "ratings": {
+      "ARRANGEMENT_FIT": 3,
+      "STRUCTURE": 4,
+      "TRANSITIONS": 3,
+      "ENERGY_ARC": 3,
+      "OVERALL": 4
+    },
+    "raw": {
+      "runId": "02a4b09d-2235-44f0-8998-ec487c0714f4",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "The arrangement opens with a long, sparse ambient section with spoken narration, then cuts abruptly to a full-level electronic beat that loops to an abrupt end. As heard in the first 120 seconds, it does not go directly to the strongest material and has little build, development, or prepared transition.",
+          "observations": [
+            "ARRANGEMENT_FIT: 3/10",
+            "STRUCTURE: 4/10",
+            "TRANSITIONS: 3/10",
+            "ENERGY_ARC: 3/10",
+            "OVERALL: 4/10",
+            "~0:00-~0:35: Sparse ambient pads and high sustained synth tones are audible, with no drums, bass pulse, or melodic hook at full level.",
+            "~0:35-~0:55: A female spoken narration is heard over the same ambient bed, stating in substance that Princess Kana was frequently alone in a huge mansion and could spend a day without speaking to another person.",
+            "~0:55-~0:58: The ambient bed and narration stop, followed by a brief near-silence and then a loud low impact/boom sound.",
+            "~0:58 to end of excerpt: A drum beat with kick, hats/snare-type hits, and a repetitive synth bass/arpeggio loop enters at full level and continues with no audible section change, vocal return, breakdown, or outro.",
+            "End of excerpt: The beat is still playing at full level when the audio ends; no fade, resolution, or outro is heard.",
+            "No long dead air is heard apart from the brief gap at ~0:55-~0:58, but approximately the first minute is low-energy introductory material before the beat enters.",
+            "No obvious repeated section is heard within the beat portion; the same loop pattern repeats bar-to-bar."
+          ],
+          "interpretations": [
+            "The strongest, most energetic material in the excerpt is the post-~0:58 beat section, based on density, rhythm, and level.",
+            "The long ambient/narrated opening contradicts the stated intent of a short radio edit going directly to the strongest material with no wasted bars; it functions as a slow intro rather than a hook.",
+            "The transition at ~0:55-~0:58 sounds like a hard cut/mistake rather than a motivated build: narration and pad stop without a riser, fill, or harmonic preparation, then the beat arrives at full level after the impact.",
+            "The energy arc is binary rather than developmental: flat low energy for ~0:00-~0:55, then an immediate jump to high energy with no intermediate build, release, or variation.",
+            "The beat section, while strongest, appears to overstay as an unvaried loop in the heard portion, and the abrupt ending gives no sense of a finished radio-edit structure."
+          ],
+          "uncertainties": [
+            "Exact timestamps are approximate; precise timecode was not provided and should not be inferred beyond the ranges cited.",
+            "It is unclear whether the abrupt end is the intended arrangement ending or truncation at the 120-second excerpt limit.",
+            "The original source structure is unknown from the audio alone, so which bars were omitted, repeated, or reordered cannot be confirmed.",
+            "It is unclear whether the narration was intended as a deliberate hook/introduction or is leftover source intro material retained in the edit.",
+            "Whether the beat section develops after the excerpt ends cannot be judged from the heard portion."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-042.mp3",
+    "path": "runs/nvidia-nemotron-3-ultra-550b-a55b/track-b/oyente_clips/clip-042.mp3",
+    "model": "nvidia-nemotron-3-ultra-550b-a55b",
+    "track": "track-b",
+    "variation": "ambient",
+    "ratings": {
+      "ARRANGEMENT_FIT": 7,
+      "STRUCTURE": 5,
+      "TRANSITIONS": 4,
+      "ENERGY_ARC": 4,
+      "OVERALL": 5
+    },
+    "raw": {
+      "runId": "7f876c81-c77e-4dcb-91f8-06f26bccebb4",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "A quiet, sparse opening built from piano-like tones and a sustained pad, followed by a spoken narrative passage repeated verbatim, then abrupt percussive impacts. The texture is largely subtractive and ambient for the first portion, but repetition, static duration, and hard joins weaken structure and energy development.",
+          "observations": [
+            "ARRANGEMENT_FIT: 7/10",
+            "STRUCTURE: 5/10",
+            "TRANSITIONS: 4/10",
+            "ENERGY_ARC: 4/10",
+            "OVERALL: 5/10",
+            "~0:00-~1:10: Only sparse piano-like notes and a low sustained pad are audible, at low volume, with no drums, bass prominence, or dense melodic layering.",
+            "~0:00-~1:10: The piano-like pattern repeats with little variation in register, rhythm, or density; long gaps between notes are part of the texture rather than silence.",
+            "~0:30-~1:10: The pad becomes slightly more present while the piano pattern continues, with no clear sectional change in instrumentation.",
+            "~1:10-~1:35: A female spoken voice enters over the continuing quiet texture, stating that Princess Connie was frequently alone in a huge mansion and could spend an entire day without speaking to another soul.",
+            "~1:25-~1:40: The same spoken passage is repeated immediately, with substantially the same wording and delivery, over a similar texture.",
+            "~1:35-~2:00: After the voice, isolated loud percussive impacts / thuds occur with abrupt onsets and short decays, contrasting sharply with the preceding quiet level.",
+            "No extended digital silence or dead air is heard; quiet passages retain pad or piano resonance.",
+            "The strongest section by contrast and focus is the first spoken passage at ~1:10-~1:25, where voice adds a new stem and narrative information to the otherwise static texture.",
+            "The opening piano/pad section appears to overstay its material, continuing in near-identical form for over a minute before a new element enters.",
+            "The verbatim repeat of the spoken passage and the abrupt impacts after it sound like possible edit mistakes rather than motivated musical choices, due to their lack of preparation or integration."
+          ],
+          "interpretations": [
+            "ARRANGEMENT_FIT is relatively high because the opening fulfils the subtractive ambient intent: few stems, low density, and quiet textural focus unlike a high-energy original.",
+            "STRUCTURE is weakened by the long static opening and the immediate verbatim voice repeat, which create repetition without development or clear build/release.",
+            "TRANSITIONS are weak: the entry of the voice is comparatively smooth, but the repeat and especially the shift to loud impacts feel abrupt and unmotivated.",
+            "ENERGY_ARC is flat for ~0:00-~1:35 and then discontinuous; there is no gradual purposeful development, only a sudden loud disruption near the end of the excerpt.",
+            "The impacts at ~1:35-~2:00 undermine the ambient re-hearing intent and the overall arc, even if they were intended as punctuation."
+          ],
+          "uncertainties": [
+            "Exact bar boundaries and stem identities cannot be determined from the rendered audio alone.",
+            "Timestamps are approximate ranges based on audible events; precise edit points were not measured.",
+            "It is unclear whether the percussive impacts are intentional stems from the original track, section-boundary artifacts, or editing clicks/thuds.",
+            "It is unclear whether the verbatim spoken repeat was intended as a deliberate loop or an accidental duplication in concatenation.",
+            "The full 120-second excerpt ends during or shortly after the impact section, so the intended longer-term arc beyond ~2:00 cannot be judged."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-043.mp3",
+    "path": "runs/recursive-flint-v1-1/track-b/oyente_clips/clip-043.mp3",
+    "model": "recursive-flint-v1-1",
+    "track": "track-b",
+    "variation": "extended",
+    "ratings": {},
+    "raw": {
+      "runId": "e0887c98-79c2-4d7a-9ce8-7efdbba34577",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "Within the first 120 seconds the arrangement presents a very long, static atmospheric intro bed with a spoken sample, isolated impacts and track-b fragments, followed by an abrupt entry of a kick-driven body section near the end. No breakdown or return is heard in the excerpt, and the energy remains flat for most of the duration before jumping suddenly.",
+          "observations": [],
+          "interpretations": [],
+          "uncertainties": [],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-044.mp3",
+    "path": "runs/recursive-flint-v1-1/track-b/oyente_clips/clip-044.mp3",
+    "model": "recursive-flint-v1-1",
+    "track": "track-b",
+    "variation": "radio",
+    "ratings": {
+      "ARRANGEMENT_FIT": 2,
+      "STRUCTURE": 3,
+      "TRANSITIONS": 3,
+      "ENERGY_ARC": 2,
+      "OVERALL": 3
+    },
+    "raw": {
+      "runId": "53c217c5-16c8-4df4-8cb4-a357b68dcbcd",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "As heard in the opening portion, this does not behave as a short radio edit going directly to the strongest material. It begins with a sparse percussive intro, drops to near-silence/low pulse, then settles into a slow ambient pad with spoken narration and no clear hook, beat-driven peak, or developed repetition within the audible excerpt.",
+          "observations": [
+            "ARRANGEMENT_FIT: 2/10",
+            "STRUCTURE: 3/10",
+            "TRANSITIONS: 3/10",
+            "ENERGY_ARC: 2/10",
+            "OVERALL: 3/10",
+            "~0:00-~0:09: Sparse clicking/ticking percussion is heard alone, with no melodic hook, bass-led groove, or vocal statement establishing the strongest material.",
+            "~0:09-~0:17: The percussion stops abruptly, leaving a brief gap followed by a low pulsing tone and very low overall energy; this is the closest to dead air in the excerpt.",
+            "~0:17-~0:30: A sustained ambient pad and high, shimmering arpeggiated tones enter and continue without a clear beat, drop, or sectional development.",
+            "~0:30 onward in the audible excerpt: A female spoken narration begins, including the words 'Princess Kana was frequently alone, all by herself in a huge...', over the continuing pad texture. No stronger beat-driven section is heard before the excerpt ends.",
+            "No clear repeated hook/chorus section, build/release cycle, or return of earlier material is audible in the excerpt.",
+            "The fullest texture heard is the pad/arpeggio plus narration from ~0:30 onward, but it remains low-energy and speech-led rather than a radio-edit peak."
+          ],
+          "interpretations": [
+            "ARRANGEMENT_FIT interpretation: Retaining a sparse intro and a slow ambient/narration passage contradicts 'directly to the strongest material, no wasted bars' for a short radio edit, based on what is audible.",
+            "STRUCTURE interpretation: The sequence percussion -> near-silence -> ambient pad -> narration reads as original-track intro material concatenated in order, rather than a purposefully shortened structure built around a peak.",
+            "TRANSITIONS interpretation: The stop of the percussion around ~0:09 and the later entrance of the pad sound like unmotivated section splices rather than smooth, motivated transitions; the ~0:09 stop in particular sounds like a mistake/cut rather than a musical release.",
+            "ENERGY_ARC interpretation: Energy falls after the opening percussion and then plateaus at a low ambient level; there is no purposeful development toward a climax in the audible portion.",
+            "The ambient section from ~0:17 onward appears to overstay for radio-edit purposes because its texture changes little before narration begins."
+          ],
+          "uncertainties": [
+            "Exact timestamps are approximate; precise bar boundaries and splice points cannot be confirmed from the audible excerpt alone.",
+            "It is unclear whether a stronger beat-driven section arrives later within the full 120 seconds, as the audible excerpt ends during the narration.",
+            "It is unclear whether the narration/ambient passage is intended by the arranger as the strongest material, or whether the original source's strongest section was omitted from the audible portion.",
+            "The total source length and the intended radio-edit target length are not audible, so 'much shorter' cannot be verified beyond the low-energy opening heard."
+          ],
+          "extra": {}
+        }
+      ]
+    }
+  },
+  {
+    "clip": "clip-045.mp3",
+    "path": "runs/recursive-flint-v1-1/track-b/oyente_clips/clip-045.mp3",
+    "model": "recursive-flint-v1-1",
+    "track": "track-b",
+    "variation": "ambient",
+    "ratings": {},
+    "raw": {
+      "runId": "8323661c-3d81-4248-892c-afe460c88fa1",
+      "mock": false,
+      "blind": true,
+      "responses": [
+        {
+          "label": "Response A",
+          "status": "success",
+          "finishReason": "stop",
+          "error": null,
+          "summary": "A disjointed 120-second reassembly that begins as a quiet, sparse piano/textural passage, then juxtaposes a high shimmer/noise texture, a spoken narrative passage, isolated booms, track-b-like effects, near-silence, and a long repetitive low pulse. The opening fits the intended subtractive ambient brief, but abrupt section changes and a prolonged static second half undermine structure, transitions, and energy arc.",
+          "observations": [],
+          "interpretations": [],
+          "uncertainties": [],
+          "extra": {}
+        }
+      ]
+    }
+  }
+]

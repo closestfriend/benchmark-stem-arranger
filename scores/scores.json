@@ -1,0 +1,4025 @@
+{
+  "runs": {
+    "track-c": {
+      "google-gemma-4-31b-it": {
+        "errors": [],
+        "variations": {
+          "extended": {
+            "valid": false,
+            "problems": [
+              "missing/empty variation 'extended'"
+            ]
+          },
+          "radio": {
+            "valid": false,
+            "problems": [
+              "missing/empty variation 'radio'"
+            ]
+          },
+          "ambient": {
+            "valid": false,
+            "problems": [
+              "missing/empty variation 'ambient'"
+            ]
+          }
+        }
+      },
+      "nvidia-nemotron-3-5-lightning": {
+        "errors": [],
+        "variations": {
+          "extended": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 5,
+            "total_bars_used": 25,
+            "expected_duration_s": 113.187,
+            "distinct_stems_used": 5,
+            "stem_coverage": 0.455,
+            "mean_stems_per_section": 3.0,
+            "silent_stem_inclusions": 5,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-5:track_c_stem_06",
+              "6-12:track_c_stem_02|track_c_stem_06",
+              "13-17:track_c_stem_02|track_c_stem_03|track_c_stem_06",
+              "18-22:track_c_stem_02|track_c_stem_03|track_c_stem_06|track_c_stem_07",
+              "23-25:track_c_stem_02|track_c_stem_03|track_c_stem_06|track_c_stem_07|track_c_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  5
+                ],
+                "stems": [
+                  "track_c_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  6,
+                  12
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  13,
+                  17
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02",
+                  "track_c_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  18,
+                  22
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02",
+                  "track_c_stem_03",
+                  "track_c_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  23,
+                  25
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02",
+                  "track_c_stem_03",
+                  "track_c_stem_07",
+                  "track_c_stem_08"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              }
+            ]
+          },
+          "radio": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 3,
+            "total_bars_used": 25,
+            "expected_duration_s": 113.197,
+            "distinct_stems_used": 5,
+            "stem_coverage": 0.455,
+            "mean_stems_per_section": 3.0,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-5:track_c_stem_02|track_c_stem_06",
+              "6-14:track_c_stem_02|track_c_stem_03|track_c_stem_06",
+              "15-25:track_c_stem_02|track_c_stem_06|track_c_stem_07|track_c_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  5
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  6,
+                  14
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02",
+                  "track_c_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  15,
+                  25
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02",
+                  "track_c_stem_07",
+                  "track_c_stem_08"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              }
+            ]
+          },
+          "ambient": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 4,
+            "total_bars_used": 25,
+            "expected_duration_s": 113.192,
+            "distinct_stems_used": 3,
+            "stem_coverage": 0.273,
+            "mean_stems_per_section": 2.0,
+            "silent_stem_inclusions": 2,
+            "silent_sections": 1,
+            "clamped": false,
+            "signature": [
+              "1-8:track_c_stem_06",
+              "9-14:track_c_stem_02|track_c_stem_06",
+              "15-20:track_c_stem_02|track_c_stem_03|track_c_stem_06",
+              "21-25:track_c_stem_02|track_c_stem_06"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  8
+                ],
+                "stems": [
+                  "track_c_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  9,
+                  14
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  15,
+                  20
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02",
+                  "track_c_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  21,
+                  25
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              }
+            ]
+          }
+        }
+      },
+      "nvidia-nemotron-3-5-super-vl": {
+        "errors": [],
+        "variations": {
+          "extended": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 10,
+            "total_bars_used": 36,
+            "expected_duration_s": 162.974,
+            "distinct_stems_used": 7,
+            "stem_coverage": 0.636,
+            "mean_stems_per_section": 1.8,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-3:track_c_stem_06",
+              "4-9:track_c_stem_02|track_c_stem_06",
+              "10-14:track_c_stem_02|track_c_stem_03|track_c_stem_06",
+              "15-16:track_c_stem_03|track_c_stem_06",
+              "17-19:track_c_stem_07",
+              "20-21:track_c_stem_07|track_c_stem_09",
+              "22-23:track_c_stem_08|track_c_stem_09|track_c_stem_10",
+              "24-25:track_c_stem_08",
+              "4-9:track_c_stem_02|track_c_stem_06",
+              "17-21:track_c_stem_07"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  3
+                ],
+                "stems": [
+                  "track_c_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 2000.0,
+                "fade_out_ms": 1500.0
+              },
+              {
+                "source_bars": [
+                  4,
+                  9
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 500.0,
+                "fade_out_ms": 500.0
+              },
+              {
+                "source_bars": [
+                  10,
+                  14
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02",
+                  "track_c_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 500.0
+              },
+              {
+                "source_bars": [
+                  15,
+                  16
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 500.0,
+                "fade_out_ms": 500.0
+              },
+              {
+                "source_bars": [
+                  17,
+                  19
+                ],
+                "stems": [
+                  "track_c_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 1000.0,
+                "fade_out_ms": 1000.0
+              },
+              {
+                "source_bars": [
+                  20,
+                  21
+                ],
+                "stems": [
+                  "track_c_stem_07",
+                  "track_c_stem_09"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 500.0
+              },
+              {
+                "source_bars": [
+                  22,
+                  23
+                ],
+                "stems": [
+                  "track_c_stem_08",
+                  "track_c_stem_09",
+                  "track_c_stem_10"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 500.0,
+                "fade_out_ms": 500.0
+              },
+              {
+                "source_bars": [
+                  24,
+                  25
+                ],
+                "stems": [
+                  "track_c_stem_08"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 500.0,
+                "fade_out_ms": 2000.0
+              },
+              {
+                "source_bars": [
+                  4,
+                  9
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 1000.0,
+                "fade_out_ms": 1500.0
+              },
+              {
+                "source_bars": [
+                  17,
+                  21
+                ],
+                "stems": [
+                  "track_c_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 1000.0,
+                "fade_out_ms": 5000.0
+              }
+            ]
+          },
+          "radio": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 4,
+            "total_bars_used": 15,
+            "expected_duration_s": 67.909,
+            "distinct_stems_used": 5,
+            "stem_coverage": 0.455,
+            "mean_stems_per_section": 2.0,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "4-9:track_c_stem_02|track_c_stem_06",
+              "10-14:track_c_stem_02|track_c_stem_03|track_c_stem_06",
+              "22-23:track_c_stem_08|track_c_stem_10",
+              "24-25:track_c_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  4,
+                  9
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 500.0,
+                "fade_out_ms": 500.0
+              },
+              {
+                "source_bars": [
+                  10,
+                  14
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02",
+                  "track_c_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 500.0
+              },
+              {
+                "source_bars": [
+                  22,
+                  23
+                ],
+                "stems": [
+                  "track_c_stem_08",
+                  "track_c_stem_10"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 500.0,
+                "fade_out_ms": 500.0
+              },
+              {
+                "source_bars": [
+                  24,
+                  25
+                ],
+                "stems": [
+                  "track_c_stem_08"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 500.0,
+                "fade_out_ms": 3000.0
+              }
+            ]
+          },
+          "ambient": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 5,
+            "total_bars_used": 25,
+            "expected_duration_s": 113.187,
+            "distinct_stems_used": 5,
+            "stem_coverage": 0.455,
+            "mean_stems_per_section": 1.0,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-3:track_c_stem_06",
+              "4-9:track_c_stem_02",
+              "10-16:track_c_stem_03",
+              "17-21:track_c_stem_07",
+              "22-25:track_c_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  3
+                ],
+                "stems": [
+                  "track_c_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 3000.0,
+                "fade_out_ms": 3000.0
+              },
+              {
+                "source_bars": [
+                  4,
+                  9
+                ],
+                "stems": [
+                  "track_c_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 3000.0,
+                "fade_out_ms": 3000.0
+              },
+              {
+                "source_bars": [
+                  10,
+                  16
+                ],
+                "stems": [
+                  "track_c_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 3000.0,
+                "fade_out_ms": 3000.0
+              },
+              {
+                "source_bars": [
+                  17,
+                  21
+                ],
+                "stems": [
+                  "track_c_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 3000.0,
+                "fade_out_ms": 3000.0
+              },
+              {
+                "source_bars": [
+                  22,
+                  25
+                ],
+                "stems": [
+                  "track_c_stem_08"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 3000.0,
+                "fade_out_ms": 6000.0
+              }
+            ]
+          }
+        }
+      },
+      "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+        "errors": [],
+        "variations": {
+          "extended": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 6,
+            "total_bars_used": 30,
+            "expected_duration_s": 135.824,
+            "distinct_stems_used": 6,
+            "stem_coverage": 0.545,
+            "mean_stems_per_section": 1.0,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-4:track_c_stem_06",
+              "4-15:track_c_stem_02",
+              "15-17:track_c_stem_03",
+              "17-22:track_c_stem_07",
+              "22-24:track_c_stem_10",
+              "24-25:track_c_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  4
+                ],
+                "stems": [
+                  "track_c_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              },
+              {
+                "source_bars": [
+                  4,
+                  15
+                ],
+                "stems": [
+                  "track_c_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              },
+              {
+                "source_bars": [
+                  15,
+                  17
+                ],
+                "stems": [
+                  "track_c_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              },
+              {
+                "source_bars": [
+                  17,
+                  22
+                ],
+                "stems": [
+                  "track_c_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              },
+              {
+                "source_bars": [
+                  22,
+                  24
+                ],
+                "stems": [
+                  "track_c_stem_10"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              },
+              {
+                "source_bars": [
+                  24,
+                  25
+                ],
+                "stems": [
+                  "track_c_stem_08"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              }
+            ]
+          },
+          "radio": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 2,
+            "total_bars_used": 16,
+            "expected_duration_s": 72.448,
+            "distinct_stems_used": 2,
+            "stem_coverage": 0.182,
+            "mean_stems_per_section": 1.0,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "4-15:track_c_stem_02",
+              "22-25:track_c_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  4,
+                  15
+                ],
+                "stems": [
+                  "track_c_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              },
+              {
+                "source_bars": [
+                  22,
+                  25
+                ],
+                "stems": [
+                  "track_c_stem_08"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              }
+            ]
+          },
+          "ambient": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 3,
+            "total_bars_used": 26,
+            "expected_duration_s": 117.726,
+            "distinct_stems_used": 3,
+            "stem_coverage": 0.273,
+            "mean_stems_per_section": 1.0,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-17:track_c_stem_06",
+              "17-21:track_c_stem_07",
+              "22-25:track_c_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  17
+                ],
+                "stems": [
+                  "track_c_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 2000,
+                "fade_out_ms": 2000
+              },
+              {
+                "source_bars": [
+                  17,
+                  21
+                ],
+                "stems": [
+                  "track_c_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 2000,
+                "fade_out_ms": 2000
+              },
+              {
+                "source_bars": [
+                  22,
+                  25
+                ],
+                "stems": [
+                  "track_c_stem_08"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 2000,
+                "fade_out_ms": 2000
+              }
+            ]
+          }
+        }
+      },
+      "nvidia-nemotron-3-ultra-550b-a55b": {
+        "errors": [],
+        "variations": {
+          "extended": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 14,
+            "total_bars_used": 44,
+            "expected_duration_s": 199.18,
+            "distinct_stems_used": 7,
+            "stem_coverage": 0.636,
+            "mean_stems_per_section": 1.86,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-3:track_c_stem_06",
+              "1-3:track_c_stem_06",
+              "1-2:track_c_stem_06",
+              "4-9:track_c_stem_02|track_c_stem_06",
+              "10-15:track_c_stem_02|track_c_stem_03|track_c_stem_06",
+              "10-13:track_c_stem_02|track_c_stem_03|track_c_stem_06",
+              "16-17:track_c_stem_03|track_c_stem_06|track_c_stem_07",
+              "18-21:track_c_stem_07",
+              "18-21:track_c_stem_07",
+              "20-21:track_c_stem_07|track_c_stem_09",
+              "22-23:track_c_stem_08|track_c_stem_09|track_c_stem_10",
+              "22-23:track_c_stem_08|track_c_stem_09|track_c_stem_10",
+              "24-25:track_c_stem_08",
+              "24-25:track_c_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  3
+                ],
+                "stems": [
+                  "track_c_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 2000,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  1,
+                  3
+                ],
+                "stems": [
+                  "track_c_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  1,
+                  2
+                ],
+                "stems": [
+                  "track_c_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  4,
+                  9
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  10,
+                  15
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02",
+                  "track_c_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  10,
+                  13
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02",
+                  "track_c_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  16,
+                  17
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_03",
+                  "track_c_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  18,
+                  21
+                ],
+                "stems": [
+                  "track_c_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 500,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  18,
+                  21
+                ],
+                "stems": [
+                  "track_c_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  20,
+                  21
+                ],
+                "stems": [
+                  "track_c_stem_07",
+                  "track_c_stem_09"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  22,
+                  23
+                ],
+                "stems": [
+                  "track_c_stem_08",
+                  "track_c_stem_10",
+                  "track_c_stem_09"
+                ],
+                "gain_db": 2.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  22,
+                  23
+                ],
+                "stems": [
+                  "track_c_stem_08",
+                  "track_c_stem_10",
+                  "track_c_stem_09"
+                ],
+                "gain_db": 2.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  24,
+                  25
+                ],
+                "stems": [
+                  "track_c_stem_08"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 3000
+              },
+              {
+                "source_bars": [
+                  24,
+                  25
+                ],
+                "stems": [
+                  "track_c_stem_08"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 5000
+              }
+            ]
+          },
+          "radio": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 6,
+            "total_bars_used": 17,
+            "expected_duration_s": 76.956,
+            "distinct_stems_used": 7,
+            "stem_coverage": 0.636,
+            "mean_stems_per_section": 2.17,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "10-15:track_c_stem_02|track_c_stem_03|track_c_stem_06",
+              "16-17:track_c_stem_03|track_c_stem_06|track_c_stem_07",
+              "18-20:track_c_stem_07",
+              "20-21:track_c_stem_07|track_c_stem_09",
+              "22-23:track_c_stem_08|track_c_stem_09|track_c_stem_10",
+              "24-25:track_c_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  10,
+                  15
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02",
+                  "track_c_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 500,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  16,
+                  17
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_03",
+                  "track_c_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  18,
+                  20
+                ],
+                "stems": [
+                  "track_c_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  20,
+                  21
+                ],
+                "stems": [
+                  "track_c_stem_07",
+                  "track_c_stem_09"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  22,
+                  23
+                ],
+                "stems": [
+                  "track_c_stem_08",
+                  "track_c_stem_10",
+                  "track_c_stem_09"
+                ],
+                "gain_db": 2.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  24,
+                  25
+                ],
+                "stems": [
+                  "track_c_stem_08"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 1500
+              }
+            ]
+          },
+          "ambient": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 6,
+            "total_bars_used": 23,
+            "expected_duration_s": 104.126,
+            "distinct_stems_used": 5,
+            "stem_coverage": 0.455,
+            "mean_stems_per_section": 1.5,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-3:track_c_stem_06",
+              "4-9:track_c_stem_02|track_c_stem_06",
+              "10-15:track_c_stem_02|track_c_stem_03|track_c_stem_06",
+              "18-21:track_c_stem_07",
+              "22-23:track_c_stem_08",
+              "24-25:track_c_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  3
+                ],
+                "stems": [
+                  "track_c_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 4000,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  4,
+                  9
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 1000,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  10,
+                  15
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02",
+                  "track_c_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 1500,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  18,
+                  21
+                ],
+                "stems": [
+                  "track_c_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 2000,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  22,
+                  23
+                ],
+                "stems": [
+                  "track_c_stem_08"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 3000,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  24,
+                  25
+                ],
+                "stems": [
+                  "track_c_stem_08"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 6000
+              }
+            ]
+          }
+        }
+      },
+      "recursive-flint-v1-1": {
+        "errors": [],
+        "variations": {
+          "extended": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 9,
+            "total_bars_used": 30,
+            "expected_duration_s": 135.809,
+            "distinct_stems_used": 7,
+            "stem_coverage": 0.636,
+            "mean_stems_per_section": 1.67,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-3:track_c_stem_06",
+              "4-10:track_c_stem_02|track_c_stem_06",
+              "4-10:track_c_stem_02|track_c_stem_06",
+              "13-15:track_c_stem_03|track_c_stem_06",
+              "16-17:track_c_stem_03|track_c_stem_07",
+              "18-19:track_c_stem_07",
+              "20-21:track_c_stem_07|track_c_stem_09",
+              "22-23:track_c_stem_08|track_c_stem_10",
+              "24-25:track_c_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  3
+                ],
+                "stems": [
+                  "track_c_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 400,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  4,
+                  10
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  4,
+                  10
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02"
+                ],
+                "gain_db": 3.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  13,
+                  15
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_03"
+                ],
+                "gain_db": -1.5,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  16,
+                  17
+                ],
+                "stems": [
+                  "track_c_stem_03",
+                  "track_c_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  18,
+                  19
+                ],
+                "stems": [
+                  "track_c_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  20,
+                  21
+                ],
+                "stems": [
+                  "track_c_stem_07",
+                  "track_c_stem_09"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  22,
+                  23
+                ],
+                "stems": [
+                  "track_c_stem_08",
+                  "track_c_stem_10"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  24,
+                  25
+                ],
+                "stems": [
+                  "track_c_stem_08"
+                ],
+                "gain_db": -2.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 400
+              }
+            ]
+          },
+          "radio": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 4,
+            "total_bars_used": 13,
+            "expected_duration_s": 58.853,
+            "distinct_stems_used": 6,
+            "stem_coverage": 0.545,
+            "mean_stems_per_section": 1.75,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "4-10:track_c_stem_02|track_c_stem_06",
+              "16-17:track_c_stem_03|track_c_stem_07",
+              "22-23:track_c_stem_08|track_c_stem_10",
+              "24-25:track_c_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  4,
+                  10
+                ],
+                "stems": [
+                  "track_c_stem_06",
+                  "track_c_stem_02"
+                ],
+                "gain_db": 1.5,
+                "fade_in_ms": 300,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  16,
+                  17
+                ],
+                "stems": [
+                  "track_c_stem_03",
+                  "track_c_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  22,
+                  23
+                ],
+                "stems": [
+                  "track_c_stem_08",
+                  "track_c_stem_10"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  24,
+                  25
+                ],
+                "stems": [
+                  "track_c_stem_08"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 300
+              }
+            ]
+          },
+          "ambient": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 4,
+            "total_bars_used": 23,
+            "expected_duration_s": 104.136,
+            "distinct_stems_used": 4,
+            "stem_coverage": 0.364,
+            "mean_stems_per_section": 1.0,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-10:track_c_stem_06",
+              "13-17:track_c_stem_03",
+              "18-21:track_c_stem_07",
+              "22-25:track_c_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  10
+                ],
+                "stems": [
+                  "track_c_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 1200,
+                "fade_out_ms": 1200
+              },
+              {
+                "source_bars": [
+                  13,
+                  17
+                ],
+                "stems": [
+                  "track_c_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 1200,
+                "fade_out_ms": 1200
+              },
+              {
+                "source_bars": [
+                  18,
+                  21
+                ],
+                "stems": [
+                  "track_c_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 1200,
+                "fade_out_ms": 1200
+              },
+              {
+                "source_bars": [
+                  22,
+                  25
+                ],
+                "stems": [
+                  "track_c_stem_08"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 1200,
+                "fade_out_ms": 1200
+              }
+            ]
+          }
+        }
+      }
+    },
+    "track-a": {
+      "google-gemma-4-31b-it": {
+        "errors": [],
+        "variations": {
+          "extended": {
+            "valid": false,
+            "problems": [
+              "missing/empty variation 'extended'"
+            ]
+          },
+          "radio": {
+            "valid": false,
+            "problems": [
+              "missing/empty variation 'radio'"
+            ]
+          },
+          "ambient": {
+            "valid": false,
+            "problems": [
+              "missing/empty variation 'ambient'"
+            ]
+          }
+        }
+      },
+      "nvidia-nemotron-3-5-lightning": {
+        "errors": [],
+        "variations": {
+          "extended": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 5,
+            "total_bars_used": 51,
+            "expected_duration_s": 135.98,
+            "distinct_stems_used": 4,
+            "stem_coverage": 0.333,
+            "mean_stems_per_section": 1.6,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-8:track_a_stem_10",
+              "1-10:track_a_stem_10|track_a_stem_11",
+              "9-16:track_a_stem_02|track_a_stem_03",
+              "1-10:track_a_stem_10|track_a_stem_11",
+              "11-25:track_a_stem_03"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  8
+                ],
+                "stems": [
+                  "track_a_stem_10"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  1,
+                  10
+                ],
+                "stems": [
+                  "track_a_stem_10",
+                  "track_a_stem_11"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  9,
+                  16
+                ],
+                "stems": [
+                  "track_a_stem_02",
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  1,
+                  10
+                ],
+                "stems": [
+                  "track_a_stem_10",
+                  "track_a_stem_11"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  11,
+                  25
+                ],
+                "stems": [
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              }
+            ]
+          },
+          "radio": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 2,
+            "total_bars_used": 16,
+            "expected_duration_s": 42.662,
+            "distinct_stems_used": 3,
+            "stem_coverage": 0.25,
+            "mean_stems_per_section": 2.0,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-10:track_a_stem_03|track_a_stem_10",
+              "9-14:track_a_stem_02|track_a_stem_03"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  10
+                ],
+                "stems": [
+                  "track_a_stem_10",
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  9,
+                  14
+                ],
+                "stems": [
+                  "track_a_stem_02",
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              }
+            ]
+          },
+          "ambient": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 3,
+            "total_bars_used": 24,
+            "expected_duration_s": 63.99,
+            "distinct_stems_used": 3,
+            "stem_coverage": 0.25,
+            "mean_stems_per_section": 1.0,
+            "silent_stem_inclusions": 1,
+            "silent_sections": 1,
+            "clamped": false,
+            "signature": [
+              "1-8:track_a_stem_10",
+              "1-6:track_a_stem_11",
+              "11-20:track_a_stem_03"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  8
+                ],
+                "stems": [
+                  "track_a_stem_10"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  1,
+                  6
+                ],
+                "stems": [
+                  "track_a_stem_11"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  11,
+                  20
+                ],
+                "stems": [
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              }
+            ]
+          }
+        }
+      },
+      "nvidia-nemotron-3-5-super-vl": {
+        "errors": [],
+        "variations": {
+          "extended": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 8,
+            "total_bars_used": 40,
+            "expected_duration_s": 106.632,
+            "distinct_stems_used": 5,
+            "stem_coverage": 0.417,
+            "mean_stems_per_section": 1.62,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-7:track_a_stem_10",
+              "8-9:track_a_stem_10|track_a_stem_11",
+              "9-12:track_a_stem_02|track_a_stem_03",
+              "11-13:track_a_stem_03|track_a_stem_12",
+              "13-16:track_a_stem_03",
+              "9-12:track_a_stem_02|track_a_stem_03",
+              "11-13:track_a_stem_03|track_a_stem_12",
+              "13-25:track_a_stem_03"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  7
+                ],
+                "stems": [
+                  "track_a_stem_10"
+                ],
+                "gain_db": -3.0,
+                "fade_in_ms": 1500.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  8,
+                  9
+                ],
+                "stems": [
+                  "track_a_stem_10",
+                  "track_a_stem_11"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  9,
+                  12
+                ],
+                "stems": [
+                  "track_a_stem_02",
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  11,
+                  13
+                ],
+                "stems": [
+                  "track_a_stem_03",
+                  "track_a_stem_12"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  13,
+                  16
+                ],
+                "stems": [
+                  "track_a_stem_03"
+                ],
+                "gain_db": -4.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 800.0
+              },
+              {
+                "source_bars": [
+                  9,
+                  12
+                ],
+                "stems": [
+                  "track_a_stem_02",
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  11,
+                  13
+                ],
+                "stems": [
+                  "track_a_stem_03",
+                  "track_a_stem_12"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  13,
+                  25
+                ],
+                "stems": [
+                  "track_a_stem_03"
+                ],
+                "gain_db": -2.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 4000.0
+              }
+            ]
+          },
+          "radio": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 3,
+            "total_bars_used": 11,
+            "expected_duration_s": 29.323,
+            "distinct_stems_used": 3,
+            "stem_coverage": 0.25,
+            "mean_stems_per_section": 1.67,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "9-12:track_a_stem_02|track_a_stem_03",
+              "11-13:track_a_stem_03|track_a_stem_12",
+              "13-16:track_a_stem_03"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  9,
+                  12
+                ],
+                "stems": [
+                  "track_a_stem_02",
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  11,
+                  13
+                ],
+                "stems": [
+                  "track_a_stem_03",
+                  "track_a_stem_12"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  13,
+                  16
+                ],
+                "stems": [
+                  "track_a_stem_03"
+                ],
+                "gain_db": -2.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 2500.0
+              }
+            ]
+          },
+          "ambient": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 4,
+            "total_bars_used": 18,
+            "expected_duration_s": 47.985,
+            "distinct_stems_used": 4,
+            "stem_coverage": 0.333,
+            "mean_stems_per_section": 1.5,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-6:track_a_stem_10",
+              "8-9:track_a_stem_10|track_a_stem_11",
+              "9-12:track_a_stem_02|track_a_stem_03",
+              "12-17:track_a_stem_03"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  6
+                ],
+                "stems": [
+                  "track_a_stem_10"
+                ],
+                "gain_db": -7.0,
+                "fade_in_ms": 3000.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  8,
+                  9
+                ],
+                "stems": [
+                  "track_a_stem_10",
+                  "track_a_stem_11"
+                ],
+                "gain_db": -5.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  9,
+                  12
+                ],
+                "stems": [
+                  "track_a_stem_02",
+                  "track_a_stem_03"
+                ],
+                "gain_db": -4.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  12,
+                  17
+                ],
+                "stems": [
+                  "track_a_stem_03"
+                ],
+                "gain_db": -6.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 5000.0
+              }
+            ]
+          }
+        }
+      },
+      "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+        "errors": [],
+        "variations": {
+          "extended": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 7,
+            "total_bars_used": 30,
+            "expected_duration_s": 79.97,
+            "distinct_stems_used": 4,
+            "stem_coverage": 0.333,
+            "mean_stems_per_section": 1.29,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "8-12:track_a_stem_02|track_a_stem_11",
+              "13-18:track_a_stem_03",
+              "19-22:track_a_stem_03",
+              "23-25:track_a_stem_03",
+              "8-12:track_a_stem_02|track_a_stem_11",
+              "11-13:track_a_stem_12",
+              "9-12:track_a_stem_02"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  8,
+                  12
+                ],
+                "stems": [
+                  "track_a_stem_11",
+                  "track_a_stem_02"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              },
+              {
+                "source_bars": [
+                  13,
+                  18
+                ],
+                "stems": [
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              },
+              {
+                "source_bars": [
+                  19,
+                  22
+                ],
+                "stems": [
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              },
+              {
+                "source_bars": [
+                  23,
+                  25
+                ],
+                "stems": [
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              },
+              {
+                "source_bars": [
+                  8,
+                  12
+                ],
+                "stems": [
+                  "track_a_stem_11",
+                  "track_a_stem_02"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              },
+              {
+                "source_bars": [
+                  11,
+                  13
+                ],
+                "stems": [
+                  "track_a_stem_12"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              },
+              {
+                "source_bars": [
+                  9,
+                  12
+                ],
+                "stems": [
+                  "track_a_stem_02"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              }
+            ]
+          },
+          "radio": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 2,
+            "total_bars_used": 15,
+            "expected_duration_s": 39.995,
+            "distinct_stems_used": 3,
+            "stem_coverage": 0.25,
+            "mean_stems_per_section": 1.5,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "9-13:track_a_stem_02|track_a_stem_12",
+              "13-22:track_a_stem_03"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  9,
+                  13
+                ],
+                "stems": [
+                  "track_a_stem_02",
+                  "track_a_stem_12"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              },
+              {
+                "source_bars": [
+                  13,
+                  22
+                ],
+                "stems": [
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              }
+            ]
+          },
+          "ambient": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 2,
+            "total_bars_used": 18,
+            "expected_duration_s": 47.995,
+            "distinct_stems_used": 3,
+            "stem_coverage": 0.25,
+            "mean_stems_per_section": 1.5,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "8-12:track_a_stem_02|track_a_stem_11",
+              "13-25:track_a_stem_03"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  8,
+                  12
+                ],
+                "stems": [
+                  "track_a_stem_11",
+                  "track_a_stem_02"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              },
+              {
+                "source_bars": [
+                  13,
+                  25
+                ],
+                "stems": [
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              }
+            ]
+          }
+        }
+      },
+      "nvidia-nemotron-3-ultra-550b-a55b": {
+        "errors": [],
+        "variations": {
+          "extended": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 8,
+            "total_bars_used": 34,
+            "expected_duration_s": 90.632,
+            "distinct_stems_used": 5,
+            "stem_coverage": 0.417,
+            "mean_stems_per_section": 1.75,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-8:track_a_stem_10",
+              "8-9:track_a_stem_10|track_a_stem_11",
+              "9-12:track_a_stem_02|track_a_stem_03|track_a_stem_12",
+              "9-12:track_a_stem_02|track_a_stem_03",
+              "13-16:track_a_stem_03",
+              "1-4:track_a_stem_10",
+              "9-12:track_a_stem_02|track_a_stem_03|track_a_stem_12",
+              "22-25:track_a_stem_03"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  8
+                ],
+                "stems": [
+                  "track_a_stem_10"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 1000,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  8,
+                  9
+                ],
+                "stems": [
+                  "track_a_stem_10",
+                  "track_a_stem_11"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  9,
+                  12
+                ],
+                "stems": [
+                  "track_a_stem_03",
+                  "track_a_stem_02",
+                  "track_a_stem_12"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  9,
+                  12
+                ],
+                "stems": [
+                  "track_a_stem_03",
+                  "track_a_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  13,
+                  16
+                ],
+                "stems": [
+                  "track_a_stem_03"
+                ],
+                "gain_db": -3.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  1,
+                  4
+                ],
+                "stems": [
+                  "track_a_stem_10"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 500,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  9,
+                  12
+                ],
+                "stems": [
+                  "track_a_stem_03",
+                  "track_a_stem_02",
+                  "track_a_stem_12"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  22,
+                  25
+                ],
+                "stems": [
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 3000
+              }
+            ]
+          },
+          "radio": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 4,
+            "total_bars_used": 14,
+            "expected_duration_s": 37.318,
+            "distinct_stems_used": 4,
+            "stem_coverage": 0.333,
+            "mean_stems_per_section": 1.75,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "8-9:track_a_stem_03|track_a_stem_11",
+              "9-12:track_a_stem_02|track_a_stem_03|track_a_stem_12",
+              "13-16:track_a_stem_03",
+              "22-25:track_a_stem_03"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  8,
+                  9
+                ],
+                "stems": [
+                  "track_a_stem_11",
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 200,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  9,
+                  12
+                ],
+                "stems": [
+                  "track_a_stem_03",
+                  "track_a_stem_02",
+                  "track_a_stem_12"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  13,
+                  16
+                ],
+                "stems": [
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  22,
+                  25
+                ],
+                "stems": [
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 2000
+              }
+            ]
+          },
+          "ambient": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 3,
+            "total_bars_used": 27,
+            "expected_duration_s": 71.99,
+            "distinct_stems_used": 2,
+            "stem_coverage": 0.167,
+            "mean_stems_per_section": 1.0,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-9:track_a_stem_10",
+              "9-18:track_a_stem_03",
+              "18-25:track_a_stem_03"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  9
+                ],
+                "stems": [
+                  "track_a_stem_10"
+                ],
+                "gain_db": -6.0,
+                "fade_in_ms": 3000,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  9,
+                  18
+                ],
+                "stems": [
+                  "track_a_stem_03"
+                ],
+                "gain_db": -9.0,
+                "fade_in_ms": 4000,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  18,
+                  25
+                ],
+                "stems": [
+                  "track_a_stem_03"
+                ],
+                "gain_db": -12.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 5000
+              }
+            ]
+          }
+        }
+      },
+      "recursive-flint-v1-1": {
+        "errors": [],
+        "variations": {
+          "extended": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 4,
+            "total_bars_used": 31,
+            "expected_duration_s": 82.652,
+            "distinct_stems_used": 5,
+            "stem_coverage": 0.417,
+            "mean_stems_per_section": 1.5,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-9:track_a_stem_10",
+              "8-13:track_a_stem_02|track_a_stem_03|track_a_stem_11",
+              "11-13:track_a_stem_12",
+              "13-25:track_a_stem_03"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  9
+                ],
+                "stems": [
+                  "track_a_stem_10"
+                ],
+                "gain_db": 3.0,
+                "fade_in_ms": 500,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  8,
+                  13
+                ],
+                "stems": [
+                  "track_a_stem_11",
+                  "track_a_stem_02",
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  11,
+                  13
+                ],
+                "stems": [
+                  "track_a_stem_12"
+                ],
+                "gain_db": 6.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  13,
+                  25
+                ],
+                "stems": [
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              }
+            ]
+          },
+          "radio": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 2,
+            "total_bars_used": 17,
+            "expected_duration_s": 45.328,
+            "distinct_stems_used": 3,
+            "stem_coverage": 0.25,
+            "mean_stems_per_section": 2.0,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "9-13:track_a_stem_02|track_a_stem_03|track_a_stem_11",
+              "14-25:track_a_stem_03"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  9,
+                  13
+                ],
+                "stems": [
+                  "track_a_stem_11",
+                  "track_a_stem_02",
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  14,
+                  25
+                ],
+                "stems": [
+                  "track_a_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              }
+            ]
+          },
+          "ambient": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 3,
+            "total_bars_used": 27,
+            "expected_duration_s": 71.99,
+            "distinct_stems_used": 3,
+            "stem_coverage": 0.25,
+            "mean_stems_per_section": 1.33,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-9:track_a_stem_10",
+              "9-13:track_a_stem_02|track_a_stem_03",
+              "13-25:track_a_stem_03"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  9
+                ],
+                "stems": [
+                  "track_a_stem_10"
+                ],
+                "gain_db": -6.0,
+                "fade_in_ms": 1500,
+                "fade_out_ms": 1500
+              },
+              {
+                "source_bars": [
+                  9,
+                  13
+                ],
+                "stems": [
+                  "track_a_stem_03",
+                  "track_a_stem_02"
+                ],
+                "gain_db": -6.0,
+                "fade_in_ms": 1500,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  13,
+                  25
+                ],
+                "stems": [
+                  "track_a_stem_03"
+                ],
+                "gain_db": -6.0,
+                "fade_in_ms": 1500,
+                "fade_out_ms": 1500
+              }
+            ]
+          }
+        }
+      }
+    },
+    "track-b": {
+      "google-gemma-4-31b-it": {
+        "errors": [],
+        "variations": {
+          "extended": {
+            "valid": false,
+            "problems": [
+              "missing/empty variation 'extended'"
+            ]
+          },
+          "radio": {
+            "valid": false,
+            "problems": [
+              "missing/empty variation 'radio'"
+            ]
+          },
+          "ambient": {
+            "valid": false,
+            "problems": [
+              "missing/empty variation 'ambient'"
+            ]
+          }
+        }
+      },
+      "nvidia-nemotron-3-5-lightning": {
+        "errors": [],
+        "variations": {
+          "extended": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 6,
+            "total_bars_used": 48,
+            "expected_duration_s": 250.41,
+            "distinct_stems_used": 4,
+            "stem_coverage": 0.364,
+            "mean_stems_per_section": 2.0,
+            "silent_stem_inclusions": 1,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-4:track_b_stem_06",
+              "1-8:track_b_stem_02|track_b_stem_06",
+              "1-12:track_b_stem_02|track_b_stem_03|track_b_stem_06",
+              "1-12:track_b_stem_02|track_b_stem_03|track_b_stem_06",
+              "1-8:track_b_stem_06|track_b_stem_07",
+              "1-4:track_b_stem_06"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  4
+                ],
+                "stems": [
+                  "track_b_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  1,
+                  8
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  1,
+                  12
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02",
+                  "track_b_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  1,
+                  12
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02",
+                  "track_b_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  1,
+                  8
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  1,
+                  4
+                ],
+                "stems": [
+                  "track_b_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              }
+            ]
+          },
+          "radio": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 3,
+            "total_bars_used": 23,
+            "expected_duration_s": 119.99,
+            "distinct_stems_used": 3,
+            "stem_coverage": 0.273,
+            "mean_stems_per_section": 2.0,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-5:track_b_stem_06",
+              "1-8:track_b_stem_02|track_b_stem_06",
+              "1-10:track_b_stem_02|track_b_stem_03|track_b_stem_06"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  5
+                ],
+                "stems": [
+                  "track_b_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  1,
+                  8
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  1,
+                  10
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02",
+                  "track_b_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              }
+            ]
+          },
+          "ambient": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 3,
+            "total_bars_used": 36,
+            "expected_duration_s": 187.816,
+            "distinct_stems_used": 2,
+            "stem_coverage": 0.182,
+            "mean_stems_per_section": 1.67,
+            "silent_stem_inclusions": 1,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-8:track_b_stem_06",
+              "1-12:track_b_stem_06|track_b_stem_07",
+              "1-16:track_b_stem_06|track_b_stem_07"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  8
+                ],
+                "stems": [
+                  "track_b_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 3000,
+                "fade_out_ms": 3000
+              },
+              {
+                "source_bars": [
+                  1,
+                  12
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 3000,
+                "fade_out_ms": 3000
+              },
+              {
+                "source_bars": [
+                  1,
+                  16
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 3000,
+                "fade_out_ms": 3000
+              }
+            ]
+          }
+        }
+      },
+      "nvidia-nemotron-3-5-super-vl": {
+        "errors": [],
+        "variations": {
+          "extended": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 9,
+            "total_bars_used": 29,
+            "expected_duration_s": 151.264,
+            "distinct_stems_used": 7,
+            "stem_coverage": 0.636,
+            "mean_stems_per_section": 1.67,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-3:track_b_stem_06",
+              "4-8:track_b_stem_02|track_b_stem_06",
+              "4-8:track_b_stem_02|track_b_stem_06",
+              "9-13:track_b_stem_02|track_b_stem_03|track_b_stem_06",
+              "14-16:track_b_stem_07",
+              "14-16:track_b_stem_07",
+              "17-18:track_b_stem_07|track_b_stem_09",
+              "19-20:track_b_stem_08|track_b_stem_10",
+              "21-21:track_b_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  3
+                ],
+                "stems": [
+                  "track_b_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  4,
+                  8
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  4,
+                  8
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  9,
+                  13
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02",
+                  "track_b_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  14,
+                  16
+                ],
+                "stems": [
+                  "track_b_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  14,
+                  16
+                ],
+                "stems": [
+                  "track_b_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  17,
+                  18
+                ],
+                "stems": [
+                  "track_b_stem_07",
+                  "track_b_stem_09"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  19,
+                  20
+                ],
+                "stems": [
+                  "track_b_stem_08",
+                  "track_b_stem_10"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  21,
+                  21
+                ],
+                "stems": [
+                  "track_b_stem_08"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              }
+            ]
+          },
+          "radio": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 4,
+            "total_bars_used": 13,
+            "expected_duration_s": 67.811,
+            "distinct_stems_used": 4,
+            "stem_coverage": 0.364,
+            "mean_stems_per_section": 1.75,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-2:track_b_stem_06",
+              "4-8:track_b_stem_02|track_b_stem_06",
+              "9-11:track_b_stem_02|track_b_stem_03|track_b_stem_06",
+              "19-21:track_b_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  2
+                ],
+                "stems": [
+                  "track_b_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  4,
+                  8
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  9,
+                  11
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02",
+                  "track_b_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  19,
+                  21
+                ],
+                "stems": [
+                  "track_b_stem_08"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              }
+            ]
+          },
+          "ambient": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 5,
+            "total_bars_used": 18,
+            "expected_duration_s": 93.893,
+            "distinct_stems_used": 4,
+            "stem_coverage": 0.364,
+            "mean_stems_per_section": 1.4,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-4:track_b_stem_06",
+              "5-9:track_b_stem_02",
+              "10-13:track_b_stem_02|track_b_stem_03",
+              "14-15:track_b_stem_03|track_b_stem_07",
+              "16-18:track_b_stem_07"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  4
+                ],
+                "stems": [
+                  "track_b_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 3000.0,
+                "fade_out_ms": 2500.0
+              },
+              {
+                "source_bars": [
+                  5,
+                  9
+                ],
+                "stems": [
+                  "track_b_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 2500.0,
+                "fade_out_ms": 2500.0
+              },
+              {
+                "source_bars": [
+                  10,
+                  13
+                ],
+                "stems": [
+                  "track_b_stem_02",
+                  "track_b_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 2500.0,
+                "fade_out_ms": 2500.0
+              },
+              {
+                "source_bars": [
+                  14,
+                  15
+                ],
+                "stems": [
+                  "track_b_stem_07",
+                  "track_b_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 3000.0,
+                "fade_out_ms": 2500.0
+              },
+              {
+                "source_bars": [
+                  16,
+                  18
+                ],
+                "stems": [
+                  "track_b_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 2500.0,
+                "fade_out_ms": 5000.0
+              }
+            ]
+          }
+        }
+      },
+      "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+        "errors": [],
+        "variations": {
+          "extended": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 5,
+            "total_bars_used": 21,
+            "expected_duration_s": 109.545,
+            "distinct_stems_used": 7,
+            "stem_coverage": 0.636,
+            "mean_stems_per_section": 2.4,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-5:track_b_stem_02|track_b_stem_06",
+              "6-12:track_b_stem_02|track_b_stem_03|track_b_stem_06",
+              "13-17:track_b_stem_03|track_b_stem_06|track_b_stem_07",
+              "18-20:track_b_stem_08|track_b_stem_09|track_b_stem_10",
+              "21-21:track_b_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  5
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              },
+              {
+                "source_bars": [
+                  6,
+                  12
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02",
+                  "track_b_stem_03"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              },
+              {
+                "source_bars": [
+                  13,
+                  17
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_03",
+                  "track_b_stem_07"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              },
+              {
+                "source_bars": [
+                  18,
+                  20
+                ],
+                "stems": [
+                  "track_b_stem_08",
+                  "track_b_stem_09",
+                  "track_b_stem_10"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              },
+              {
+                "source_bars": [
+                  21,
+                  21
+                ],
+                "stems": [
+                  "track_b_stem_08"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              }
+            ]
+          },
+          "radio": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 2,
+            "total_bars_used": 9,
+            "expected_duration_s": 46.952,
+            "distinct_stems_used": 2,
+            "stem_coverage": 0.182,
+            "mean_stems_per_section": 1.0,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-5:track_b_stem_06",
+              "18-21:track_b_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  5
+                ],
+                "stems": [
+                  "track_b_stem_06"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              },
+              {
+                "source_bars": [
+                  18,
+                  21
+                ],
+                "stems": [
+                  "track_b_stem_08"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 0,
+                "fade_out_ms": 0
+              }
+            ]
+          },
+          "ambient": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 3,
+            "total_bars_used": 21,
+            "expected_duration_s": 109.555,
+            "distinct_stems_used": 5,
+            "stem_coverage": 0.455,
+            "mean_stems_per_section": 2.0,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-5:track_b_stem_06",
+              "6-14:track_b_stem_02|track_b_stem_03|track_b_stem_06",
+              "15-21:track_b_stem_07|track_b_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  5
+                ],
+                "stems": [
+                  "track_b_stem_06"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 2000,
+                "fade_out_ms": 2000
+              },
+              {
+                "source_bars": [
+                  6,
+                  14
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02",
+                  "track_b_stem_03"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 2000,
+                "fade_out_ms": 2000
+              },
+              {
+                "source_bars": [
+                  15,
+                  21
+                ],
+                "stems": [
+                  "track_b_stem_07",
+                  "track_b_stem_08"
+                ],
+                "gain_db": 0,
+                "fade_in_ms": 2000,
+                "fade_out_ms": 2000
+              }
+            ]
+          }
+        }
+      },
+      "nvidia-nemotron-3-ultra-550b-a55b": {
+        "errors": [],
+        "variations": {
+          "extended": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 8,
+            "total_bars_used": 33,
+            "expected_duration_s": 172.139,
+            "distinct_stems_used": 7,
+            "stem_coverage": 0.636,
+            "mean_stems_per_section": 2.12,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-4:track_b_stem_06",
+              "4-8:track_b_stem_02|track_b_stem_06",
+              "8-14:track_b_stem_02|track_b_stem_03|track_b_stem_06",
+              "14-18:track_b_stem_06|track_b_stem_07",
+              "17-19:track_b_stem_07|track_b_stem_09",
+              "19-21:track_b_stem_08|track_b_stem_09|track_b_stem_10",
+              "19-21:track_b_stem_08|track_b_stem_09|track_b_stem_10",
+              "19-21:track_b_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  4
+                ],
+                "stems": [
+                  "track_b_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 2000,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  4,
+                  8
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  8,
+                  14
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02",
+                  "track_b_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  14,
+                  18
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 500,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  17,
+                  19
+                ],
+                "stems": [
+                  "track_b_stem_07",
+                  "track_b_stem_09"
+                ],
+                "gain_db": -3,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  19,
+                  21
+                ],
+                "stems": [
+                  "track_b_stem_08",
+                  "track_b_stem_10",
+                  "track_b_stem_09"
+                ],
+                "gain_db": 2,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  19,
+                  21
+                ],
+                "stems": [
+                  "track_b_stem_08",
+                  "track_b_stem_10",
+                  "track_b_stem_09"
+                ],
+                "gain_db": 1,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  19,
+                  21
+                ],
+                "stems": [
+                  "track_b_stem_08"
+                ],
+                "gain_db": -6,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 4000
+              }
+            ]
+          },
+          "radio": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 5,
+            "total_bars_used": 18,
+            "expected_duration_s": 93.893,
+            "distinct_stems_used": 7,
+            "stem_coverage": 0.636,
+            "mean_stems_per_section": 2.0,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "4-8:track_b_stem_02|track_b_stem_06",
+              "8-14:track_b_stem_02|track_b_stem_03|track_b_stem_06",
+              "14-15:track_b_stem_07",
+              "19-21:track_b_stem_08|track_b_stem_09|track_b_stem_10",
+              "21-21:track_b_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  4,
+                  8
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 1000,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  8,
+                  14
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02",
+                  "track_b_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  14,
+                  15
+                ],
+                "stems": [
+                  "track_b_stem_07"
+                ],
+                "gain_db": -2,
+                "fade_in_ms": 300,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  19,
+                  21
+                ],
+                "stems": [
+                  "track_b_stem_08",
+                  "track_b_stem_10",
+                  "track_b_stem_09"
+                ],
+                "gain_db": 1,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  21,
+                  21
+                ],
+                "stems": [
+                  "track_b_stem_08"
+                ],
+                "gain_db": -6,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 1500
+              }
+            ]
+          },
+          "ambient": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 7,
+            "total_bars_used": 26,
+            "expected_duration_s": 135.622,
+            "distinct_stems_used": 5,
+            "stem_coverage": 0.455,
+            "mean_stems_per_section": 1.57,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-4:track_b_stem_06",
+              "4-7:track_b_stem_06",
+              "7-11:track_b_stem_02|track_b_stem_06",
+              "11-14:track_b_stem_02|track_b_stem_03|track_b_stem_06",
+              "14-17:track_b_stem_03|track_b_stem_07",
+              "17-18:track_b_stem_09",
+              "15-17:track_b_stem_07"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  4
+                ],
+                "stems": [
+                  "track_b_stem_06"
+                ],
+                "gain_db": -6,
+                "fade_in_ms": 4000,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  4,
+                  7
+                ],
+                "stems": [
+                  "track_b_stem_06"
+                ],
+                "gain_db": -4,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  7,
+                  11
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02"
+                ],
+                "gain_db": -3,
+                "fade_in_ms": 3000,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  11,
+                  14
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02",
+                  "track_b_stem_03"
+                ],
+                "gain_db": -2,
+                "fade_in_ms": 3000,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  14,
+                  17
+                ],
+                "stems": [
+                  "track_b_stem_07",
+                  "track_b_stem_03"
+                ],
+                "gain_db": -4,
+                "fade_in_ms": 2000,
+                "fade_out_ms": 2000
+              },
+              {
+                "source_bars": [
+                  17,
+                  18
+                ],
+                "stems": [
+                  "track_b_stem_09"
+                ],
+                "gain_db": -12,
+                "fade_in_ms": 1500,
+                "fade_out_ms": 1500
+              },
+              {
+                "source_bars": [
+                  15,
+                  17
+                ],
+                "stems": [
+                  "track_b_stem_07"
+                ],
+                "gain_db": -8,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 5000
+              }
+            ]
+          }
+        }
+      },
+      "recursive-flint-v1-1": {
+        "errors": [],
+        "variations": {
+          "extended": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 6,
+            "total_bars_used": 21,
+            "expected_duration_s": 109.54,
+            "distinct_stems_used": 7,
+            "stem_coverage": 0.636,
+            "mean_stems_per_section": 2.0,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-4:track_b_stem_06",
+              "5-7:track_b_stem_02|track_b_stem_06",
+              "8-13:track_b_stem_02|track_b_stem_03|track_b_stem_06",
+              "14-16:track_b_stem_03|track_b_stem_07",
+              "17-18:track_b_stem_07|track_b_stem_09",
+              "19-21:track_b_stem_08|track_b_stem_10"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  4
+                ],
+                "stems": [
+                  "track_b_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  5,
+                  7
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  8,
+                  13
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02",
+                  "track_b_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  14,
+                  16
+                ],
+                "stems": [
+                  "track_b_stem_03",
+                  "track_b_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  17,
+                  18
+                ],
+                "stems": [
+                  "track_b_stem_07",
+                  "track_b_stem_09"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  19,
+                  21
+                ],
+                "stems": [
+                  "track_b_stem_08",
+                  "track_b_stem_10"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              }
+            ]
+          },
+          "radio": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 2,
+            "total_bars_used": 9,
+            "expected_duration_s": 46.952,
+            "distinct_stems_used": 5,
+            "stem_coverage": 0.455,
+            "mean_stems_per_section": 2.5,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "19-21:track_b_stem_08|track_b_stem_10",
+              "8-13:track_b_stem_02|track_b_stem_03|track_b_stem_06"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  19,
+                  21
+                ],
+                "stems": [
+                  "track_b_stem_08",
+                  "track_b_stem_10"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              },
+              {
+                "source_bars": [
+                  8,
+                  13
+                ],
+                "stems": [
+                  "track_b_stem_06",
+                  "track_b_stem_02",
+                  "track_b_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 0.0,
+                "fade_out_ms": 0.0
+              }
+            ]
+          },
+          "ambient": {
+            "valid": true,
+            "problems": [],
+            "n_sections": 5,
+            "total_bars_used": 18,
+            "expected_duration_s": 93.893,
+            "distinct_stems_used": 5,
+            "stem_coverage": 0.455,
+            "mean_stems_per_section": 1.4,
+            "silent_stem_inclusions": 0,
+            "silent_sections": 0,
+            "clamped": false,
+            "signature": [
+              "1-4:track_b_stem_06",
+              "8-13:track_b_stem_03",
+              "14-16:track_b_stem_03|track_b_stem_07",
+              "17-18:track_b_stem_07|track_b_stem_09",
+              "19-21:track_b_stem_08"
+            ],
+            "sections": [
+              {
+                "source_bars": [
+                  1,
+                  4
+                ],
+                "stems": [
+                  "track_b_stem_06"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 1500,
+                "fade_out_ms": 1500
+              },
+              {
+                "source_bars": [
+                  8,
+                  13
+                ],
+                "stems": [
+                  "track_b_stem_03"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 1500,
+                "fade_out_ms": 1500
+              },
+              {
+                "source_bars": [
+                  14,
+                  16
+                ],
+                "stems": [
+                  "track_b_stem_03",
+                  "track_b_stem_07"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 1500,
+                "fade_out_ms": 1500
+              },
+              {
+                "source_bars": [
+                  17,
+                  18
+                ],
+                "stems": [
+                  "track_b_stem_07",
+                  "track_b_stem_09"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 1500,
+                "fade_out_ms": 1500
+              },
+              {
+                "source_bars": [
+                  19,
+                  21
+                ],
+                "stems": [
+                  "track_b_stem_08"
+                ],
+                "gain_db": 0.0,
+                "fade_in_ms": 1500,
+                "fade_out_ms": 1500
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "diversity_jaccard": {
+    "track-c": {
+      "extended": {
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-5-super-vl": 0.0,
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": 0.0,
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-ultra-550b-a55b": 0.0,
+        "nvidia-nemotron-3-5-lightning vs recursive-flint-v1-1": 0.0,
+        "nvidia-nemotron-3-5-super-vl vs nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": 0.071,
+        "nvidia-nemotron-3-5-super-vl vs nvidia-nemotron-3-ultra-550b-a55b": 0.357,
+        "nvidia-nemotron-3-5-super-vl vs recursive-flint-v1-1": 0.214,
+        "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning vs nvidia-nemotron-3-ultra-550b-a55b": 0.067,
+        "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning vs recursive-flint-v1-1": 0.077,
+        "nvidia-nemotron-3-ultra-550b-a55b vs recursive-flint-v1-1": 0.2
+      },
+      "radio": {
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-5-super-vl": 0.0,
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": 0.0,
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-ultra-550b-a55b": 0.0,
+        "nvidia-nemotron-3-5-lightning vs recursive-flint-v1-1": 0.0,
+        "nvidia-nemotron-3-5-super-vl vs nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": 0.0,
+        "nvidia-nemotron-3-5-super-vl vs nvidia-nemotron-3-ultra-550b-a55b": 0.111,
+        "nvidia-nemotron-3-5-super-vl vs recursive-flint-v1-1": 0.333,
+        "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning vs nvidia-nemotron-3-ultra-550b-a55b": 0.0,
+        "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning vs recursive-flint-v1-1": 0.0,
+        "nvidia-nemotron-3-ultra-550b-a55b vs recursive-flint-v1-1": 0.111
+      },
+      "ambient": {
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-5-super-vl": 0.0,
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": 0.0,
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-ultra-550b-a55b": 0.0,
+        "nvidia-nemotron-3-5-lightning vs recursive-flint-v1-1": 0.0,
+        "nvidia-nemotron-3-5-super-vl vs nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": 0.333,
+        "nvidia-nemotron-3-5-super-vl vs nvidia-nemotron-3-ultra-550b-a55b": 0.1,
+        "nvidia-nemotron-3-5-super-vl vs recursive-flint-v1-1": 0.125,
+        "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning vs nvidia-nemotron-3-ultra-550b-a55b": 0.0,
+        "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning vs recursive-flint-v1-1": 0.167,
+        "nvidia-nemotron-3-ultra-550b-a55b vs recursive-flint-v1-1": 0.111
+      }
+    },
+    "track-a": {
+      "extended": {
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-5-super-vl": 0.0,
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": 0.0,
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-ultra-550b-a55b": 0.1,
+        "nvidia-nemotron-3-5-lightning vs recursive-flint-v1-1": 0.0,
+        "nvidia-nemotron-3-5-super-vl vs nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": 0.0,
+        "nvidia-nemotron-3-5-super-vl vs nvidia-nemotron-3-ultra-550b-a55b": 0.3,
+        "nvidia-nemotron-3-5-super-vl vs recursive-flint-v1-1": 0.111,
+        "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning vs nvidia-nemotron-3-ultra-550b-a55b": 0.0,
+        "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning vs recursive-flint-v1-1": 0.111,
+        "nvidia-nemotron-3-ultra-550b-a55b vs recursive-flint-v1-1": 0.0
+      },
+      "radio": {
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-5-super-vl": 0.0,
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": 0.0,
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-ultra-550b-a55b": 0.0,
+        "nvidia-nemotron-3-5-lightning vs recursive-flint-v1-1": 0.0,
+        "nvidia-nemotron-3-5-super-vl vs nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": 0.0,
+        "nvidia-nemotron-3-5-super-vl vs nvidia-nemotron-3-ultra-550b-a55b": 0.167,
+        "nvidia-nemotron-3-5-super-vl vs recursive-flint-v1-1": 0.0,
+        "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning vs nvidia-nemotron-3-ultra-550b-a55b": 0.0,
+        "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning vs recursive-flint-v1-1": 0.0,
+        "nvidia-nemotron-3-ultra-550b-a55b vs recursive-flint-v1-1": 0.0
+      },
+      "ambient": {
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-5-super-vl": 0.0,
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": 0.0,
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-ultra-550b-a55b": 0.0,
+        "nvidia-nemotron-3-5-lightning vs recursive-flint-v1-1": 0.0,
+        "nvidia-nemotron-3-5-super-vl vs nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": 0.0,
+        "nvidia-nemotron-3-5-super-vl vs nvidia-nemotron-3-ultra-550b-a55b": 0.0,
+        "nvidia-nemotron-3-5-super-vl vs recursive-flint-v1-1": 0.0,
+        "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning vs nvidia-nemotron-3-ultra-550b-a55b": 0.0,
+        "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning vs recursive-flint-v1-1": 0.25,
+        "nvidia-nemotron-3-ultra-550b-a55b vs recursive-flint-v1-1": 0.2
+      }
+    },
+    "track-b": {
+      "extended": {
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-5-super-vl": 0.0,
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": 0.0,
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-ultra-550b-a55b": 0.1,
+        "nvidia-nemotron-3-5-lightning vs recursive-flint-v1-1": 0.111,
+        "nvidia-nemotron-3-5-super-vl vs nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": 0.091,
+        "nvidia-nemotron-3-5-super-vl vs nvidia-nemotron-3-ultra-550b-a55b": 0.077,
+        "nvidia-nemotron-3-5-super-vl vs recursive-flint-v1-1": 0.083,
+        "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning vs nvidia-nemotron-3-ultra-550b-a55b": 0.0,
+        "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning vs recursive-flint-v1-1": 0.0,
+        "nvidia-nemotron-3-ultra-550b-a55b vs recursive-flint-v1-1": 0.083
+      },
+      "radio": {
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-5-super-vl": 0.0,
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": 0.25,
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-ultra-550b-a55b": 0.0,
+        "nvidia-nemotron-3-5-lightning vs recursive-flint-v1-1": 0.0,
+        "nvidia-nemotron-3-5-super-vl vs nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": 0.0,
+        "nvidia-nemotron-3-5-super-vl vs nvidia-nemotron-3-ultra-550b-a55b": 0.125,
+        "nvidia-nemotron-3-5-super-vl vs recursive-flint-v1-1": 0.0,
+        "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning vs nvidia-nemotron-3-ultra-550b-a55b": 0.0,
+        "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning vs recursive-flint-v1-1": 0.0,
+        "nvidia-nemotron-3-ultra-550b-a55b vs recursive-flint-v1-1": 0.0
+      },
+      "ambient": {
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-5-super-vl": 0.0,
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": 0.0,
+        "nvidia-nemotron-3-5-lightning vs nvidia-nemotron-3-ultra-550b-a55b": 0.0,
+        "nvidia-nemotron-3-5-lightning vs recursive-flint-v1-1": 0.0,
+        "nvidia-nemotron-3-5-super-vl vs nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": 0.0,
+        "nvidia-nemotron-3-5-super-vl vs nvidia-nemotron-3-ultra-550b-a55b": 0.091,
+        "nvidia-nemotron-3-5-super-vl vs recursive-flint-v1-1": 0.111,
+        "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning vs nvidia-nemotron-3-ultra-550b-a55b": 0.0,
+        "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning vs recursive-flint-v1-1": 0.0,
+        "nvidia-nemotron-3-ultra-550b-a55b vs recursive-flint-v1-1": 0.091
+      }
+    }
+  }
+}

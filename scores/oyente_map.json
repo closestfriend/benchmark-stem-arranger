@@ -1,0 +1,317 @@
+[
+  {
+    "clip": "clip-001.mp3",
+    "path": "runs/nvidia-nemotron-3-5-lightning/track-c/oyente_clips/clip-001.mp3",
+    "model": "nvidia-nemotron-3-5-lightning",
+    "track": "track-c",
+    "variation": "extended"
+  },
+  {
+    "clip": "clip-002.mp3",
+    "path": "runs/nvidia-nemotron-3-5-lightning/track-c/oyente_clips/clip-002.mp3",
+    "model": "nvidia-nemotron-3-5-lightning",
+    "track": "track-c",
+    "variation": "radio"
+  },
+  {
+    "clip": "clip-003.mp3",
+    "path": "runs/nvidia-nemotron-3-5-lightning/track-c/oyente_clips/clip-003.mp3",
+    "model": "nvidia-nemotron-3-5-lightning",
+    "track": "track-c",
+    "variation": "ambient"
+  },
+  {
+    "clip": "clip-004.mp3",
+    "path": "runs/nvidia-nemotron-3-5-super-vl/track-c/oyente_clips/clip-004.mp3",
+    "model": "nvidia-nemotron-3-5-super-vl",
+    "track": "track-c",
+    "variation": "extended"
+  },
+  {
+    "clip": "clip-005.mp3",
+    "path": "runs/nvidia-nemotron-3-5-super-vl/track-c/oyente_clips/clip-005.mp3",
+    "model": "nvidia-nemotron-3-5-super-vl",
+    "track": "track-c",
+    "variation": "radio"
+  },
+  {
+    "clip": "clip-006.mp3",
+    "path": "runs/nvidia-nemotron-3-5-super-vl/track-c/oyente_clips/clip-006.mp3",
+    "model": "nvidia-nemotron-3-5-super-vl",
+    "track": "track-c",
+    "variation": "ambient"
+  },
+  {
+    "clip": "clip-007.mp3",
+    "path": "runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-c/oyente_clips/clip-007.mp3",
+    "model": "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+    "track": "track-c",
+    "variation": "extended"
+  },
+  {
+    "clip": "clip-008.mp3",
+    "path": "runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-c/oyente_clips/clip-008.mp3",
+    "model": "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+    "track": "track-c",
+    "variation": "radio"
+  },
+  {
+    "clip": "clip-009.mp3",
+    "path": "runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-c/oyente_clips/clip-009.mp3",
+    "model": "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+    "track": "track-c",
+    "variation": "ambient"
+  },
+  {
+    "clip": "clip-010.mp3",
+    "path": "runs/nvidia-nemotron-3-ultra-550b-a55b/track-c/oyente_clips/clip-010.mp3",
+    "model": "nvidia-nemotron-3-ultra-550b-a55b",
+    "track": "track-c",
+    "variation": "extended"
+  },
+  {
+    "clip": "clip-011.mp3",
+    "path": "runs/nvidia-nemotron-3-ultra-550b-a55b/track-c/oyente_clips/clip-011.mp3",
+    "model": "nvidia-nemotron-3-ultra-550b-a55b",
+    "track": "track-c",
+    "variation": "radio"
+  },
+  {
+    "clip": "clip-012.mp3",
+    "path": "runs/nvidia-nemotron-3-ultra-550b-a55b/track-c/oyente_clips/clip-012.mp3",
+    "model": "nvidia-nemotron-3-ultra-550b-a55b",
+    "track": "track-c",
+    "variation": "ambient"
+  },
+  {
+    "clip": "clip-013.mp3",
+    "path": "runs/recursive-flint-v1-1/track-c/oyente_clips/clip-013.mp3",
+    "model": "recursive-flint-v1-1",
+    "track": "track-c",
+    "variation": "extended"
+  },
+  {
+    "clip": "clip-014.mp3",
+    "path": "runs/recursive-flint-v1-1/track-c/oyente_clips/clip-014.mp3",
+    "model": "recursive-flint-v1-1",
+    "track": "track-c",
+    "variation": "radio"
+  },
+  {
+    "clip": "clip-015.mp3",
+    "path": "runs/recursive-flint-v1-1/track-c/oyente_clips/clip-015.mp3",
+    "model": "recursive-flint-v1-1",
+    "track": "track-c",
+    "variation": "ambient"
+  },
+  {
+    "clip": "clip-016.mp3",
+    "path": "runs/nvidia-nemotron-3-5-lightning/track-a/oyente_clips/clip-016.mp3",
+    "model": "nvidia-nemotron-3-5-lightning",
+    "track": "track-a",
+    "variation": "extended"
+  },
+  {
+    "clip": "clip-017.mp3",
+    "path": "runs/nvidia-nemotron-3-5-lightning/track-a/oyente_clips/clip-017.mp3",
+    "model": "nvidia-nemotron-3-5-lightning",
+    "track": "track-a",
+    "variation": "radio"
+  },
+  {
+    "clip": "clip-018.mp3",
+    "path": "runs/nvidia-nemotron-3-5-lightning/track-a/oyente_clips/clip-018.mp3",
+    "model": "nvidia-nemotron-3-5-lightning",
+    "track": "track-a",
+    "variation": "ambient"
+  },
+  {
+    "clip": "clip-019.mp3",
+    "path": "runs/nvidia-nemotron-3-5-super-vl/track-a/oyente_clips/clip-019.mp3",
+    "model": "nvidia-nemotron-3-5-super-vl",
+    "track": "track-a",
+    "variation": "extended"
+  },
+  {
+    "clip": "clip-020.mp3",
+    "path": "runs/nvidia-nemotron-3-5-super-vl/track-a/oyente_clips/clip-020.mp3",
+    "model": "nvidia-nemotron-3-5-super-vl",
+    "track": "track-a",
+    "variation": "radio"
+  },
+  {
+    "clip": "clip-021.mp3",
+    "path": "runs/nvidia-nemotron-3-5-super-vl/track-a/oyente_clips/clip-021.mp3",
+    "model": "nvidia-nemotron-3-5-super-vl",
+    "track": "track-a",
+    "variation": "ambient"
+  },
+  {
+    "clip": "clip-022.mp3",
+    "path": "runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-a/oyente_clips/clip-022.mp3",
+    "model": "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+    "track": "track-a",
+    "variation": "extended"
+  },
+  {
+    "clip": "clip-023.mp3",
+    "path": "runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-a/oyente_clips/clip-023.mp3",
+    "model": "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+    "track": "track-a",
+    "variation": "radio"
+  },
+  {
+    "clip": "clip-024.mp3",
+    "path": "runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-a/oyente_clips/clip-024.mp3",
+    "model": "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+    "track": "track-a",
+    "variation": "ambient"
+  },
+  {
+    "clip": "clip-025.mp3",
+    "path": "runs/nvidia-nemotron-3-ultra-550b-a55b/track-a/oyente_clips/clip-025.mp3",
+    "model": "nvidia-nemotron-3-ultra-550b-a55b",
+    "track": "track-a",
+    "variation": "extended"
+  },
+  {
+    "clip": "clip-026.mp3",
+    "path": "runs/nvidia-nemotron-3-ultra-550b-a55b/track-a/oyente_clips/clip-026.mp3",
+    "model": "nvidia-nemotron-3-ultra-550b-a55b",
+    "track": "track-a",
+    "variation": "radio"
+  },
+  {
+    "clip": "clip-027.mp3",
+    "path": "runs/nvidia-nemotron-3-ultra-550b-a55b/track-a/oyente_clips/clip-027.mp3",
+    "model": "nvidia-nemotron-3-ultra-550b-a55b",
+    "track": "track-a",
+    "variation": "ambient"
+  },
+  {
+    "clip": "clip-028.mp3",
+    "path": "runs/recursive-flint-v1-1/track-a/oyente_clips/clip-028.mp3",
+    "model": "recursive-flint-v1-1",
+    "track": "track-a",
+    "variation": "extended"
+  },
+  {
+    "clip": "clip-029.mp3",
+    "path": "runs/recursive-flint-v1-1/track-a/oyente_clips/clip-029.mp3",
+    "model": "recursive-flint-v1-1",
+    "track": "track-a",
+    "variation": "radio"
+  },
+  {
+    "clip": "clip-030.mp3",
+    "path": "runs/recursive-flint-v1-1/track-a/oyente_clips/clip-030.mp3",
+    "model": "recursive-flint-v1-1",
+    "track": "track-a",
+    "variation": "ambient"
+  },
+  {
+    "clip": "clip-031.mp3",
+    "path": "runs/nvidia-nemotron-3-5-lightning/track-b/oyente_clips/clip-031.mp3",
+    "model": "nvidia-nemotron-3-5-lightning",
+    "track": "track-b",
+    "variation": "extended"
+  },
+  {
+    "clip": "clip-032.mp3",
+    "path": "runs/nvidia-nemotron-3-5-lightning/track-b/oyente_clips/clip-032.mp3",
+    "model": "nvidia-nemotron-3-5-lightning",
+    "track": "track-b",
+    "variation": "radio"
+  },
+  {
+    "clip": "clip-033.mp3",
+    "path": "runs/nvidia-nemotron-3-5-lightning/track-b/oyente_clips/clip-033.mp3",
+    "model": "nvidia-nemotron-3-5-lightning",
+    "track": "track-b",
+    "variation": "ambient"
+  },
+  {
+    "clip": "clip-034.mp3",
+    "path": "runs/nvidia-nemotron-3-5-super-vl/track-b/oyente_clips/clip-034.mp3",
+    "model": "nvidia-nemotron-3-5-super-vl",
+    "track": "track-b",
+    "variation": "extended"
+  },
+  {
+    "clip": "clip-035.mp3",
+    "path": "runs/nvidia-nemotron-3-5-super-vl/track-b/oyente_clips/clip-035.mp3",
+    "model": "nvidia-nemotron-3-5-super-vl",
+    "track": "track-b",
+    "variation": "radio"
+  },
+  {
+    "clip": "clip-036.mp3",
+    "path": "runs/nvidia-nemotron-3-5-super-vl/track-b/oyente_clips/clip-036.mp3",
+    "model": "nvidia-nemotron-3-5-super-vl",
+    "track": "track-b",
+    "variation": "ambient"
+  },
+  {
+    "clip": "clip-037.mp3",
+    "path": "runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-b/oyente_clips/clip-037.mp3",
+    "model": "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+    "track": "track-b",
+    "variation": "extended"
+  },
+  {
+    "clip": "clip-038.mp3",
+    "path": "runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-b/oyente_clips/clip-038.mp3",
+    "model": "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+    "track": "track-b",
+    "variation": "radio"
+  },
+  {
+    "clip": "clip-039.mp3",
+    "path": "runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-b/oyente_clips/clip-039.mp3",
+    "model": "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+    "track": "track-b",
+    "variation": "ambient"
+  },
+  {
+    "clip": "clip-040.mp3",
+    "path": "runs/nvidia-nemotron-3-ultra-550b-a55b/track-b/oyente_clips/clip-040.mp3",
+    "model": "nvidia-nemotron-3-ultra-550b-a55b",
+    "track": "track-b",
+    "variation": "extended"
+  },
+  {
+    "clip": "clip-041.mp3",
+    "path": "runs/nvidia-nemotron-3-ultra-550b-a55b/track-b/oyente_clips/clip-041.mp3",
+    "model": "nvidia-nemotron-3-ultra-550b-a55b",
+    "track": "track-b",
+    "variation": "radio"
+  },
+  {
+    "clip": "clip-042.mp3",
+    "path": "runs/nvidia-nemotron-3-ultra-550b-a55b/track-b/oyente_clips/clip-042.mp3",
+    "model": "nvidia-nemotron-3-ultra-550b-a55b",
+    "track": "track-b",
+    "variation": "ambient"
+  },
+  {
+    "clip": "clip-043.mp3",
+    "path": "runs/recursive-flint-v1-1/track-b/oyente_clips/clip-043.mp3",
+    "model": "recursive-flint-v1-1",
+    "track": "track-b",
+    "variation": "extended"
+  },
+  {
+    "clip": "clip-044.mp3",
+    "path": "runs/recursive-flint-v1-1/track-b/oyente_clips/clip-044.mp3",
+    "model": "recursive-flint-v1-1",
+    "track": "track-b",
+    "variation": "radio"
+  },
+  {
+    "clip": "clip-045.mp3",
+    "path": "runs/recursive-flint-v1-1/track-b/oyente_clips/clip-045.mp3",
+    "model": "recursive-flint-v1-1",
+    "track": "track-b",
+    "variation": "ambient"
+  }
+]

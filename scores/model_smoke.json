@@ -1,0 +1,291 @@
+[
+  {
+    "model": "meta/muse-ember-1.1:free",
+    "pass": true,
+    "tool_calls": [
+      "read_file"
+    ],
+    "model_returned": "meta/muse-ember-1.1:free",
+    "content_prefix": "Reading `grid.json` to check its `bpm_snapped` value.",
+    "usage": {
+      "prompt_tokens": 727,
+      "completion_tokens": 99,
+      "total_tokens": 826,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 116,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 26,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "elapsed_s": 1.9,
+    "error": null
+  },
+  {
+    "model": "google/gemma-4-31b-it:free",
+    "pass": false,
+    "tool_calls": [],
+    "elapsed_s": 70.7,
+    "error": "API failed after retries: HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI Studio\",\"is_byok\":false,\"provider_error_code\":\"429\",\"limit_source\":\"upstre",
+    "events": [
+      {
+        "type": "http_error",
+        "attempt": 0,
+        "error": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI Studio\",\"is_byok\":false,\"provider_error_code\":\"429\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspace"
+      },
+      {
+        "type": "http_error",
+        "attempt": 1,
+        "error": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI Studio\",\"is_byok\":false,\"provider_error_code\":\"429\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspace"
+      },
+      {
+        "type": "http_error",
+        "attempt": 2,
+        "error": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI Studio\",\"is_byok\":false,\"provider_error_code\":\"429\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspace"
+      }
+    ]
+  },
+  {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "pass": false,
+    "tool_calls": [],
+    "elapsed_s": 70.8,
+    "error": "API failed after retries: HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI Studio\",\"is_byok\":false,\"provider_error_code\":\"429\",\"limit_source\":\"up",
+    "events": [
+      {
+        "type": "http_error",
+        "attempt": 0,
+        "error": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI Studio\",\"is_byok\":false,\"provider_error_code\":\"429\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/works"
+      },
+      {
+        "type": "http_error",
+        "attempt": 1,
+        "error": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI Studio\",\"is_byok\":false,\"provider_error_code\":\"429\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/works"
+      },
+      {
+        "type": "http_error",
+        "attempt": 2,
+        "error": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI Studio\",\"is_byok\":false,\"provider_error_code\":\"429\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/works"
+      }
+    ]
+  },
+  {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "pass": true,
+    "tool_calls": [
+      "read_file"
+    ],
+    "model_returned": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "content_prefix": "",
+    "usage": {
+      "prompt_tokens": 570,
+      "completion_tokens": 56,
+      "total_tokens": 626,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 29,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "elapsed_s": 2.0,
+    "error": null
+  },
+  {
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "pass": true,
+    "tool_calls": [
+      "read_file"
+    ],
+    "model_returned": "nvidia/nemotron-3.5-super-vl:free",
+    "content_prefix": "",
+    "usage": {
+      "prompt_tokens": 570,
+      "completion_tokens": 54,
+      "total_tokens": 624,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 27,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "elapsed_s": 0.9,
+    "error": null
+  },
+  {
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "pass": true,
+    "tool_calls": [
+      "read_file"
+    ],
+    "model_returned": "nvidia/nemotron-3.5-lightning:free",
+    "content_prefix": "",
+    "usage": {
+      "prompt_tokens": 570,
+      "completion_tokens": 40,
+      "total_tokens": 610,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "elapsed_s": 0.6,
+    "error": null
+  },
+  {
+    "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "pass": false,
+    "tool_calls": [],
+    "elapsed_s": 0.3,
+    "error": "HTTP 404: {\"error\":{\"message\":\"No endpoints found that support the provided 'tool_choice' value. To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":1}],\"failed_routing_step\":\"Filter by Tool Compatibility\"}}}",
+    "events": [
+      {
+        "type": "http_error",
+        "attempt": 0,
+        "error": "HTTP 404: {\"error\":{\"message\":\"No endpoints found that support the provided 'tool_choice' value. To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":1}],\"failed_routing_step\":\"Filter by Tool Compatibility\"}}}"
+      }
+    ]
+  },
+  {
+    "model": "recursive/flint-v1.1:free",
+    "pass": false,
+    "tool_calls": [],
+    "elapsed_s": 0.1,
+    "error": "HTTP 404: {\"error\":{\"message\":\"No endpoints found that can handle the requested parameters. To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":1}],\"failed_routing_step\":\"Filter by Parameters\"}}}",
+    "events": [
+      {
+        "type": "http_error",
+        "attempt": 0,
+        "error": "HTTP 404: {\"error\":{\"message\":\"No endpoints found that can handle the requested parameters. To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":1}],\"failed_routing_step\":\"Filter by Parameters\"}}}"
+      }
+    ]
+  },
+  {
+    "model": "~recursive/flint-latest:free",
+    "pass": false,
+    "tool_calls": [],
+    "elapsed_s": 0.1,
+    "error": "HTTP 404: {\"error\":{\"message\":\"No endpoints found that can handle the requested parameters. To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":1}],\"failed_routing_step\":\"Filter by Parameters\"}}}",
+    "events": [
+      {
+        "type": "http_error",
+        "attempt": 0,
+        "error": "HTTP 404: {\"error\":{\"message\":\"No endpoints found that can handle the requested parameters. To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":1}],\"failed_routing_step\":\"Filter by Parameters\"}}}"
+      }
+    ]
+  },
+  {
+    "model": "liquid/lfm-3-1.7b:free",
+    "pass": false,
+    "tool_calls": [],
+    "elapsed_s": 70.9,
+    "error": "API failed after retries: HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"liquid/lfm-3-1.7b:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Liquid\",\"is_byok\":false,\"provider_error_code\":\"model_unavailable\",\"limit_source\":\"upstre",
+    "events": [
+      {
+        "type": "http_error",
+        "attempt": 0,
+        "error": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"liquid/lfm-3-1.7b:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Liquid\",\"is_byok\":false,\"provider_error_code\":\"model_unavailable\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspace"
+      },
+      {
+        "type": "http_error",
+        "attempt": 1,
+        "error": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"liquid/lfm-3-1.7b:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Liquid\",\"is_byok\":false,\"provider_error_code\":\"model_unavailable\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspace"
+      },
+      {
+        "type": "http_error",
+        "attempt": 2,
+        "error": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"liquid/lfm-3-1.7b:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Liquid\",\"is_byok\":false,\"provider_error_code\":\"model_unavailable\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspace"
+      }
+    ]
+  },
+  {
+    "model": "scaledown/toolcall:free",
+    "pass": false,
+    "tool_calls": [],
+    "elapsed_s": 0.3,
+    "error": "HTTP 404: {\"error\":{\"message\":\"No endpoints found that can handle the requested parameters. To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":1}],\"failed_routing_step\":\"Filter by Parameters\"}}}",
+    "events": [
+      {
+        "type": "http_error",
+        "attempt": 0,
+        "error": "HTTP 404: {\"error\":{\"message\":\"No endpoints found that can handle the requested parameters. To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":1}],\"failed_routing_step\":\"Filter by Parameters\"}}}"
+      }
+    ]
+  },
+  {
+    "model": "recursive/flint-v1.1:free",
+    "pass": true,
+    "tool_calls": [
+      "read_file"
+    ],
+    "note": "retest with require_parameters=false",
+    "elapsed_s": 2.3
+  },
+  {
+    "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "pass": true,
+    "tool_calls": [
+      "read_file"
+    ],
+    "note": "retest with require_parameters=false",
+    "elapsed_s": 3.6
+  },
+  {
+    "model": "google/gemma-4-31b-it:free",
+    "pass": false,
+    "tool_calls": [],
+    "note": "retest require_parameters=false still HTTP 429 provider rate limit",
+    "elapsed_s": 70
+  }
+]

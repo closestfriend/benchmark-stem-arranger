@@ -1,0 +1,205 @@
+[skip] nvidia/nemotron-3-ultra-550b-a55b:free x track-a (already finished)
+[run] 20:21:21 nvidia/nemotron-3.5-super-vl:free x track-a
+model_finished  model=nvidia/nemotron-3.5-super-vl:free track=track-a
+workspace: runs/nvidia-nemotron-3-5-super-vl/track-a
+transcript: runs/nvidia-nemotron-3-5-super-vl/track-a/transcript.jsonl
+[done] exit=0 nvidia/nemotron-3.5-super-vl:free x track-a
+[run] 20:21:59 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free x track-a
+model_finished  model=nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free track=track-a
+workspace: runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-a
+transcript: runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-a/transcript.jsonl
+[done] exit=0 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free x track-a
+[run] 20:22:46 recursive/flint-v1.1:free x track-a
+model_finished  model=recursive/flint-v1.1:free track=track-a
+workspace: runs/recursive-flint-v1-1/track-a
+transcript: runs/recursive-flint-v1-1/track-a/transcript.jsonl
+[done] exit=0 recursive/flint-v1.1:free x track-a
+[run] 20:30:21 google/gemma-4-31b-it:free x track-a
+Traceback (most recent call last):
+  File "harness/agent_loop.py", line 378, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "harness/agent_loop.py", line 335, in main
+    resp = api_call(key, args.model, messages, cfg, log)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "harness/agent_loop.py", line 287, in api_call
+    raise RuntimeError(f"API failed after retries: {last_err}")
+RuntimeError: API failed after retries: HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy_hint":"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspace
+[done] exit=1 google/gemma-4-31b-it:free x track-a
+[run] 20:31:38 nvidia/nemotron-3-ultra-550b-a55b:free x track-b
+model_finished  model=nvidia/nemotron-3-ultra-550b-a55b:free track=track-b
+workspace: runs/nvidia-nemotron-3-ultra-550b-a55b/track-b
+transcript: runs/nvidia-nemotron-3-ultra-550b-a55b/track-b/transcript.jsonl
+[done] exit=0 nvidia/nemotron-3-ultra-550b-a55b:free x track-b
+[run] 20:39:41 nvidia/nemotron-3.5-super-vl:free x track-b
+model_finished  model=nvidia/nemotron-3.5-super-vl:free track=track-b
+workspace: runs/nvidia-nemotron-3-5-super-vl/track-b
+transcript: runs/nvidia-nemotron-3-5-super-vl/track-b/transcript.jsonl
+[done] exit=0 nvidia/nemotron-3.5-super-vl:free x track-b
+[run] 20:40:17 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free x track-b
+model_finished  model=nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free track=track-b
+workspace: runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-b
+transcript: runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-b/transcript.jsonl
+[done] exit=0 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free x track-b
+[run] 20:41:01 recursive/flint-v1.1:free x track-b
+model_finished  model=recursive/flint-v1.1:free track=track-b
+workspace: runs/recursive-flint-v1-1/track-b
+transcript: runs/recursive-flint-v1-1/track-b/transcript.jsonl
+[done] exit=0 recursive/flint-v1.1:free x track-b
+[run] 20:46:37 google/gemma-4-31b-it:free x track-b
+Traceback (most recent call last):
+  File "harness/agent_loop.py", line 378, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "harness/agent_loop.py", line 335, in main
+    resp = api_call(key, args.model, messages, cfg, log)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "harness/agent_loop.py", line 287, in api_call
+    raise RuntimeError(f"API failed after retries: {last_err}")
+RuntimeError: API failed after retries: HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy_hint":"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspace
+[done] exit=1 google/gemma-4-31b-it:free x track-b
+[run] 20:47:53 nvidia/nemotron-3-ultra-550b-a55b:free x track-c
+max_turns  model=nvidia/nemotron-3-ultra-550b-a55b:free track=track-c
+workspace: runs/nvidia-nemotron-3-ultra-550b-a55b/track-c
+transcript: runs/nvidia-nemotron-3-ultra-550b-a55b/track-c/transcript.jsonl
+[done] exit=0 nvidia/nemotron-3-ultra-550b-a55b:free x track-c
+[run] 21:26:49 nvidia/nemotron-3.5-super-vl:free x track-c
+model_finished  model=nvidia/nemotron-3.5-super-vl:free track=track-c
+workspace: runs/nvidia-nemotron-3-5-super-vl/track-c
+transcript: runs/nvidia-nemotron-3-5-super-vl/track-c/transcript.jsonl
+[done] exit=0 nvidia/nemotron-3.5-super-vl:free x track-c
+[run] 21:27:26 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free x track-c
+model_finished  model=nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free track=track-c
+workspace: runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-c
+transcript: runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-c/transcript.jsonl
+[done] exit=0 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free x track-c
+[run] 21:28:57 recursive/flint-v1.1:free x track-c
+model_finished  model=recursive/flint-v1.1:free track=track-c
+workspace: runs/recursive-flint-v1-1/track-c
+transcript: runs/recursive-flint-v1-1/track-c/transcript.jsonl
+[done] exit=0 recursive/flint-v1.1:free x track-c
+[run] 21:47:26 google/gemma-4-31b-it:free x track-c
+Traceback (most recent call last):
+  File "harness/agent_loop.py", line 378, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "harness/agent_loop.py", line 335, in main
+    resp = api_call(key, args.model, messages, cfg, log)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "harness/agent_loop.py", line 287, in api_call
+    raise RuntimeError(f"API failed after retries: {last_err}")
+RuntimeError: API failed after retries: HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy_hint":"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspace
+[done] exit=1 google/gemma-4-31b-it:free x track-c
+[score] running deterministic scorer
+google-gemma-4-31b-it / track-c  extended:FAIL(? bars, ? sec, cov=?)  radio:FAIL(? bars, ? sec, cov=?)  ambient:FAIL(? bars, ? sec, cov=?)
+google-gemma-4-31b-it / track-a  extended:FAIL(? bars, ? sec, cov=?)  radio:FAIL(? bars, ? sec, cov=?)  ambient:FAIL(? bars, ? sec, cov=?)
+google-gemma-4-31b-it / track-b  extended:FAIL(? bars, ? sec, cov=?)  radio:FAIL(? bars, ? sec, cov=?)  ambient:FAIL(? bars, ? sec, cov=?)
+nvidia-nemotron-3-5-super-vl / track-c  extended:FAIL(? bars, ? sec, cov=?)  radio:FAIL(? bars, ? sec, cov=?)  ambient:FAIL(? bars, ? sec, cov=?)
+nvidia-nemotron-3-5-super-vl / track-a  extended:FAIL(? bars, ? sec, cov=?)  radio:FAIL(? bars, ? sec, cov=?)  ambient:FAIL(? bars, ? sec, cov=?)
+nvidia-nemotron-3-5-super-vl / track-b  extended:FAIL(? bars, ? sec, cov=?)  radio:FAIL(? bars, ? sec, cov=?)  ambient:FAIL(? bars, ? sec, cov=?)
+nvidia-nemotron-3-nano-omni-30b-a3b-reasoning / track-c  extended:FAIL(? bars, ? sec, cov=?)  radio:FAIL(? bars, ? sec, cov=?)  ambient:FAIL(? bars, ? sec, cov=?)
+nvidia-nemotron-3-nano-omni-30b-a3b-reasoning / track-a  extended:FAIL(? bars, ? sec, cov=?)  radio:FAIL(? bars, ? sec, cov=?)  ambient:FAIL(? bars, ? sec, cov=?)
+nvidia-nemotron-3-nano-omni-30b-a3b-reasoning / track-b  extended:FAIL(? bars, ? sec, cov=?)  radio:FAIL(? bars, ? sec, cov=?)  ambient:FAIL(? bars, ? sec, cov=?)
+nvidia-nemotron-3-ultra-550b-a55b / track-c  extended:OK(44 bars, 14 sec, cov=0.636)  radio:OK(17 bars, 6 sec, cov=0.636)  ambient:OK(23 bars, 6 sec, cov=0.455)
+nvidia-nemotron-3-ultra-550b-a55b / track-a  extended:OK(34 bars, 8 sec, cov=0.417)  radio:OK(14 bars, 4 sec, cov=0.333)  ambient:OK(27 bars, 3 sec, cov=0.167)
+nvidia-nemotron-3-ultra-550b-a55b / track-b  extended:OK(33 bars, 8 sec, cov=0.636)  radio:OK(18 bars, 5 sec, cov=0.636)  ambient:OK(26 bars, 7 sec, cov=0.455)
+recursive-flint-v1-1 / track-c  extended:FAIL(? bars, ? sec, cov=?)  radio:FAIL(? bars, ? sec, cov=?)  ambient:FAIL(? bars, ? sec, cov=?)
+recursive-flint-v1-1 / track-a  extended:FAIL(? bars, ? sec, cov=?)  radio:FAIL(? bars, ? sec, cov=?)  ambient:FAIL(? bars, ? sec, cov=?)
+recursive-flint-v1-1 / track-b  extended:FAIL(? bars, ? sec, cov=?)  radio:FAIL(? bars, ? sec, cov=?)  ambient:FAIL(? bars, ? sec, cov=?)
+
+wrote scores/scores.json
+
+Mean cross-model section-set Jaccard (1.0 = identical arrangements):
+[all] finished Thu Dec 10 22:06:42 PST 2026
+[skip] nvidia/nemotron-3-ultra-550b-a55b:free x track-a (already finished with artefacts)
+[skip] nvidia/nemotron-3.5-super-vl:free x track-a (already finished with artefacts)
+[run] 22:33:38 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free x track-a
+model_finished  model=nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free track=track-a
+workspace: runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-a
+transcript: runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-a/transcript.jsonl
+[done] exit=0 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free x track-a
+[run] 22:49:18 recursive/flint-v1.1:free x track-a
+max_turns  model=recursive/flint-v1.1:free track=track-a
+workspace: runs/recursive-flint-v1-1/track-a
+transcript: runs/recursive-flint-v1-1/track-a/transcript.jsonl
+[done] exit=0 recursive/flint-v1.1:free x track-a
+[run] 23:19:24 nvidia/nemotron-3.5-lightning:free x track-a
+max_turns  model=nvidia/nemotron-3.5-lightning:free track=track-a
+workspace: runs/nvidia-nemotron-3-5-lightning/track-a
+transcript: runs/nvidia-nemotron-3-5-lightning/track-a/transcript.jsonl
+[done] exit=0 nvidia/nemotron-3.5-lightning:free x track-a
+[skip] nvidia/nemotron-3-ultra-550b-a55b:free x track-b (already finished with artefacts)
+[run] 23:29:33 nvidia/nemotron-3.5-super-vl:free x track-b
+model_finished  model=nvidia/nemotron-3.5-super-vl:free track=track-b
+workspace: runs/nvidia-nemotron-3-5-super-vl/track-b
+transcript: runs/nvidia-nemotron-3-5-super-vl/track-b/transcript.jsonl
+[done] exit=0 nvidia/nemotron-3.5-super-vl:free x track-b
+[run] 23:33:03 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free x track-b
+model_finished  model=nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free track=track-b
+workspace: runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-b
+transcript: runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-b/transcript.jsonl
+[done] exit=0 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free x track-b
+[run] 23:40:12 recursive/flint-v1.1:free x track-b
+model_finished  model=recursive/flint-v1.1:free track=track-b
+workspace: runs/recursive-flint-v1-1/track-b
+transcript: runs/recursive-flint-v1-1/track-b/transcript.jsonl
+[done] exit=0 recursive/flint-v1.1:free x track-b
+[run] 00:17:48 nvidia/nemotron-3.5-lightning:free x track-b
+model_finished  model=nvidia/nemotron-3.5-lightning:free track=track-b
+workspace: runs/nvidia-nemotron-3-5-lightning/track-b
+transcript: runs/nvidia-nemotron-3-5-lightning/track-b/transcript.jsonl
+[done] exit=0 nvidia/nemotron-3.5-lightning:free x track-b
+[skip] nvidia/nemotron-3-ultra-550b-a55b:free x track-c (already finished with artefacts)
+[run] 00:24:30 nvidia/nemotron-3.5-super-vl:free x track-c
+model_finished  model=nvidia/nemotron-3.5-super-vl:free track=track-c
+workspace: runs/nvidia-nemotron-3-5-super-vl/track-c
+transcript: runs/nvidia-nemotron-3-5-super-vl/track-c/transcript.jsonl
+[done] exit=0 nvidia/nemotron-3.5-super-vl:free x track-c
+[run] 00:28:27 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free x track-c
+model_finished  model=nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free track=track-c
+workspace: runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-c
+transcript: runs/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/track-c/transcript.jsonl
+[done] exit=0 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free x track-c
+[run] 00:36:18 recursive/flint-v1.1:free x track-c
+max_turns  model=recursive/flint-v1.1:free track=track-c
+workspace: runs/recursive-flint-v1-1/track-c
+transcript: runs/recursive-flint-v1-1/track-c/transcript.jsonl
+[done] exit=0 recursive/flint-v1.1:free x track-c
+[run] 01:06:55 nvidia/nemotron-3.5-lightning:free x track-c
+model_finished  model=nvidia/nemotron-3.5-lightning:free track=track-c
+workspace: runs/nvidia-nemotron-3-5-lightning/track-c
+transcript: runs/nvidia-nemotron-3-5-lightning/track-c/transcript.jsonl
+[done] exit=0 nvidia/nemotron-3.5-lightning:free x track-c
+[score] running deterministic scorer
+google-gemma-4-31b-it / track-c  extended:FAIL(? bars, ? sec, cov=?)  radio:FAIL(? bars, ? sec, cov=?)  ambient:FAIL(? bars, ? sec, cov=?)
+google-gemma-4-31b-it / track-a  extended:FAIL(? bars, ? sec, cov=?)  radio:FAIL(? bars, ? sec, cov=?)  ambient:FAIL(? bars, ? sec, cov=?)
+google-gemma-4-31b-it / track-b  extended:FAIL(? bars, ? sec, cov=?)  radio:FAIL(? bars, ? sec, cov=?)  ambient:FAIL(? bars, ? sec, cov=?)
+nvidia-nemotron-3-5-lightning / track-c  extended:OK(25 bars, 5 sec, cov=0.455)  radio:OK(25 bars, 3 sec, cov=0.455)  ambient:OK(25 bars, 4 sec, cov=0.273)
+nvidia-nemotron-3-5-lightning / track-a  extended:OK(51 bars, 5 sec, cov=0.333)  radio:OK(16 bars, 2 sec, cov=0.25)  ambient:OK(24 bars, 3 sec, cov=0.25)
+nvidia-nemotron-3-5-lightning / track-b  extended:OK(48 bars, 6 sec, cov=0.364)  radio:OK(23 bars, 3 sec, cov=0.273)  ambient:OK(36 bars, 3 sec, cov=0.182)
+nvidia-nemotron-3-5-super-vl / track-c  extended:OK(36 bars, 10 sec, cov=0.636)  radio:OK(15 bars, 4 sec, cov=0.455)  ambient:OK(25 bars, 5 sec, cov=0.455)
+nvidia-nemotron-3-5-super-vl / track-a  extended:OK(40 bars, 8 sec, cov=0.417)  radio:OK(11 bars, 3 sec, cov=0.25)  ambient:OK(18 bars, 4 sec, cov=0.333)
+nvidia-nemotron-3-5-super-vl / track-b  extended:OK(29 bars, 9 sec, cov=0.636)  radio:OK(13 bars, 4 sec, cov=0.364)  ambient:OK(18 bars, 5 sec, cov=0.364)
+nvidia-nemotron-3-nano-omni-30b-a3b-reasoning / track-c  extended:OK(30 bars, 6 sec, cov=0.545)  radio:OK(16 bars, 2 sec, cov=0.182)  ambient:OK(26 bars, 3 sec, cov=0.273)
+nvidia-nemotron-3-nano-omni-30b-a3b-reasoning / track-a  extended:OK(30 bars, 7 sec, cov=0.333)  radio:OK(15 bars, 2 sec, cov=0.25)  ambient:OK(18 bars, 2 sec, cov=0.25)
+nvidia-nemotron-3-nano-omni-30b-a3b-reasoning / track-b  extended:OK(21 bars, 5 sec, cov=0.636)  radio:OK(9 bars, 2 sec, cov=0.182)  ambient:OK(21 bars, 3 sec, cov=0.455)
+nvidia-nemotron-3-ultra-550b-a55b / track-c  extended:OK(44 bars, 14 sec, cov=0.636)  radio:OK(17 bars, 6 sec, cov=0.636)  ambient:OK(23 bars, 6 sec, cov=0.455)
+nvidia-nemotron-3-ultra-550b-a55b / track-a  extended:OK(34 bars, 8 sec, cov=0.417)  radio:OK(14 bars, 4 sec, cov=0.333)  ambient:OK(27 bars, 3 sec, cov=0.167)
+nvidia-nemotron-3-ultra-550b-a55b / track-b  extended:OK(33 bars, 8 sec, cov=0.636)  radio:OK(18 bars, 5 sec, cov=0.636)  ambient:OK(26 bars, 7 sec, cov=0.455)
+recursive-flint-v1-1 / track-c  extended:OK(30 bars, 9 sec, cov=0.636)  radio:OK(13 bars, 4 sec, cov=0.545)  ambient:OK(23 bars, 4 sec, cov=0.364)
+recursive-flint-v1-1 / track-a  extended:OK(31 bars, 4 sec, cov=0.417)  radio:OK(17 bars, 2 sec, cov=0.25)  ambient:OK(27 bars, 3 sec, cov=0.25)
+recursive-flint-v1-1 / track-b  extended:OK(21 bars, 6 sec, cov=0.636)  radio:OK(9 bars, 2 sec, cov=0.455)  ambient:OK(18 bars, 5 sec, cov=0.455)
+
+wrote scores/scores.json
+
+Mean cross-model section-set Jaccard (1.0 = identical arrangements):
+  track-c extended: 0.099 over 10 model pairs
+  track-c radio: 0.056 over 10 model pairs
+  track-c ambient: 0.084 over 10 model pairs
+  track-a extended: 0.062 over 10 model pairs
+  track-a radio: 0.017 over 10 model pairs
+  track-a ambient: 0.045 over 10 model pairs
+  track-b extended: 0.055 over 10 model pairs
+  track-b radio: 0.037 over 10 model pairs
+  track-b ambient: 0.029 over 10 model pairs
+[all] finished Fri Dec 11 01:25:48 PST 2026
